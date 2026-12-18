@@ -1,0 +1,296 @@
+
+> build
+> vite build
+
+The plugin "vite-tsconfig-paths" is detected. Vite now supports tsconfig paths resolution natively via the resolve.tsconfigPaths option. You can remove the plugin and set resolve.tsconfigPaths: true in your Vite config instead.
+vite v8.2.1 building client environment for production...
+[2K
+transforming...✓ 2684 modules transformed.
+rendering chunks...
+computing gzip size...
+.output/public/assets/secureflow-logo-Cr3Sf-cn.png        727.45 kB
+.output/public/assets/styles-CpTGM09V.css                 100.26 kB │ gzip:  16.48 kB
+.output/public/assets/chevron-down-DxUrtHFo.js              0.12 kB │ gzip:   0.14 kB
+.output/public/assets/chevron-right-CHJcvRU6.js             0.13 kB │ gzip:   0.14 kB
+.output/public/assets/plus-qKI-KwZh.js                      0.15 kB │ gzip:   0.15 kB
+.output/public/assets/x-CGuQtexA.js                         0.15 kB │ gzip:   0.15 kB
+.output/public/assets/arrow-right-D9dIjaq0.js               0.16 kB │ gzip:   0.16 kB
+.output/public/assets/play-CPV0a6Tn.js                      0.19 kB │ gzip:   0.18 kB
+.output/public/assets/dashboard.context-C6R8GPlw.js         0.21 kB │ gzip:   0.19 kB
+.output/public/assets/git-branch-BuY27edM.js                0.22 kB │ gzip:   0.19 kB
+.output/public/assets/download-CV6x-mg2.js                  0.23 kB │ gzip:   0.19 kB
+.output/public/assets/dashboard.secrets-BLGihDfq.js         0.28 kB │ gzip:   0.23 kB
+.output/public/assets/dashboard.sca-BMqV1W42.js             0.29 kB │ gzip:   0.24 kB
+.output/public/assets/dashboard.dast-Ch86tpBT.js            0.30 kB │ gzip:   0.24 kB
+.output/public/assets/dashboard.exe-227zJTCA.js             0.30 kB │ gzip:   0.24 kB
+.output/public/assets/dashboard.container-C3BaGLRt.js       0.30 kB │ gzip:   0.25 kB
+.output/public/assets/dashboard.iac-p06ovQ7S.js             0.30 kB │ gzip:   0.25 kB
+.output/public/assets/dashboard.apk-53mZ5KQw.js             0.31 kB │ gzip:   0.24 kB
+.output/public/assets/dashboard.sast-CkcXCYXH.js            0.31 kB │ gzip:   0.26 kB
+.output/public/assets/shield-check-DFHzr1Zc.js              0.32 kB │ gzip:   0.24 kB
+.output/public/assets/shield-alert-B1ijOVwJ.js              0.35 kB │ gzip:   0.26 kB
+.output/public/assets/key-round-Bm1Lv5KH.js                 0.35 kB │ gzip:   0.26 kB
+.output/public/assets/folder-git-2-CFozsEW6.js              0.36 kB │ gzip:   0.25 kB
+.output/public/assets/file-text-BRzD_S8I.js                 0.38 kB │ gzip:   0.25 kB
+.output/public/assets/github-CJ9GoCAT.js                    0.40 kB │ gzip:   0.29 kB
+.output/public/assets/container-Dt6yy-JG.js                 0.44 kB │ gzip:   0.29 kB
+.output/public/assets/radar-DfNBgttT.js                     0.50 kB │ gzip:   0.30 kB
+.output/public/assets/Logo-BvmjK-hN.js                      0.52 kB │ gzip:   0.37 kB
+.output/public/assets/useMatch-m1QucHXJ.js                  0.56 kB │ gzip:   0.36 kB
+.output/public/assets/input-C3R99wb1.js                     0.62 kB │ gzip:   0.39 kB
+.output/public/assets/bug-DF8Ub_LA.js                       0.62 kB │ gzip:   0.32 kB
+.output/public/assets/dist-Ce1QLAnJ.js                      0.70 kB │ gzip:   0.48 kB
+.output/public/assets/label-CJKMuvPn.js                     0.71 kB │ gzip:   0.46 kB
+.output/public/assets/smartphone-D0M87o_K.js                0.78 kB │ gzip:   0.35 kB
+.output/public/assets/organization-BSpjGFq0.js              1.00 kB │ gzip:   0.48 kB
+.output/public/assets/createLucideIcon-CLdWFMku.js          1.19 kB │ gzip:   0.69 kB
+.output/public/assets/GoogleButton-Czpfa2h-.js              1.21 kB │ gzip:   0.74 kB
+.output/public/assets/package-Bfna7wsx.js                   1.31 kB │ gzip:   0.58 kB
+.output/public/assets/scanResults-C0hh_5su.js               1.47 kB │ gzip:   0.77 kB
+.output/public/assets/notifications-CcTQdGPq.js             1.50 kB │ gzip:   0.76 kB
+.output/public/assets/forgot-password-FyRfOLd6.js           1.86 kB │ gzip:   1.00 kB
+.output/public/assets/queries-DLBRqfbb.js                   1.98 kB │ gzip:   0.82 kB
+.output/public/assets/AuthShell-N-HbH6tW.js                 1.99 kB │ gzip:   0.80 kB
+.output/public/assets/dialog-D9H30Ivn.js                    2.11 kB │ gzip:   0.84 kB
+.output/public/assets/integrationScan-DkigAjki.js           2.19 kB │ gzip:   1.07 kB
+.output/public/assets/button-BEHm_sUF.js                    2.20 kB │ gzip:   1.05 kB
+.output/public/assets/useMutation-B7rhgAK7.js               2.25 kB │ gzip:   0.93 kB
+.output/public/assets/login-C8yHE3Dk.js                     2.72 kB │ gzip:   1.13 kB
+.output/public/assets/dist-CvPqkO_I.js                      2.88 kB │ gzip:   1.27 kB
+.output/public/assets/reset-password-DPRZ38Yv.js            2.90 kB │ gzip:   1.29 kB
+.output/public/assets/FindingsTable-DGXbeN9h.js             3.50 kB │ gzip:   1.29 kB
+.output/public/assets/react-dom-sF8Euvcq.js                 3.55 kB │ gzip:   1.34 kB
+.output/public/assets/alert-dialog-tmKoh3e1.js              3.71 kB │ gzip:   1.27 kB
+.output/public/assets/signup-CsiYibZh.js                    3.75 kB │ gzip:   1.53 kB
+.output/public/assets/dashboard.compliance-BmArmNOE.js      4.25 kB │ gzip:   1.67 kB
+.output/public/assets/checkbox-HiZS4_Lg.js                  4.54 kB │ gzip:   1.94 kB
+.output/public/assets/info-D-TpuVTD.js                      4.57 kB │ gzip:   1.82 kB
+.output/public/assets/dashboard.reports-DoHHN8ze.js         4.72 kB │ gzip:   2.06 kB
+.output/public/assets/dist-CzGxjh4M.js                      4.80 kB │ gzip:   1.74 kB
+.output/public/assets/findingColumns-D33JmrOJ.js            4.88 kB │ gzip:   1.60 kB
+.output/public/assets/dashboard.attack-paths-e5CCrmK7.js    6.37 kB │ gzip:   2.45 kB
+.output/public/assets/moduleScan-CaORDoPu.js                6.89 kB │ gzip:   2.44 kB
+.output/public/assets/primitives-Ctd__ZS8.js                8.03 kB │ gzip:   2.59 kB
+.output/public/assets/dashboard.projects-WlYhM0lZ.js        8.28 kB │ gzip:   2.79 kB
+.output/public/assets/jsx-runtime-B-hcVAMW.js               8.55 kB │ gzip:   3.26 kB
+.output/public/assets/dashboard.index-D1DeBvjn.js           8.66 kB │ gzip:   2.95 kB
+.output/public/assets/dashboard.settings-Dwe1Se5-.js        8.76 kB │ gzip:   2.98 kB
+.output/public/assets/useQuery-DDwrh0jP.js                  8.79 kB │ gzip:   3.21 kB
+.output/public/assets/dashboard.findings-BJuuRZcU.js        9.98 kB │ gzip:   3.69 kB
+.output/public/assets/dashboard.pipeline-D68tu4H3.js       13.49 kB │ gzip:   4.67 kB
+.output/public/assets/api-BEgCycOV.js                      14.12 kB │ gzip:   4.68 kB
+.output/public/assets/FindingDetailDialog-DtiKkk4r.js      16.52 kB │ gzip:   5.09 kB
+.output/public/assets/ModulePage-CfJvt0Hf.js               20.28 kB │ gzip:   6.67 kB
+.output/public/assets/routes-BjcUa98O.js                   21.50 kB │ gzip:   6.33 kB
+.output/public/assets/link-C1SWv5ZH.js                     21.77 kB │ gzip:   8.36 kB
+.output/public/assets/dist-qWz8g-Lq.js                     26.49 kB │ gzip:  10.27 kB
+.output/public/assets/utils-DojpP95n.js                    27.26 kB │ gzip:   8.69 kB
+.output/public/assets/es2015-A1C_VqS6.js                   29.27 kB │ gzip:  10.27 kB
+.output/public/assets/select-eUczJdB-.js                   29.58 kB │ gzip:   9.84 kB
+.output/public/assets/dashboard.integrations-BRWrt_PI.js   38.33 kB │ gzip:  10.64 kB
+.output/public/assets/dashboard-BoHuGVe6.js                41.47 kB │ gzip:  12.04 kB
+.output/public/assets/FindingsTrendChart-7EqBMw5w.js      379.74 kB │ gzip: 100.71 kB
+.output/public/assets/index-fZfQ8lw4.js                   559.85 kB │ gzip: 162.88 kB
+
+✓ built in 2.75s
+[plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+vite v8.2.1 building ssr environment for production...
+[2K
+transforming...✓ 155 modules transformed.
+rendering chunks...
+computing gzip size...
+node_modules/.nitro/vite/services/ssr/assets/secureflow-logo-Cr3Sf-cn.png            727.45 kB
+node_modules/.nitro/vite/services/ssr/assets/styles-CpTGM09V.css                     100.26 kB │ gzip: 16.48 kB
+node_modules/.nitro/vite/services/ssr/assets/utils-C_uf36nf.js                         0.18 kB │ gzip:  0.15 kB
+node_modules/.nitro/vite/services/ssr/assets/empty-plugin-adapters-D9UWiqvJ.js         0.22 kB │ gzip:  0.16 kB
+node_modules/.nitro/vite/services/ssr/assets/dashboard.context-fq2oixxv.js             0.33 kB │ gzip:  0.25 kB
+node_modules/.nitro/vite/services/ssr/assets/supabaseClient-Be_0VQkf.js                0.36 kB │ gzip:  0.27 kB
+node_modules/.nitro/vite/services/ssr/assets/dashboard.secrets-p61NH1yr.js             0.43 kB │ gzip:  0.30 kB
+node_modules/.nitro/vite/services/ssr/assets/dashboard.sca-BoUirWVe.js                 0.44 kB │ gzip:  0.32 kB
+node_modules/.nitro/vite/services/ssr/assets/dashboard.dast-C4vcIXNK.js                0.44 kB │ gzip:  0.32 kB
+node_modules/.nitro/vite/services/ssr/assets/dashboard.exe-JNUkXYEi.js                 0.44 kB │ gzip:  0.31 kB
+node_modules/.nitro/vite/services/ssr/assets/dashboard.iac-DjVmwpFn.js                 0.45 kB │ gzip:  0.33 kB
+node_modules/.nitro/vite/services/ssr/assets/dashboard.apk-BBiu4xA4.js                 0.45 kB │ gzip:  0.31 kB
+node_modules/.nitro/vite/services/ssr/assets/dashboard.sast-DMaQiEhj.js                0.45 kB │ gzip:  0.33 kB
+node_modules/.nitro/vite/services/ssr/assets/dashboard.container-DA-15uGM.js           0.45 kB │ gzip:  0.33 kB
+node_modules/.nitro/vite/services/ssr/assets/label-DBD1bRRP.js                         0.64 kB │ gzip:  0.38 kB
+node_modules/.nitro/vite/services/ssr/assets/input-B8Q2ztVi.js                         0.75 kB │ gzip:  0.45 kB
+node_modules/.nitro/vite/services/ssr/assets/createMiddleware-B_4t7rW1.js              0.83 kB │ gzip:  0.32 kB
+node_modules/.nitro/vite/services/ssr/assets/Logo-Dtja58V8.js                          0.85 kB │ gzip:  0.48 kB
+node_modules/.nitro/vite/services/ssr/assets/checkbox-kt6FvQcE.js                      1.01 kB │ gzip:  0.51 kB
+node_modules/.nitro/vite/services/ssr/assets/businessEmail-CrtJw3pa.js                 1.33 kB │ gzip:  0.65 kB
+node_modules/.nitro/vite/services/ssr/assets/start-BcSBlhe9.js                         1.43 kB │ gzip:  0.66 kB
+node_modules/.nitro/vite/services/ssr/assets/GoogleButton-D5B-_RVl.js                  1.51 kB │ gzip:  0.81 kB
+node_modules/.nitro/vite/services/ssr/assets/organization-BWoYI6sV.js                  1.87 kB │ gzip:  0.83 kB
+node_modules/.nitro/vite/services/ssr/assets/button-uCCC2CBO.js                        1.97 kB │ gzip:  0.88 kB
+node_modules/.nitro/vite/services/ssr/assets/notifications-B3wQOwVM.js                 2.75 kB │ gzip:  1.08 kB
+node_modules/.nitro/vite/services/ssr/assets/AuthShell-Bw5wQ9Wc.js                     2.80 kB │ gzip:  0.95 kB
+node_modules/.nitro/vite/services/ssr/assets/forgot-password-DraLWkho.js               2.99 kB │ gzip:  1.28 kB
+node_modules/.nitro/vite/services/ssr/assets/dialog-CwLzEEob.js                        3.05 kB │ gzip:  0.99 kB
+node_modules/.nitro/vite/services/ssr/assets/scanResults-CJaVdKy-.js                   3.13 kB │ gzip:  1.31 kB
+node_modules/.nitro/vite/services/ssr/assets/FindingsTrendChart-COIbgOkh.js            3.25 kB │ gzip:  0.90 kB
+node_modules/.nitro/vite/services/ssr/assets/alert-dialog-BdvT49xX.js                  3.40 kB │ gzip:  0.91 kB
+node_modules/.nitro/vite/services/ssr/assets/queries-BH9WGhZJ.js                       3.94 kB │ gzip:  1.34 kB
+node_modules/.nitro/vite/services/ssr/assets/integrationScan-DyLgn6vO.js               3.95 kB │ gzip:  1.49 kB
+node_modules/.nitro/vite/services/ssr/index.js                                         4.21 kB │ gzip:  1.75 kB
+node_modules/.nitro/vite/services/ssr/assets/login-DtIXOIwE.js                         4.34 kB │ gzip:  1.39 kB
+node_modules/.nitro/vite/services/ssr/assets/select-Dg1urBTx.js                        4.67 kB │ gzip:  1.34 kB
+node_modules/.nitro/vite/services/ssr/assets/reset-password-BwnYiohT.js                4.75 kB │ gzip:  1.65 kB
+node_modules/.nitro/vite/services/ssr/assets/FindingsTable-_1Mz1Ay8.js                 5.56 kB │ gzip:  1.63 kB
+node_modules/.nitro/vite/services/ssr/assets/signup--T9JU2dp.js                        6.20 kB │ gzip:  1.94 kB
+node_modules/.nitro/vite/services/ssr/assets/dashboard.compliance--eyzuETg.js          6.49 kB │ gzip:  2.10 kB
+node_modules/.nitro/vite/services/ssr/assets/dashboard.reports-CMICbZZZ.js             6.78 kB │ gzip:  2.43 kB
+node_modules/.nitro/vite/services/ssr/assets/findingColumns-DvRhbrN-.js                8.43 kB │ gzip:  2.36 kB
+node_modules/.nitro/vite/services/ssr/assets/dashboard.attack-paths-7lR5XGvp.js        8.99 kB │ gzip:  2.73 kB
+node_modules/.nitro/vite/services/ssr/assets/primitives-CeXeDliZ.js                   10.40 kB │ gzip:  2.95 kB
+node_modules/.nitro/vite/services/ssr/assets/_tanstack-start-manifest_v-DlqmY06J.js   11.07 kB │ gzip:  1.88 kB
+node_modules/.nitro/vite/services/ssr/assets/dashboard.projects-DYi9Uo8X.js           12.37 kB │ gzip:  3.36 kB
+node_modules/.nitro/vite/services/ssr/assets/dashboard.index-CIREAosC.js              12.69 kB │ gzip:  3.44 kB
+node_modules/.nitro/vite/services/ssr/assets/moduleScan-BVWiGEOD.js                   13.22 kB │ gzip:  4.09 kB
+node_modules/.nitro/vite/services/ssr/assets/dashboard.settings-DXMoMp9I.js           14.16 kB │ gzip:  3.77 kB
+node_modules/.nitro/vite/services/ssr/assets/dashboard.findings-DQjMXfzj.js           15.78 kB │ gzip:  4.73 kB
+node_modules/.nitro/vite/services/ssr/assets/dashboard.pipeline-CTtOrOCY.js           16.81 kB │ gzip:  4.66 kB
+node_modules/.nitro/vite/services/ssr/assets/router-FFKwM3vG.js                       22.97 kB │ gzip:  5.93 kB
+node_modules/.nitro/vite/services/ssr/assets/api-CnCXihff.js                          23.53 kB │ gzip:  7.16 kB
+node_modules/.nitro/vite/services/ssr/assets/FindingDetailDialog-z57z3lft.js          24.85 kB │ gzip:  6.41 kB
+node_modules/.nitro/vite/services/ssr/assets/routes-Dciq3Egh.js                       28.04 kB │ gzip:  6.56 kB
+node_modules/.nitro/vite/services/ssr/assets/ModulePage-14wJx56Z.js                   30.65 kB │ gzip:  8.75 kB
+node_modules/.nitro/vite/services/ssr/assets/dashboard-B6w55exG.js                    38.72 kB │ gzip:  8.92 kB
+node_modules/.nitro/vite/services/ssr/assets/dashboard.integrations-DmH1_F75.js       49.59 kB │ gzip: 10.25 kB
+node_modules/.nitro/vite/services/ssr/assets/server-fPUM9bLL.js                       61.79 kB │ gzip: 15.76 kB
+
+✓ built in 1.33s
+[nitro] o Building [Nitro] (preset: cloudflare-module, compatibility: 2026-12-04)
+[nitro] √ Generated public .output/public
+vite v8.2.1 building nitro environment for production...
+
+ WARN  inlineDynamicImports option is ignored because the codeSplitting option is specified.
+
+[2K
+transforming...✓ 2685 modules transformed.
+rendering chunks...
+computing gzip size...
+.output/server/_ssr/empty-plugin-adapters-D9UWiqvJ.mjs         0.23 kB │ gzip:   0.16 kB
+.output/server/_ssr/utils-C_uf36nf.mjs                         0.29 kB │ gzip:   0.21 kB
+.output/server/_libs/radix-ui__number.mjs                      0.32 kB │ gzip:   0.24 kB
+.output/server/_ssr/supabaseClient-Be_0VQkf.mjs                0.42 kB │ gzip:   0.32 kB
+.output/server/_ssr/dashboard.context-fq2oixxv.mjs             0.48 kB │ gzip:   0.33 kB
+.output/server/_ssr/dashboard.secrets-p61NH1yr.mjs             0.57 kB │ gzip:   0.38 kB
+.output/server/_ssr/dashboard.sca-BoUirWVe.mjs                 0.58 kB │ gzip:   0.39 kB
+.output/server/_ssr/dashboard.dast-C4vcIXNK.mjs                0.59 kB │ gzip:   0.39 kB
+.output/server/_ssr/dashboard.exe-JNUkXYEi.mjs                 0.59 kB │ gzip:   0.39 kB
+.output/server/_ssr/dashboard.iac-DjVmwpFn.mjs                 0.59 kB │ gzip:   0.40 kB
+.output/server/_ssr/dashboard.apk-BBiu4xA4.mjs                 0.59 kB │ gzip:   0.39 kB
+.output/server/_ssr/dashboard.sast-DMaQiEhj.mjs                0.60 kB │ gzip:   0.40 kB
+.output/server/_chunks/ssr-renderer.mjs                        0.60 kB │ gzip:   0.36 kB
+.output/server/_ssr/dashboard.container-DA-15uGM.mjs           0.60 kB │ gzip:   0.40 kB
+.output/server/_libs/radix-ui__react-direction.mjs             0.76 kB │ gzip:   0.40 kB
+.output/server/_ssr/createMiddleware-B_4t7rW1.mjs              0.83 kB │ gzip:   0.33 kB
+.output/server/_ssr/label-DBD1bRRP.mjs                         0.96 kB │ gzip:   0.49 kB
+.output/server/_libs/radix-ui__react-label.mjs                 1.00 kB │ gzip:   0.52 kB
+.output/server/_ssr/Logo-Dtja58V8.mjs                          1.02 kB │ gzip:   0.56 kB
+.output/server/_ssr/input-B8Q2ztVi.mjs                         1.08 kB │ gzip:   0.57 kB
+.output/server/_libs/hookable.mjs                              1.16 kB │ gzip:   0.51 kB
+.output/server/_ssr/businessEmail-CrtJw3pa.mjs                 1.38 kB │ gzip:   0.69 kB
+.output/server/_ssr/start-BcSBlhe9.mjs                         1.39 kB │ gzip:   0.65 kB
+.output/server/_ssr/checkbox-kt6FvQcE.mjs                      1.41 kB │ gzip:   0.62 kB
+.output/server/_libs/radix-ui__react-separator.mjs             1.46 kB │ gzip:   0.64 kB
+.output/server/_runtime.mjs                                    1.61 kB │ gzip:   0.74 kB
+.output/server/_libs/react-is.mjs                              1.67 kB │ gzip:   0.65 kB
+.output/server/_ssr/GoogleButton-D5B-_RVl.mjs                  1.78 kB │ gzip:   0.90 kB
+.output/server/_libs/radix-ui__primitive.mjs                   1.83 kB │ gzip:   0.72 kB
+.output/server/_ssr/organization-BWoYI6sV.mjs                  1.91 kB │ gzip:   0.86 kB
+.output/server/_libs/prop-types.mjs                            2.27 kB │ gzip:   0.84 kB
+.output/server/_ssr/button-uCCC2CBO.mjs                        2.28 kB │ gzip:   0.99 kB
+.output/server/_libs/class-variance-authority+clsx.mjs         3.17 kB │ gzip:   1.24 kB
+.output/server/_ssr/notifications-B3wQOwVM.mjs                 3.23 kB │ gzip:   1.21 kB
+.output/server/_libs/d3-path.mjs                               3.25 kB │ gzip:   1.16 kB
+.output/server/_ssr/AuthShell-Bw5wQ9Wc.mjs                     3.38 kB │ gzip:   1.04 kB
+.output/server/_ssr/scanResults-CJaVdKy-.mjs                   3.58 kB │ gzip:   1.44 kB
+.output/server/_ssr/forgot-password-DraLWkho.mjs               3.60 kB │ gzip:   1.41 kB
+.output/server/_ssr/dialog-CwLzEEob.mjs                        3.64 kB │ gzip:   1.13 kB
+.output/server/_ssr/alert-dialog-BdvT49xX.mjs                  3.72 kB │ gzip:   1.05 kB
+.output/server/_ssr/queries-BH9WGhZJ.mjs                       4.01 kB │ gzip:   1.39 kB
+.output/server/_ssr/FindingsTrendChart-COIbgOkh.mjs            4.08 kB │ gzip:   1.05 kB
+.output/server/_ssr/ssr.mjs                                    4.14 kB │ gzip:   1.75 kB
+.output/server/_ssr/integrationScan-DyLgn6vO.mjs               4.36 kB │ gzip:   1.62 kB
+.output/server/_libs/d3-interpolate.mjs                        5.03 kB │ gzip:   1.61 kB
+.output/server/_ssr/login-DtIXOIwE.mjs                         5.22 kB │ gzip:   1.53 kB
+.output/server/_libs/radix-ui__react-collapsible.mjs           5.53 kB │ gzip:   1.62 kB
+.output/server/_ssr/reset-password-BwnYiohT.mjs                5.55 kB │ gzip:   1.80 kB
+.output/server/_ssr/select-Dg1urBTx.mjs                        5.61 kB │ gzip:   1.53 kB
+.output/server/_libs/radix-ui__react-tabs.mjs                  6.08 kB │ gzip:   1.76 kB
+.output/server/_ssr/FindingsTable-_1Mz1Ay8.mjs                 6.72 kB │ gzip:   1.77 kB
+.output/server/_ssr/signup--T9JU2dp.mjs                        7.30 kB │ gzip:   2.10 kB
+.output/server/_libs/tanstack__react-query.mjs                 7.52 kB │ gzip:   1.97 kB
+.output/server/_ssr/dashboard.compliance--eyzuETg.mjs          7.66 kB │ gzip:   2.25 kB
+.output/server/_ssr/dashboard.reports-CMICbZZZ.mjs             7.81 kB │ gzip:   2.60 kB
+.output/server/_libs/d3-array.mjs                              8.06 kB │ gzip:   2.25 kB
+.output/server/_libs/eventemitter3.mjs                         8.31 kB │ gzip:   2.05 kB
+.output/server/_ssr/findingColumns-DvRhbrN-.mjs                9.32 kB │ gzip:   2.44 kB
+.output/server/_libs/@radix-ui/react-checkbox+[...].mjs        9.74 kB │ gzip:   2.71 kB
+.output/server/_libs/h3-v2+rou3+srvx.mjs                       9.87 kB │ gzip:   3.06 kB
+.output/server/_libs/@radix-ui/react-roving-focus+[...].mjs   10.17 kB │ gzip:   2.81 kB
+.output/server/_libs/d3-color.mjs                             10.38 kB │ gzip:   3.57 kB
+.output/server/_ssr/dashboard.attack-paths-7lR5XGvp.mjs       10.53 kB │ gzip:   2.89 kB
+.output/server/_libs/d3-format.mjs                            10.56 kB │ gzip:   3.02 kB
+.output/server/_tanstack-start-manifest_v-DlqmY06J.mjs        11.13 kB │ gzip:   1.92 kB
+.output/server/_ssr/primitives-CeXeDliZ.mjs                   12.00 kB │ gzip:   3.10 kB
+.output/server/_libs/tanstack__history.mjs                    12.05 kB │ gzip:   3.46 kB
+.output/server/_libs/supabase__functions-js.mjs               12.55 kB │ gzip:   3.48 kB
+.output/server/_ssr/moduleScan-BVWiGEOD.mjs                   13.83 kB │ gzip:   4.21 kB
+.output/server/_libs/fast-equals.mjs                          14.37 kB │ gzip:   3.62 kB
+.output/server/_ssr/dashboard.projects-DYi9Uo8X.mjs           14.43 kB │ gzip:   3.54 kB
+.output/server/_ssr/dashboard.index-CIREAosC.mjs              15.08 kB │ gzip:   3.62 kB
+.output/server/_libs/radix-ui__react-collection.mjs           16.59 kB │ gzip:   3.70 kB
+.output/server/_libs/h3+rou3+srvx.mjs                         16.62 kB │ gzip:   4.80 kB
+.output/server/_ssr/dashboard.settings-DXMoMp9I.mjs           16.88 kB │ gzip:   3.96 kB
+.output/server/_ssr/dashboard.findings-DQjMXfzj.mjs           17.65 kB │ gzip:   4.90 kB
+.output/server/_libs/@radix-ui/react-popover+[...].mjs        18.64 kB │ gzip:   4.63 kB
+.output/server/_libs/radix-ui__react-tooltip.mjs              18.87 kB │ gzip:   4.30 kB
+.output/server/_ssr/dashboard.pipeline-CTtOrOCY.mjs           19.34 kB │ gzip:   4.83 kB
+.output/server/_ssr/router-FFKwM3vG.mjs                       22.67 kB │ gzip:   5.91 kB
+.output/server/_libs/decimal.js-light.mjs                     23.31 kB │ gzip:   6.89 kB
+.output/server/_ssr/api-CnCXihff.mjs                          23.64 kB │ gzip:   7.22 kB
+.output/server/_libs/d3-shape.mjs                             24.60 kB │ gzip:   5.02 kB
+.output/server/_libs/@floating-ui/dom+[...].mjs               25.39 kB │ gzip:   6.57 kB
+.output/server/_libs/@floating-ui/core+[...].mjs              25.56 kB │ gzip:   6.32 kB
+.output/server/_ssr/FindingDetailDialog-z57z3lft.mjs          28.15 kB │ gzip:   6.59 kB
+.output/server/index.mjs                                      28.84 kB │ gzip:   7.37 kB
+.output/server/_libs/@floating-ui/react-dom+[...].mjs         31.30 kB │ gzip:   7.98 kB
+.output/server/_ssr/routes-Dciq3Egh.mjs                       32.22 kB │ gzip:   6.76 kB
+.output/server/_ssr/ModulePage-14wJx56Z.mjs                   33.95 kB │ gzip:   8.93 kB
+.output/server/_libs/supabase__supabase-js.mjs                35.54 kB │ gzip:  10.47 kB
+.output/server/_libs/lucide-react.mjs                         35.59 kB │ gzip:   7.03 kB
+.output/server/_libs/react-smooth.mjs                         37.85 kB │ gzip:   8.15 kB
+.output/server/_ssr/dashboard-B6w55exG.mjs                    42.34 kB │ gzip:   9.16 kB
+.output/server/_libs/@radix-ui/react-select+[...].mjs         46.38 kB │ gzip:   9.77 kB
+.output/server/_libs/supabase__phoenix.mjs                    50.54 kB │ gzip:  12.76 kB
+.output/server/_libs/sonner.mjs                               51.95 kB │ gzip:  11.77 kB
+.output/server/_ssr/dashboard.integrations-DmH1_F75.mjs       56.56 kB │ gzip:  10.55 kB
+.output/server/_libs/d3-scale+[...].mjs                       58.23 kB │ gzip:  12.12 kB
+.output/server/_ssr/server-fPUM9bLL.mjs                       60.15 kB │ gzip:  15.65 kB
+.output/server/_libs/tanstack__query-core.mjs                 66.04 kB │ gzip:  13.94 kB
+.output/server/_libs/supabase__realtime-js+unenv.mjs          80.70 kB │ gzip:  20.58 kB
+.output/server/_libs/tailwind-merge.mjs                       88.13 kB │ gzip:  15.66 kB
+.output/server/_libs/@radix-ui/react-alert-dialog+[...].mjs   93.88 kB │ gzip:  21.37 kB
+.output/server/_libs/supabase__postgrest-js.mjs              105.54 kB │ gzip:  21.68 kB
+.output/server/_libs/@supabase/storage-js+[...].mjs          119.62 kB │ gzip:  22.37 kB
+.output/server/_libs/@tanstack/router-core+[...].mjs         122.31 kB │ gzip:  25.86 kB
+.output/server/_libs/lodash.mjs                              161.81 kB │ gzip:  29.45 kB
+.output/server/_libs/supabase__auth-js.mjs                   312.48 kB │ gzip:  63.71 kB
+.output/server/_libs/recharts+[...].mjs                      515.71 kB │ gzip:  96.73 kB
+.output/server/_libs/@tanstack/react-router+[...].mjs        645.78 kB │ gzip: 136.33 kB
+
+✓ built in 940ms
+[nitro] i Using auto generated worker name: tanstack-start-ts-appdata-local-temp-sf-p2-v4-bae379e2-candidate-secureflow-v2-integrated-secureflow
+i Generated .output/server/wrangler.json
+i Generated .wrangler/deploy/config.json
+i Generated .output/public/_headers
+i Generated .output/nitro.json
+[nitro] √ You can preview this build using npx vite preview
+[nitro] √ You can deploy this build using npx nitro deploy --prebuilt

@@ -1,0 +1,87 @@
+path,change,phase6_sha256,phase7_sha256
+backend/p2/phase06/routes.py,modified,4f27af7b719cae0bb9ca0040a2798da4fb7a9b52fa94fbf637f19508a863a5be,9543b3d4295e99424f873276783ea3d3407f2d57faf6f5863e6b36bb4be8faf3
+backend/p2/phase06/sources.py,modified,9ce1aebb3ab7a9713eebdb4c1363bd6345f016f37d49f83360f6018f59fe341d,f4a1d8eb3191a200766b8d1a76754e4b5ebc1127cdd214b871dee2a398a073df
+secureflow/P2-Context-and-Supply-Chain/P2_ACCEPTANCE_MATRIX.md,modified,a035e0ecca7f6bf0e40bc89bf48d287a75460bfa53cd3c058c731001507462e1,0c1217f1f7296d380c9e739bd0524c400b79dd904025c8e8b8c04944d9da1af1
+secureflow/P2-Context-and-Supply-Chain/P2_INTEGRATION_MANIFEST.md,modified,3b21ad917a9609497b7870d4e53ae9f14730d6dc53b0483f9c5836ba26086421,829a31dd71c3758f8db77514a3c2aa81ed120b7199e7b92a6131d74ade33fcb2
+secureflow/P2-Context-and-Supply-Chain/P2_PROGRESS.md,modified,3e784f5804255217abb13ed48c21c2ba02c077235a8968d065afb0d358dc6f61,8e5231bd21d066dd48117f0c17f7add4300c4be9d8331d648eb884951237aaf1
+secureflow/P2-Context-and-Supply-Chain/Phase-0 (Ground Truth and Safety Net)/PHASE_0_MASTER_FINDINGS_REGISTER.csv,modified,5595153ee9b6640d5d93cbed91d04d450a283573e4501bfc07aef9d13f2bca9a,2ec90ccf561f3302a00e43ca31d382ca38e4889f47d64f919701fe9e3528b472
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_ADVISORY_AND_SIGNAL_VERIFICATION.md,added,,29078560fba7ea4a65094bda65ec451db84a01be893981aaa544541e913a3fb3
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_ALL_PHASES_VERIFICATION.md,added,,5c6b257204a6c28e83c6c0962ddf3d3239deae141b2a7a035031ef9036d5ea9c
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_ARCHITECTURE_AND_DATA_FLOW.md,added,,542ea91e9ad3184c59ee4d18c9919c4540d49c9258c24eff48942c737f3e20b1
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_BASELINE_AND_OWNERSHIP.md,added,,2337752a327b1911f91da7f345933f7a02bdce949a0b098a603dde2ad06b9adb
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_CHANGED_FILES.csv,added,,self checksum recorded in archive manifest
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_CLAUDE_FINDINGS_FINAL_RECONCILIATION.md,added,,448fa5eb8543123dc1004ee0f023f78db9149e443d06c0337670eee1db764a14
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_CODE_QUALITY_REPORT.md,added,,45821390fbc1f1b6357fe6efe8b6211589bcaa06e251d0d4382ed10cb0638845
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_EVIDENCE/after-defensive-replay.log,added,,c4457fe9dee1706cd64e580c1232c2af99bc6945008d60c403e33fa9b772588c
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_EVIDENCE/archives-after.csv,added,,d3880f05ebbf0e9b094756421a3259dd545c64929700cff70e9b3a0e1cc4b94d
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_EVIDENCE/archives-before.csv,added,,d3880f05ebbf0e9b094756421a3259dd545c64929700cff70e9b3a0e1cc4b94d
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_EVIDENCE/backend-compile.log,added,,1605f6535dc5c0db5593fa3612449fa1f9606cd7564ddb5871e91e0a72f939e0
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_EVIDENCE/backend-quality.exit,added,,58353af2c3231222d4d14bbb8a0e3d0cfcd7101a2bf285475cc79eed342d68c2
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_EVIDENCE/baseline-defensive-replay.log,added,,47339ff62a0964c97157602e5c3390b799a0832d2b2b27e1919f7125458579cf
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_EVIDENCE/baseline-inventory.json,added,,6232e559d88cef401a43dd8d80a17031a2667acf3c28220c33b0cfe269f8538a
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_EVIDENCE/benchmark-host.log,added,,8070dfe4c01607ef9cd2127763dda7517ece55d96e8f7939c9298918a778b5b5
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_EVIDENCE/benchmark-resources.log,added,,5b9acefc371dcbca70efaca2184c0ddc310e95dfd390507d87f9f097a42d8c48
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_EVIDENCE/benchmark-summary.json,added,,e2defdadff99261cae81fcd2dc486e9b8aebf0aad9460364853100ddc8e059f9
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_EVIDENCE/benchmark.exit,added,,13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_EVIDENCE/benchmark.log,added,,f63ef3f3ecbeb4d16e18a80336a83c00b796926f9544a4dce07d716393247318
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_EVIDENCE/browser-disabled.log,added,,1ef1a6e69153eafd8855e739552889ed799b7ec9614d559c11da1ab0fdde65fb
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_EVIDENCE/browser-disabled.png,added,,ea6d0a0c82776c6c58a40bad71f396e9a6aba5a5e170fc78e9eec6106546dcaa
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_EVIDENCE/browser-enabled-signals.png,added,,e44c9eebdcea7465684318d16adc1ebcf42ffd0b417ae3bb73a1072d5b7bef2f
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_EVIDENCE/browser-enabled.log,added,,efe848f2000baffe2bbaed525e22a5ede48e9f675ec8f2ff64375a091a4af47e
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_EVIDENCE/browser-enabled.png,added,,a1b09c284a462671fb26ad95fba8e291c73108a1b84288eb9439fec7d3ecd478
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_EVIDENCE/browser-exits.log,added,,60042f82e2ce41008fcd96677d8d74a506646097c702bb02582bb4a2dbed2996
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_EVIDENCE/build-default.log,added,,eb992aecdba9c5be4827e9d7b13d25e7ec19d64be386749bec74d0dbbb90be76
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_EVIDENCE/build-enabled.log,added,,3496573e7bdcf40771edae37f913faaa99da8049d26e28c67eedef71d45398c4
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_EVIDENCE/combined.log,added,,7633d4c71df39662657a5a8f3f640e87f27da441d1206089c68936538a1aeb47
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_EVIDENCE/corpus-hashes.log,added,,402cba26c2b9af698ad7f9655d906ec84c3eb08baf9c8f20f25b2b5cd51ece3a
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_EVIDENCE/disposable-stack-identity.log,added,,c2a82ed9f273b5b1e87cc1a47a42abe9627e61b24a5f2d79a0ac38f5670f5068
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_EVIDENCE/frontend-build.exit,added,,42e582fc33ede083e047b7256e1454092697074d94c72a3bb14cf1ae09fe2283
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_EVIDENCE/frontend-quality.exit,added,,b4d9e6f1c310a7409ed0007820bdbfc5af21b50de91643e321c81e58636185e0
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_EVIDENCE/full-eslint.log,added,,5cb38cd7051fbaf15ac13033dbc29e4895284c96d751d72b723cc702fe195241
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_EVIDENCE/maven-differential.exit,added,,13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_EVIDENCE/maven-differential.log,added,,28b511686d3664d7258d560b718c1c2c1b8ce7276fd47dbc7b377f52ecdfc007
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_EVIDENCE/migrations.log,added,,5a24b92bdc61a78d057386bbc05832318a195816a9f0afcd8c350623ecfbdb4a
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_EVIDENCE/patch-applicability.csv,added,,6284499653d886bc5b1b85bf4b2aaeff32de475becaaccb15a3244de609b2cd7
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_EVIDENCE/phase7-targeted.exit,added,,13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_EVIDENCE/phase7-targeted.log,added,,6490857dc643d5a294b4165513e5c915325142a5b5efa7cb161a7ecc56107580
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_EVIDENCE/proposed-changes.txt,added,,83252660a9c3d4649c43c6c8facfb968b997105c3ac721f310c09bc74eeb8ff9
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_EVIDENCE/reconciliation.json,added,,6ba101fb22b6ddb9a2764f6fcca4464224ee3daa5f563274330b837a3a037924
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_EVIDENCE/recovery-stopped.log,added,,9c9446db2249621a5206d922748d676fea7f024d37706c73f9a82339dd19b560
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_EVIDENCE/recovery.exit,added,,13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_EVIDENCE/recovery.log,added,,26da29010893dfe774db77c3a2146a80126253f039f2d2af5204793a5640999d
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_EVIDENCE/ruff-format-p2.log,added,,f917cbec74953cfc385ce502596649a0c63631c8b10760a723d2e448c6d93f79
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_EVIDENCE/ruff-full.log,added,,b06d8eec9b46c9355ecc58720941aaf4f2612591861089d525f599f849dcee0a
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_EVIDENCE/ruff-p2.log,added,,a4443afdcfb6d7363adb285762515ccf7cf50473b1a05c20c1a50f6bed4d26b0
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_EVIDENCE/services-after.log,added,,ad28bd2f797410c3c9c08dd5f5bacf421281dc5d15547f411e718da6882f5a7d
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_EVIDENCE/services-before.log,added,,ad28bd2f797410c3c9c08dd5f5bacf421281dc5d15547f411e718da6882f5a7d
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_EVIDENCE/signal-summary.json,added,,5b5f7d88c1482bf7dae6c7a0d90ede3687fea5bc024de827879d2f712014d2d2
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_EVIDENCE/t01.exit,added,,13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_EVIDENCE/t01.log,added,,a4af6875f1010e53d9c54f93738e5fd1e3187cb3f8ab292bb93081726aa9eb41
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_EVIDENCE/typescript.log,added,,e5046545a3a9fcc0cf6950c9402c78a2b227f07a6a658d2a0c1fbc5f4a194da0
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_EXTERNAL_DEPENDENCIES_AND_OWNERS.md,added,,74ad6405417642b724920f9d47eb3c36bdd72fd8126829169ea2522958dde975
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_FINAL_ACCEPTANCE_MATRIX.md,added,,d29daf0a41d7b3b999df8d1aaf706929c5466bd5475672f9dd1cc64d390ca0f0
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_FINAL_COMPLETION_REPORT.md,added,,9ec606ae96c852340a8c04e8c3a8cdca805e55042e774f5b4a45e08671bf3a67
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_FINAL_FINDINGS_REGISTER.csv,added,,6f8cca62eafbb7e90ac7593af0a9d49756cdb943048a6e2ae8e3ea701ba70172
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_FRONTEND_VERIFICATION.md,added,,b7deff48aede125d762b48f45931d7f9b8360572dbcf671ff591fe6121277e7a
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_GRAPH_REBUILD_RUNBOOK.md,added,,eb8378ca03fc693f5ef1001b1103b036d0f77e278b476c187eee2776fe64532a
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_HISTORICAL_FAILURES_AND_SKIPS.md,added,,7eb31e46e129267a821f58467531229e3bfc960a740861191b133e773bec4e3b
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_HOST_INTEGRATION_IMPACT.md,added,,0bdde86a78d8e68a6b9e9b71f916879ef2971b8311b348d8d67e653e4afb92f2
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_INDEPENDENT_AUDIT_READINESS.md,added,,fa06777cd3c384ebac811dd6b5adb26ecc901a2294cbe4b6ca5cc18b6711632a
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_MIGRATION_AND_RECOVERY_REPORT.md,added,,47c9c965488a8cb10cdda2d77f9686e0c705e90b10e89d68c37c809aadf4c346
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_PENDING_INTEGRATION_PATCHES.md,added,,bd0d4d91e85acd669e306fd6330ec12f8322ef792333195871f7aa22cd02cec5
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_PERFORMANCE_BENCHMARK.md,added,,931ea444902a75b585660fbd55a96e00da36076d8fcc11fd9414935c954ae56e
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_PERFORMANCE_RAW_RESULTS.csv,added,,617c69ba69b44c30e433d813359d27f6e2e07433de04337a3a1a25e3a79f7749
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_PRODUCTION_READINESS_CHECKLIST.md,added,,f0479b05ea97e5b292e9ec1ea291d684a9dee171494929c402f031e8cc59e803
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_REGRESSION_RESULTS.md,added,,75d754dd6ac845b84ca8981de03f17f1a1cd78b8fdd000e19536511697aef939
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_REQUIREMENTS_TRACEABILITY_MATRIX.csv,added,,4ef0300af0cbb277920b93d6c72b759ad19df0e7dcc30e58acb60120083c5ab7
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_ROLLBACK_AND_RECOVERY_GUIDE.md,added,,0008ff18d1a5272aeb47e6dbb8d8bc8810802a6820b692ade68fbbf2fd458c2e
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_ROUTE_AUTHORIZATION_MATRIX.csv,added,,9d95a2d334005b331658ed419ffc8419b988fa34d6c09369ffc7b78cf480aa2f
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_S06_FINAL_DECISION_STATUS.md,added,,47be6f6a09a36f0a147a483045a8a4000eba66ff0cd2942788a470832a482efe
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_SECURITY_FINDINGS_REGISTER.csv,added,,ab46195aef60a4295e04b989d14f13fa82d1494f50e2a93f3ee5affdf62da63c
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_SECURITY_REVIEW.md,added,,3e78762e852679705ebab7c304fb4aab7396bce5e9de5f9c2c6a16ab69da2f39
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_SERVICE_HEALTH_AND_STARTUP.md,added,,eeae4edd032d2eac630db1eb698c343f98832069156ce8ef29a60cdae73bc391
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/PHASE_7_TENANT_ISOLATION_REPORT.md,added,,4a6b672a8d502124eac2683871d6b581ccb39543403cbef3a7b973d44a179a7e
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/benchmark_graph.py,added,,ad8571147f49f193b3a49f2b919b67fb72ca572e11031788c082185fc27a1aee
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/test_phase7_advisory_integrity.py,added,,dec084b6cb6b647157b8d1f527cb31432a86385748acb1cb39d95be6aaa14949
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/test_route_acceptance.py,modified,7fe9f01209cdf98d4a49acc4e82026811dc7b4d095935f9f9b61dfd71b32233e,25e802a959265fa5526a1c8420d11547d45823df3f2936266be0da785b823dcb
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/verification/BENCHMARK_PLAN.md,added,,f8cd2ba6edce387dc88e2bd8b7b6d9379f8a482c05e8d674c5f02046ef75b9e6

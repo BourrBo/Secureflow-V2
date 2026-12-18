@@ -1,0 +1,15 @@
+          tablename          | rowsecurity | authenticated_select | authenticated_insert | authenticated_update | authenticated_delete 
+-----------------------------+-------------+----------------------+----------------------+----------------------+----------------------
+ evidence_holds              | t           | f                    | f                    | f                    | f
+ graph_edges                 | t           | t                    | f                    | f                    | f
+ graph_nodes                 | t           | t                    | f                    | f                    | f
+ graph_snapshots             | t           | t                    | f                    | f                    | f
+ openvex_imports             | t           | f                    | f                    | f                    | f
+ publisher_grants            | t           | f                    | f                    | f                    | f
+ sbom_capture_state          | t           | f                    | f                    | f                    | f
+ sbom_documents              | t           | t                    | f                    | f                    | f
+ vex_publication_withdrawals | t           | f                    | f                    | f                    | f
+ vex_publications            | t           | f                    | f                    | f                    | f
+ vex_reviews                 | t           | t                    | f                    | f                    | f
+(11 rows)
+

@@ -1,0 +1,8 @@
+CSAF schema SHA-256 29c114b35b0a30831f1674f2ab8b3ed9b2890cfeaa63b924ac6ed9d70ef44262
+vexctl SHA-256 af3fb09d2a3dc4f2ac2db70e7877b2da3b9650aa74cd2347a1a2b7885bf7fcfe
+PASS strict CycloneDX 1.5 round-trip
+PASS strict CycloneDX 1.6 round-trip
+PASS CSAF schema and OpenVEX/vexctl round-trip for affected
+PASS CSAF schema and OpenVEX/vexctl round-trip for not_affected
+PASS CSAF schema and OpenVEX/vexctl round-trip for fixed
+PASS CSAF schema and OpenVEX/vexctl round-trip for under_investigation

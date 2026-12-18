@@ -1,0 +1,22 @@
+.....                                                                    [100%]
+============================== warnings summary ===============================
+test_patch_candidate.py::test_provider_candidate_preserves_authorization_and_digest_capture
+  C:\Users\sujal\AppData\Local\Temp\sf-v5-5c113d6c\isolated-patch\backend\integrations\app.py:148: DeprecationWarning: 
+          on_event is deprecated, use lifespan event handlers instead.
+  
+          Read more about it in the
+          [FastAPI docs for Lifespan Events](https://fastapi.tiangolo.com/advanced/events/).
+          
+    @app.on_event("startup")
+
+test_patch_candidate.py::test_provider_candidate_preserves_authorization_and_digest_capture
+  C:\Users\sujal\AppData\Local\Temp\SecureFlow-V2-P2-Second-Independent-Audit-20261203-28bba9f9\venv\Lib\site-packages\fastapi\applications.py:4681: DeprecationWarning: 
+          on_event is deprecated, use lifespan event handlers instead.
+  
+          Read more about it in the
+          [FastAPI docs for Lifespan Events](https://fastapi.tiangolo.com/advanced/events/).
+          
+    return self.router.on_event(event_type)  # ty: ignore[deprecated]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+5 passed, 2 warnings in 0.97s

@@ -1,0 +1,35 @@
+{
+  "before": {
+    "passed": 376,
+    "failure": 3,
+    "skipped": 2
+  },
+  "after": {
+    "passed": 385,
+    "failure": 3,
+    "skipped": 2
+  },
+  "phase_0_before": 21,
+  "phase_0_after": 30,
+  "original_ids_before_after": [180, 180],
+  "existing_phase_ids_before_after": [152, 152],
+  "new_passing_phase_0_ids": [
+    "Phase-0 (Ground Truth and Safety Net)/test_characterization.py::test_failed_capture_does_not_save_a_complete_document",
+    "Phase-0 (Ground Truth and Safety Net)/test_characterization.py::test_malformed_scanner_output_is_not_a_clean_scan[run_container_scan-example.invalid/synthetic:1-JSONDecodeError]",
+    "Phase-0 (Ground Truth and Safety Net)/test_characterization.py::test_malformed_scanner_output_is_not_a_clean_scan[run_trivy-synthetic-repo-RuntimeError]",
+    "Phase-0 (Ground Truth and Safety Net)/test_characterization.py::test_missing_scanner_metadata_has_stable_defaults[normalize_container_findings-defaults1]",
+    "Phase-0 (Ground Truth and Safety Net)/test_characterization.py::test_missing_scanner_metadata_has_stable_defaults[normalize_trivy_findings-defaults0]",
+    "Phase-0 (Ground Truth and Safety Net)/test_characterization.py::test_purl_inventory_and_coverage_canary[False-complete]",
+    "Phase-0 (Ground Truth and Safety Net)/test_characterization.py::test_purl_inventory_and_coverage_canary[True-partial]",
+    "Phase-0 (Ground Truth and Safety Net)/test_contracts.py::test_graph_node_fixture_matches_runtime_and_typescript",
+    "Phase-0 (Ground Truth and Safety Net)/test_contracts.py::test_reachability_scanner_statuses_match_typescript"
+  ],
+  "linked_original_security_regressions_passing": 19,
+  "inherited_nonpassing": {
+    "tests/test_binary_limits.py::TestIsolationLimits::test_child_gets_the_scaled_cap": "failure",
+    "tests/test_binary_limits.py::TestIsolationLimits::test_real_child_is_actually_memory_capped": "skipped",
+    "tests/test_binary_limits.py::test_large_apk_end_to_end": "skipped",
+    "tests/test_binary_scanners.py::TestUploadIntake::test_valid_apk_and_exe_saved_with_server_chosen_name": "failure",
+    "tests/test_code_context.py::test_symlink_escaping_scan_root_is_refused": "failure"
+  }
+}

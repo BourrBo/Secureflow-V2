@@ -1,0 +1,3089 @@
+{
+  "anchor": "2026-01-02T12:00:00+00:00",
+  "cases": [
+    {
+      "category": "typosquat",
+      "evidence_class": "synthetic",
+      "expected": "candidate",
+      "id": "substitution",
+      "products": [
+        "pkg:npm/fixtxre@1"
+      ],
+      "records": [
+        {
+          "kind": "registry",
+          "maintainer": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "observed_at": "2026-01-02T11:00:00+00:00",
+          "product": "pkg:npm/fixtxre@1",
+          "publisher": "registry",
+          "source_at": "2026-01-02T11:00:00+00:00",
+          "source_url": "https://registry.example.invalid/record/1",
+          "state": "exists"
+        },
+        {
+          "kind": "reference",
+          "maintainer": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "observed_at": "2026-01-02T10:00:00+00:00",
+          "product": "pkg:npm/fixture@1",
+          "publisher": "reference",
+          "source_at": "2026-01-02T10:00:00+00:00",
+          "source_url": "https://reference.example.invalid/record/1",
+          "state": "known"
+        }
+      ]
+    },
+    {
+      "category": "typosquat",
+      "evidence_class": "synthetic",
+      "expected": "candidate",
+      "id": "insertion",
+      "products": [
+        "pkg:npm/fixturre@1"
+      ],
+      "records": [
+        {
+          "kind": "registry",
+          "maintainer": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "observed_at": "2026-01-02T11:00:00+00:00",
+          "product": "pkg:npm/fixturre@1",
+          "publisher": "registry",
+          "source_at": "2026-01-02T11:00:00+00:00",
+          "source_url": "https://registry.example.invalid/record/1",
+          "state": "exists"
+        },
+        {
+          "kind": "reference",
+          "maintainer": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "observed_at": "2026-01-02T10:00:00+00:00",
+          "product": "pkg:npm/fixture@1",
+          "publisher": "reference",
+          "source_at": "2026-01-02T10:00:00+00:00",
+          "source_url": "https://reference.example.invalid/record/1",
+          "state": "known"
+        }
+      ]
+    },
+    {
+      "category": "typosquat",
+      "evidence_class": "synthetic",
+      "expected": "candidate",
+      "id": "deletion",
+      "products": [
+        "pkg:npm/fixtre@1"
+      ],
+      "records": [
+        {
+          "kind": "registry",
+          "maintainer": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "observed_at": "2026-01-02T11:00:00+00:00",
+          "product": "pkg:npm/fixtre@1",
+          "publisher": "registry",
+          "source_at": "2026-01-02T11:00:00+00:00",
+          "source_url": "https://registry.example.invalid/record/1",
+          "state": "exists"
+        },
+        {
+          "kind": "reference",
+          "maintainer": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "observed_at": "2026-01-02T10:00:00+00:00",
+          "product": "pkg:npm/fixture@1",
+          "publisher": "reference",
+          "source_at": "2026-01-02T10:00:00+00:00",
+          "source_url": "https://reference.example.invalid/record/1",
+          "state": "known"
+        }
+      ]
+    },
+    {
+      "category": "typosquat",
+      "evidence_class": "synthetic",
+      "expected": "candidate",
+      "id": "transposition",
+      "products": [
+        "pkg:npm/fitxure@1"
+      ],
+      "records": [
+        {
+          "kind": "registry",
+          "maintainer": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "observed_at": "2026-01-02T11:00:00+00:00",
+          "product": "pkg:npm/fitxure@1",
+          "publisher": "registry",
+          "source_at": "2026-01-02T11:00:00+00:00",
+          "source_url": "https://registry.example.invalid/record/1",
+          "state": "exists"
+        },
+        {
+          "kind": "reference",
+          "maintainer": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "observed_at": "2026-01-02T10:00:00+00:00",
+          "product": "pkg:npm/fixture@1",
+          "publisher": "reference",
+          "source_at": "2026-01-02T10:00:00+00:00",
+          "source_url": "https://reference.example.invalid/record/1",
+          "state": "known"
+        }
+      ]
+    },
+    {
+      "category": "typosquat",
+      "evidence_class": "synthetic",
+      "expected": "candidate",
+      "id": "separator",
+      "products": [
+        "pkg:npm/fixturelabs@1"
+      ],
+      "records": [
+        {
+          "kind": "registry",
+          "maintainer": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "observed_at": "2026-01-02T11:00:00+00:00",
+          "product": "pkg:npm/fixturelabs@1",
+          "publisher": "registry",
+          "source_at": "2026-01-02T11:00:00+00:00",
+          "source_url": "https://registry.example.invalid/record/1",
+          "state": "exists"
+        },
+        {
+          "kind": "reference",
+          "maintainer": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "observed_at": "2026-01-02T10:00:00+00:00",
+          "product": "pkg:npm/fixture-labs@1",
+          "publisher": "reference",
+          "source_at": "2026-01-02T10:00:00+00:00",
+          "source_url": "https://reference.example.invalid/record/1",
+          "state": "known"
+        }
+      ]
+    },
+    {
+      "category": "typosquat",
+      "evidence_class": "synthetic",
+      "expected": "candidate",
+      "id": "npm_scope",
+      "products": [
+        "pkg:npm/%40fixture/fitxure@1"
+      ],
+      "records": [
+        {
+          "kind": "registry",
+          "maintainer": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "observed_at": "2026-01-02T11:00:00+00:00",
+          "product": "pkg:npm/%40fixture/fitxure@1",
+          "publisher": "registry",
+          "source_at": "2026-01-02T11:00:00+00:00",
+          "source_url": "https://registry.example.invalid/record/1",
+          "state": "exists"
+        },
+        {
+          "kind": "reference",
+          "maintainer": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "observed_at": "2026-01-02T10:00:00+00:00",
+          "product": "pkg:npm/%40fixture/fixture@1",
+          "publisher": "reference",
+          "source_at": "2026-01-02T10:00:00+00:00",
+          "source_url": "https://reference.example.invalid/record/1",
+          "state": "known"
+        }
+      ]
+    },
+    {
+      "category": "typosquat",
+      "evidence_class": "synthetic",
+      "expected": "candidate",
+      "id": "maven_artifact",
+      "products": [
+        "pkg:maven/fixture/fitxure@1"
+      ],
+      "records": [
+        {
+          "kind": "registry",
+          "maintainer": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "observed_at": "2026-01-02T11:00:00+00:00",
+          "product": "pkg:maven/fixture/fitxure@1",
+          "publisher": "registry",
+          "source_at": "2026-01-02T11:00:00+00:00",
+          "source_url": "https://registry.example.invalid/record/1",
+          "state": "exists"
+        },
+        {
+          "kind": "reference",
+          "maintainer": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "observed_at": "2026-01-02T10:00:00+00:00",
+          "product": "pkg:maven/fixture/fixture@1",
+          "publisher": "reference",
+          "source_at": "2026-01-02T10:00:00+00:00",
+          "source_url": "https://reference.example.invalid/record/1",
+          "state": "known"
+        }
+      ]
+    },
+    {
+      "category": "typosquat",
+      "evidence_class": "synthetic",
+      "expected": "candidate",
+      "id": "composer_vendor",
+      "products": [
+        "pkg:composer/fixture/fitxure@1"
+      ],
+      "records": [
+        {
+          "kind": "registry",
+          "maintainer": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "observed_at": "2026-01-02T11:00:00+00:00",
+          "product": "pkg:composer/fixture/fitxure@1",
+          "publisher": "registry",
+          "source_at": "2026-01-02T11:00:00+00:00",
+          "source_url": "https://registry.example.invalid/record/1",
+          "state": "exists"
+        },
+        {
+          "kind": "reference",
+          "maintainer": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "observed_at": "2026-01-02T10:00:00+00:00",
+          "product": "pkg:composer/fixture/fixture@1",
+          "publisher": "reference",
+          "source_at": "2026-01-02T10:00:00+00:00",
+          "source_url": "https://reference.example.invalid/record/1",
+          "state": "known"
+        }
+      ]
+    },
+    {
+      "category": "typosquat",
+      "evidence_class": "synthetic",
+      "expected": "candidate",
+      "id": "nuget_identity",
+      "products": [
+        "pkg:nuget/fitxure@1"
+      ],
+      "records": [
+        {
+          "kind": "registry",
+          "maintainer": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "observed_at": "2026-01-02T11:00:00+00:00",
+          "product": "pkg:nuget/fitxure@1",
+          "publisher": "registry",
+          "source_at": "2026-01-02T11:00:00+00:00",
+          "source_url": "https://registry.example.invalid/record/1",
+          "state": "exists"
+        },
+        {
+          "kind": "reference",
+          "maintainer": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "observed_at": "2026-01-02T10:00:00+00:00",
+          "product": "pkg:nuget/fixture@1",
+          "publisher": "reference",
+          "source_at": "2026-01-02T10:00:00+00:00",
+          "source_url": "https://reference.example.invalid/record/1",
+          "state": "known"
+        }
+      ]
+    },
+    {
+      "category": "typosquat",
+      "evidence_class": "synthetic",
+      "expected": "candidate",
+      "id": "pypi_identity",
+      "products": [
+        "pkg:pypi/fitxure@1"
+      ],
+      "records": [
+        {
+          "kind": "registry",
+          "maintainer": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "observed_at": "2026-01-02T11:00:00+00:00",
+          "product": "pkg:pypi/fitxure@1",
+          "publisher": "registry",
+          "source_at": "2026-01-02T11:00:00+00:00",
+          "source_url": "https://registry.example.invalid/record/1",
+          "state": "exists"
+        },
+        {
+          "kind": "reference",
+          "maintainer": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "observed_at": "2026-01-02T10:00:00+00:00",
+          "product": "pkg:pypi/fixture@1",
+          "publisher": "reference",
+          "source_at": "2026-01-02T10:00:00+00:00",
+          "source_url": "https://reference.example.invalid/record/1",
+          "state": "known"
+        }
+      ]
+    },
+    {
+      "category": "typosquat",
+      "evidence_class": "synthetic",
+      "expected": "candidate",
+      "id": "ruby_identity",
+      "products": [
+        "pkg:gem/fitxure@1"
+      ],
+      "records": [
+        {
+          "kind": "registry",
+          "maintainer": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "observed_at": "2026-01-02T11:00:00+00:00",
+          "product": "pkg:gem/fitxure@1",
+          "publisher": "registry",
+          "source_at": "2026-01-02T11:00:00+00:00",
+          "source_url": "https://registry.example.invalid/record/1",
+          "state": "exists"
+        },
+        {
+          "kind": "reference",
+          "maintainer": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "observed_at": "2026-01-02T10:00:00+00:00",
+          "product": "pkg:gem/fixture@1",
+          "publisher": "reference",
+          "source_at": "2026-01-02T10:00:00+00:00",
+          "source_url": "https://reference.example.invalid/record/1",
+          "state": "known"
+        }
+      ]
+    },
+    {
+      "category": "typosquat",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "same_identity",
+      "products": [
+        "pkg:npm/fixture@1"
+      ],
+      "records": [
+        {
+          "kind": "registry",
+          "maintainer": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "observed_at": "2026-01-02T11:00:00+00:00",
+          "product": "pkg:npm/fixture@1",
+          "publisher": "registry",
+          "source_at": "2026-01-02T11:00:00+00:00",
+          "source_url": "https://registry.example.invalid/record/1",
+          "state": "exists"
+        },
+        {
+          "kind": "reference",
+          "maintainer": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "observed_at": "2026-01-02T10:00:00+00:00",
+          "product": "pkg:npm/fixture@2",
+          "publisher": "reference",
+          "source_at": "2026-01-02T10:00:00+00:00",
+          "source_url": "https://reference.example.invalid/record/1",
+          "state": "known"
+        }
+      ]
+    },
+    {
+      "category": "typosquat",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "different_name",
+      "products": [
+        "pkg:npm/fixture@1"
+      ],
+      "records": [
+        {
+          "kind": "registry",
+          "maintainer": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "observed_at": "2026-01-02T11:00:00+00:00",
+          "product": "pkg:npm/fixture@1",
+          "publisher": "registry",
+          "source_at": "2026-01-02T11:00:00+00:00",
+          "source_url": "https://registry.example.invalid/record/1",
+          "state": "exists"
+        },
+        {
+          "kind": "reference",
+          "maintainer": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "observed_at": "2026-01-02T10:00:00+00:00",
+          "product": "pkg:npm/unrelated@1",
+          "publisher": "reference",
+          "source_at": "2026-01-02T10:00:00+00:00",
+          "source_url": "https://reference.example.invalid/record/1",
+          "state": "known"
+        }
+      ]
+    },
+    {
+      "category": "typosquat",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "same_maintainer",
+      "products": [
+        "pkg:npm/fitxure@1"
+      ],
+      "records": [
+        {
+          "kind": "registry",
+          "maintainer": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "observed_at": "2026-01-02T11:00:00+00:00",
+          "product": "pkg:npm/fitxure@1",
+          "publisher": "registry",
+          "source_at": "2026-01-02T11:00:00+00:00",
+          "source_url": "https://registry.example.invalid/record/1",
+          "state": "exists"
+        },
+        {
+          "kind": "reference",
+          "maintainer": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "observed_at": "2026-01-02T10:00:00+00:00",
+          "product": "pkg:npm/fixture@1",
+          "publisher": "reference",
+          "source_at": "2026-01-02T10:00:00+00:00",
+          "source_url": "https://reference.example.invalid/record/1",
+          "state": "known"
+        }
+      ]
+    },
+    {
+      "category": "typosquat",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "registry_absent",
+      "products": [
+        "pkg:npm/fitxure@1"
+      ],
+      "records": [
+        {
+          "kind": "registry",
+          "maintainer": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "observed_at": "2026-01-02T11:00:00+00:00",
+          "product": "pkg:npm/fitxure@1",
+          "publisher": "registry",
+          "source_at": "2026-01-02T11:00:00+00:00",
+          "source_url": "https://registry.example.invalid/record/1",
+          "state": "absent"
+        },
+        {
+          "kind": "reference",
+          "maintainer": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "observed_at": "2026-01-02T10:00:00+00:00",
+          "product": "pkg:npm/fixture@1",
+          "publisher": "reference",
+          "source_at": "2026-01-02T10:00:00+00:00",
+          "source_url": "https://reference.example.invalid/record/1",
+          "state": "known"
+        }
+      ]
+    },
+    {
+      "category": "typosquat",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "registry_timeout",
+      "products": [
+        "pkg:npm/fitxure@1"
+      ],
+      "records": [
+        {
+          "kind": "registry",
+          "maintainer": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "observed_at": "2026-01-02T11:00:00+00:00",
+          "product": "pkg:npm/fitxure@1",
+          "publisher": "registry",
+          "source_at": "2026-01-02T11:00:00+00:00",
+          "source_url": "https://registry.example.invalid/record/1",
+          "state": "timeout"
+        },
+        {
+          "kind": "reference",
+          "maintainer": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "observed_at": "2026-01-02T10:00:00+00:00",
+          "product": "pkg:npm/fixture@1",
+          "publisher": "reference",
+          "source_at": "2026-01-02T10:00:00+00:00",
+          "source_url": "https://reference.example.invalid/record/1",
+          "state": "known"
+        }
+      ]
+    },
+    {
+      "category": "typosquat",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "foreign_namespace",
+      "products": [
+        "pkg:maven/other/fitxure@1"
+      ],
+      "records": [
+        {
+          "kind": "registry",
+          "maintainer": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "observed_at": "2026-01-02T11:00:00+00:00",
+          "product": "pkg:maven/other/fitxure@1",
+          "publisher": "registry",
+          "source_at": "2026-01-02T11:00:00+00:00",
+          "source_url": "https://registry.example.invalid/record/1",
+          "state": "exists"
+        },
+        {
+          "kind": "reference",
+          "maintainer": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "observed_at": "2026-01-02T10:00:00+00:00",
+          "product": "pkg:maven/fixture/fixture@1",
+          "publisher": "reference",
+          "source_at": "2026-01-02T10:00:00+00:00",
+          "source_url": "https://reference.example.invalid/record/1",
+          "state": "known"
+        }
+      ]
+    },
+    {
+      "category": "typosquat",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "foreign_ecosystem",
+      "products": [
+        "pkg:gem/fitxure@1"
+      ],
+      "records": [
+        {
+          "kind": "registry",
+          "maintainer": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "observed_at": "2026-01-02T11:00:00+00:00",
+          "product": "pkg:gem/fitxure@1",
+          "publisher": "registry",
+          "source_at": "2026-01-02T11:00:00+00:00",
+          "source_url": "https://registry.example.invalid/record/1",
+          "state": "exists"
+        },
+        {
+          "kind": "reference",
+          "maintainer": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "observed_at": "2026-01-02T10:00:00+00:00",
+          "product": "pkg:npm/fixture@1",
+          "publisher": "reference",
+          "source_at": "2026-01-02T10:00:00+00:00",
+          "source_url": "https://reference.example.invalid/record/1",
+          "state": "known"
+        }
+      ]
+    },
+    {
+      "category": "typosquat",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "stale_reference",
+      "products": [
+        "pkg:npm/fitxure@1"
+      ],
+      "records": [
+        {
+          "kind": "registry",
+          "maintainer": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "observed_at": "2026-01-02T11:00:00+00:00",
+          "product": "pkg:npm/fitxure@1",
+          "publisher": "registry",
+          "source_at": "2026-01-02T11:00:00+00:00",
+          "source_url": "https://registry.example.invalid/record/1",
+          "state": "exists"
+        },
+        {
+          "kind": "reference",
+          "maintainer": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "observed_at": "2025-12-30T11:00:00+00:00",
+          "product": "pkg:npm/fixture@1",
+          "publisher": "reference",
+          "source_at": "2025-12-30T11:00:00+00:00",
+          "source_url": "https://reference.example.invalid/record/1",
+          "state": "known"
+        }
+      ]
+    },
+    {
+      "category": "typosquat",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "unapproved_reference",
+      "products": [
+        "pkg:npm/fitxure@1"
+      ],
+      "records": [
+        {
+          "kind": "registry",
+          "maintainer": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "observed_at": "2026-01-02T11:00:00+00:00",
+          "product": "pkg:npm/fitxure@1",
+          "publisher": "registry",
+          "source_at": "2026-01-02T11:00:00+00:00",
+          "source_url": "https://registry.example.invalid/record/1",
+          "state": "exists"
+        },
+        {
+          "kind": "reference",
+          "maintainer": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "observed_at": "2026-01-02T10:00:00+00:00",
+          "product": "pkg:npm/fixture@1",
+          "publisher": "reference",
+          "source_at": "2026-01-02T10:00:00+00:00",
+          "source_url": "https://untrusted.example.invalid/record/1",
+          "state": "known"
+        }
+      ]
+    },
+    {
+      "category": "typosquat",
+      "evidence_class": "synthetic",
+      "expected": "authoritative",
+      "id": "reviewed_confirmation",
+      "products": [
+        "pkg:npm/fitxure@1"
+      ],
+      "records": [
+        {
+          "category": "typosquat",
+          "kind": "review",
+          "observed_at": "2026-01-02T11:00:00+00:00",
+          "product": "pkg:npm/fitxure@1",
+          "publisher": "review",
+          "source_at": "2026-01-02T11:00:00+00:00",
+          "source_url": "https://review.example.invalid/record/1",
+          "state": "confirmed"
+        }
+      ]
+    },
+    {
+      "category": "typosquat",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "no_reference",
+      "products": [
+        "pkg:npm/fitxure@1"
+      ],
+      "records": [
+        {
+          "kind": "registry",
+          "maintainer": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "observed_at": "2026-01-02T11:00:00+00:00",
+          "product": "pkg:npm/fitxure@1",
+          "publisher": "registry",
+          "source_at": "2026-01-02T11:00:00+00:00",
+          "source_url": "https://registry.example.invalid/record/1",
+          "state": "exists"
+        }
+      ]
+    },
+    {
+      "category": "slopsquat",
+      "evidence_class": "synthetic",
+      "expected": "candidate",
+      "id": "timed_absence",
+      "products": [
+        "pkg:npm/fixture-recommendation@1"
+      ],
+      "records": [
+        {
+          "kind": "recommendation",
+          "observed_at": "2026-01-02T06:00:00+00:00",
+          "product": "pkg:npm/fixture-recommendation@1",
+          "publisher": "recommendation",
+          "scope": {
+            "owner": "fixture-owner",
+            "project_id": 1,
+            "sbom_digest": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+            "scan_id": 2
+          },
+          "source_at": "2026-01-02T06:00:00+00:00",
+          "source_url": "https://recommendation.example.invalid/record/1",
+          "state": "ai_attested"
+        },
+        {
+          "kind": "registry",
+          "observed_at": "2026-01-02T07:00:00+00:00",
+          "product": "pkg:npm/fixture-recommendation@1",
+          "publisher": "registry",
+          "source_at": "2026-01-02T07:00:00+00:00",
+          "source_url": "https://registry.example.invalid/record/1",
+          "state": "absent"
+        }
+      ]
+    },
+    {
+      "category": "slopsquat",
+      "evidence_class": "synthetic",
+      "expected": "candidate",
+      "id": "later_registration",
+      "products": [
+        "pkg:npm/fixture-recommendation@1"
+      ],
+      "records": [
+        {
+          "kind": "recommendation",
+          "observed_at": "2026-01-02T06:00:00+00:00",
+          "product": "pkg:npm/fixture-recommendation@1",
+          "publisher": "recommendation",
+          "scope": {
+            "owner": "fixture-owner",
+            "project_id": 1,
+            "sbom_digest": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+            "scan_id": 2
+          },
+          "source_at": "2026-01-02T06:00:00+00:00",
+          "source_url": "https://recommendation.example.invalid/record/1",
+          "state": "ai_attested"
+        },
+        {
+          "kind": "registry",
+          "observed_at": "2026-01-02T07:00:00+00:00",
+          "product": "pkg:npm/fixture-recommendation@1",
+          "publisher": "registry",
+          "source_at": "2026-01-02T07:00:00+00:00",
+          "source_url": "https://registry.example.invalid/record/1",
+          "state": "absent"
+        },
+        {
+          "kind": "registry",
+          "observed_at": "2026-01-02T09:00:00+00:00",
+          "product": "pkg:npm/fixture-recommendation@1",
+          "publisher": "registry",
+          "source_at": "2026-01-02T09:00:00+00:00",
+          "source_url": "https://registry.example.invalid/record/1",
+          "state": "exists"
+        }
+      ]
+    },
+    {
+      "category": "slopsquat",
+      "evidence_class": "synthetic",
+      "expected": "candidate",
+      "id": "duplicate_absence",
+      "products": [
+        "pkg:npm/fixture-recommendation@1"
+      ],
+      "records": [
+        {
+          "kind": "recommendation",
+          "observed_at": "2026-01-02T06:00:00+00:00",
+          "product": "pkg:npm/fixture-recommendation@1",
+          "publisher": "recommendation",
+          "scope": {
+            "owner": "fixture-owner",
+            "project_id": 1,
+            "sbom_digest": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+            "scan_id": 2
+          },
+          "source_at": "2026-01-02T06:00:00+00:00",
+          "source_url": "https://recommendation.example.invalid/record/1",
+          "state": "ai_attested"
+        },
+        {
+          "kind": "registry",
+          "observed_at": "2026-01-02T07:00:00+00:00",
+          "product": "pkg:npm/fixture-recommendation@1",
+          "publisher": "registry",
+          "source_at": "2026-01-02T07:00:00+00:00",
+          "source_url": "https://registry.example.invalid/record/1",
+          "state": "absent"
+        },
+        {
+          "kind": "registry",
+          "observed_at": "2026-01-02T07:00:00+00:00",
+          "product": "pkg:npm/fixture-recommendation@1",
+          "publisher": "registry",
+          "source_at": "2026-01-02T07:00:00+00:00",
+          "source_url": "https://registry.example.invalid/record/1",
+          "state": "absent"
+        }
+      ]
+    },
+    {
+      "category": "slopsquat",
+      "evidence_class": "synthetic",
+      "expected": "candidate",
+      "id": "lookup_at_limit",
+      "products": [
+        "pkg:npm/fixture-recommendation@1"
+      ],
+      "records": [
+        {
+          "kind": "recommendation",
+          "observed_at": "2026-01-01T08:00:00+00:00",
+          "product": "pkg:npm/fixture-recommendation@1",
+          "publisher": "recommendation",
+          "scope": {
+            "owner": "fixture-owner",
+            "project_id": 1,
+            "sbom_digest": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+            "scan_id": 2
+          },
+          "source_at": "2026-01-01T08:00:00+00:00",
+          "source_url": "https://recommendation.example.invalid/record/1",
+          "state": "ai_attested"
+        },
+        {
+          "kind": "registry",
+          "observed_at": "2026-01-02T08:00:00+00:00",
+          "product": "pkg:npm/fixture-recommendation@1",
+          "publisher": "registry",
+          "source_at": "2026-01-02T08:00:00+00:00",
+          "source_url": "https://registry.example.invalid/record/1",
+          "state": "absent"
+        }
+      ]
+    },
+    {
+      "category": "slopsquat",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "legitimate_existing",
+      "products": [
+        "pkg:npm/fixture-recommendation@1"
+      ],
+      "records": [
+        {
+          "kind": "recommendation",
+          "observed_at": "2026-01-02T06:00:00+00:00",
+          "product": "pkg:npm/fixture-recommendation@1",
+          "publisher": "recommendation",
+          "scope": {
+            "owner": "fixture-owner",
+            "project_id": 1,
+            "sbom_digest": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+            "scan_id": 2
+          },
+          "source_at": "2026-01-02T06:00:00+00:00",
+          "source_url": "https://recommendation.example.invalid/record/1",
+          "state": "ai_attested"
+        },
+        {
+          "kind": "registry",
+          "observed_at": "2026-01-02T09:00:00+00:00",
+          "product": "pkg:npm/fixture-recommendation@1",
+          "publisher": "registry",
+          "source_at": "2026-01-02T09:00:00+00:00",
+          "source_url": "https://registry.example.invalid/record/1",
+          "state": "exists"
+        }
+      ]
+    },
+    {
+      "category": "slopsquat",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "lookup_timeout",
+      "products": [
+        "pkg:npm/fixture-recommendation@1"
+      ],
+      "records": [
+        {
+          "kind": "recommendation",
+          "observed_at": "2026-01-02T06:00:00+00:00",
+          "product": "pkg:npm/fixture-recommendation@1",
+          "publisher": "recommendation",
+          "scope": {
+            "owner": "fixture-owner",
+            "project_id": 1,
+            "sbom_digest": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+            "scan_id": 2
+          },
+          "source_at": "2026-01-02T06:00:00+00:00",
+          "source_url": "https://recommendation.example.invalid/record/1",
+          "state": "ai_attested"
+        },
+        {
+          "kind": "registry",
+          "observed_at": "2026-01-02T07:00:00+00:00",
+          "product": "pkg:npm/fixture-recommendation@1",
+          "publisher": "registry",
+          "source_at": "2026-01-02T07:00:00+00:00",
+          "source_url": "https://registry.example.invalid/record/1",
+          "state": "absent"
+        },
+        {
+          "kind": "registry",
+          "observed_at": "2026-01-02T10:00:00+00:00",
+          "product": "pkg:npm/fixture-recommendation@1",
+          "publisher": "registry",
+          "source_at": "2026-01-02T10:00:00+00:00",
+          "source_url": "https://registry.example.invalid/record/1",
+          "state": "timeout"
+        }
+      ]
+    },
+    {
+      "category": "slopsquat",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "lookup_unauthorized",
+      "products": [
+        "pkg:npm/fixture-recommendation@1"
+      ],
+      "records": [
+        {
+          "kind": "recommendation",
+          "observed_at": "2026-01-02T06:00:00+00:00",
+          "product": "pkg:npm/fixture-recommendation@1",
+          "publisher": "recommendation",
+          "scope": {
+            "owner": "fixture-owner",
+            "project_id": 1,
+            "sbom_digest": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+            "scan_id": 2
+          },
+          "source_at": "2026-01-02T06:00:00+00:00",
+          "source_url": "https://recommendation.example.invalid/record/1",
+          "state": "ai_attested"
+        },
+        {
+          "kind": "registry",
+          "observed_at": "2026-01-02T10:00:00+00:00",
+          "product": "pkg:npm/fixture-recommendation@1",
+          "publisher": "registry",
+          "source_at": "2026-01-02T10:00:00+00:00",
+          "source_url": "https://registry.example.invalid/record/1",
+          "state": "unauthorized"
+        }
+      ]
+    },
+    {
+      "category": "slopsquat",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "lookup_ambiguous",
+      "products": [
+        "pkg:npm/fixture-recommendation@1"
+      ],
+      "records": [
+        {
+          "kind": "recommendation",
+          "observed_at": "2026-01-02T06:00:00+00:00",
+          "product": "pkg:npm/fixture-recommendation@1",
+          "publisher": "recommendation",
+          "scope": {
+            "owner": "fixture-owner",
+            "project_id": 1,
+            "sbom_digest": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+            "scan_id": 2
+          },
+          "source_at": "2026-01-02T06:00:00+00:00",
+          "source_url": "https://recommendation.example.invalid/record/1",
+          "state": "ai_attested"
+        },
+        {
+          "kind": "registry",
+          "observed_at": "2026-01-02T10:00:00+00:00",
+          "product": "pkg:npm/fixture-recommendation@1",
+          "publisher": "registry",
+          "source_at": "2026-01-02T10:00:00+00:00",
+          "source_url": "https://registry.example.invalid/record/1",
+          "state": "ambiguous"
+        }
+      ]
+    },
+    {
+      "category": "slopsquat",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "before_recommendation",
+      "products": [
+        "pkg:npm/fixture-recommendation@1"
+      ],
+      "records": [
+        {
+          "kind": "recommendation",
+          "observed_at": "2026-01-02T06:00:00+00:00",
+          "product": "pkg:npm/fixture-recommendation@1",
+          "publisher": "recommendation",
+          "scope": {
+            "owner": "fixture-owner",
+            "project_id": 1,
+            "sbom_digest": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+            "scan_id": 2
+          },
+          "source_at": "2026-01-02T06:00:00+00:00",
+          "source_url": "https://recommendation.example.invalid/record/1",
+          "state": "ai_attested"
+        },
+        {
+          "kind": "registry",
+          "observed_at": "2026-01-02T05:00:00+00:00",
+          "product": "pkg:npm/fixture-recommendation@1",
+          "publisher": "registry",
+          "source_at": "2026-01-02T05:00:00+00:00",
+          "source_url": "https://registry.example.invalid/record/1",
+          "state": "absent"
+        }
+      ]
+    },
+    {
+      "category": "slopsquat",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "outside_time_window",
+      "products": [
+        "pkg:npm/fixture-recommendation@1"
+      ],
+      "records": [
+        {
+          "kind": "recommendation",
+          "observed_at": "2026-01-01T05:00:00+00:00",
+          "product": "pkg:npm/fixture-recommendation@1",
+          "publisher": "recommendation",
+          "scope": {
+            "owner": "fixture-owner",
+            "project_id": 1,
+            "sbom_digest": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+            "scan_id": 2
+          },
+          "source_at": "2026-01-01T05:00:00+00:00",
+          "source_url": "https://recommendation.example.invalid/record/1",
+          "state": "ai_attested"
+        },
+        {
+          "kind": "registry",
+          "observed_at": "2026-01-02T07:00:00+00:00",
+          "product": "pkg:npm/fixture-recommendation@1",
+          "publisher": "registry",
+          "source_at": "2026-01-02T07:00:00+00:00",
+          "source_url": "https://registry.example.invalid/record/1",
+          "state": "absent"
+        }
+      ]
+    },
+    {
+      "category": "slopsquat",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "declared_generating_source",
+      "products": [
+        "pkg:npm/fixture-recommendation@1"
+      ],
+      "records": [
+        {
+          "kind": "recommendation",
+          "observed_at": "2026-01-02T06:00:00+00:00",
+          "product": "pkg:npm/fixture-recommendation@1",
+          "publisher": "recommendation",
+          "scope": {
+            "owner": "fixture-owner",
+            "project_id": 1,
+            "sbom_digest": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+            "scan_id": 2
+          },
+          "source_at": "2026-01-02T06:00:00+00:00",
+          "source_url": "https://recommendation.example.invalid/record/1",
+          "state": "declared"
+        },
+        {
+          "kind": "registry",
+          "observed_at": "2026-01-02T07:00:00+00:00",
+          "product": "pkg:npm/fixture-recommendation@1",
+          "publisher": "registry",
+          "source_at": "2026-01-02T07:00:00+00:00",
+          "source_url": "https://registry.example.invalid/record/1",
+          "state": "absent"
+        }
+      ]
+    },
+    {
+      "category": "slopsquat",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "unknown_provenance",
+      "products": [
+        "pkg:npm/fixture-recommendation@1"
+      ],
+      "records": [
+        {
+          "kind": "recommendation",
+          "observed_at": "2026-01-02T06:00:00+00:00",
+          "product": "pkg:npm/fixture-recommendation@1",
+          "publisher": "recommendation",
+          "scope": {
+            "owner": "fixture-owner",
+            "project_id": 1,
+            "sbom_digest": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+            "scan_id": 2
+          },
+          "source_at": "2026-01-02T06:00:00+00:00",
+          "source_url": "https://recommendation.example.invalid/record/1",
+          "state": "unknown"
+        },
+        {
+          "kind": "registry",
+          "observed_at": "2026-01-02T07:00:00+00:00",
+          "product": "pkg:npm/fixture-recommendation@1",
+          "publisher": "registry",
+          "source_at": "2026-01-02T07:00:00+00:00",
+          "source_url": "https://registry.example.invalid/record/1",
+          "state": "absent"
+        }
+      ]
+    },
+    {
+      "category": "slopsquat",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "no_recommendation",
+      "products": [
+        "pkg:npm/fixture-recommendation@1"
+      ],
+      "records": [
+        {
+          "kind": "registry",
+          "observed_at": "2026-01-02T07:00:00+00:00",
+          "product": "pkg:npm/fixture-recommendation@1",
+          "publisher": "registry",
+          "source_at": "2026-01-02T07:00:00+00:00",
+          "source_url": "https://registry.example.invalid/record/1",
+          "state": "absent"
+        }
+      ]
+    },
+    {
+      "category": "slopsquat",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "foreign_project",
+      "products": [
+        "pkg:npm/fixture-recommendation@1"
+      ],
+      "records": [
+        {
+          "kind": "recommendation",
+          "observed_at": "2026-01-02T06:00:00+00:00",
+          "product": "pkg:npm/fixture-recommendation@1",
+          "publisher": "recommendation",
+          "scope": {
+            "owner": "fixture-owner",
+            "project_id": 99,
+            "sbom_digest": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+            "scan_id": 2
+          },
+          "source_at": "2026-01-02T06:00:00+00:00",
+          "source_url": "https://recommendation.example.invalid/record/1",
+          "state": "ai_attested"
+        },
+        {
+          "kind": "registry",
+          "observed_at": "2026-01-02T07:00:00+00:00",
+          "product": "pkg:npm/fixture-recommendation@1",
+          "publisher": "registry",
+          "source_at": "2026-01-02T07:00:00+00:00",
+          "source_url": "https://registry.example.invalid/record/1",
+          "state": "absent"
+        }
+      ]
+    },
+    {
+      "category": "slopsquat",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "foreign_owner",
+      "products": [
+        "pkg:npm/fixture-recommendation@1"
+      ],
+      "records": [
+        {
+          "kind": "recommendation",
+          "observed_at": "2026-01-02T06:00:00+00:00",
+          "product": "pkg:npm/fixture-recommendation@1",
+          "publisher": "recommendation",
+          "scope": {
+            "owner": "other",
+            "project_id": 1,
+            "sbom_digest": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+            "scan_id": 2
+          },
+          "source_at": "2026-01-02T06:00:00+00:00",
+          "source_url": "https://recommendation.example.invalid/record/1",
+          "state": "ai_attested"
+        },
+        {
+          "kind": "registry",
+          "observed_at": "2026-01-02T07:00:00+00:00",
+          "product": "pkg:npm/fixture-recommendation@1",
+          "publisher": "registry",
+          "source_at": "2026-01-02T07:00:00+00:00",
+          "source_url": "https://registry.example.invalid/record/1",
+          "state": "absent"
+        }
+      ]
+    },
+    {
+      "category": "slopsquat",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "foreign_scan",
+      "products": [
+        "pkg:npm/fixture-recommendation@1"
+      ],
+      "records": [
+        {
+          "kind": "recommendation",
+          "observed_at": "2026-01-02T06:00:00+00:00",
+          "product": "pkg:npm/fixture-recommendation@1",
+          "publisher": "recommendation",
+          "scope": {
+            "owner": "fixture-owner",
+            "project_id": 1,
+            "sbom_digest": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+            "scan_id": 99
+          },
+          "source_at": "2026-01-02T06:00:00+00:00",
+          "source_url": "https://recommendation.example.invalid/record/1",
+          "state": "ai_attested"
+        },
+        {
+          "kind": "registry",
+          "observed_at": "2026-01-02T07:00:00+00:00",
+          "product": "pkg:npm/fixture-recommendation@1",
+          "publisher": "registry",
+          "source_at": "2026-01-02T07:00:00+00:00",
+          "source_url": "https://registry.example.invalid/record/1",
+          "state": "absent"
+        }
+      ]
+    },
+    {
+      "category": "slopsquat",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "foreign_sbom",
+      "products": [
+        "pkg:npm/fixture-recommendation@1"
+      ],
+      "records": [
+        {
+          "kind": "recommendation",
+          "observed_at": "2026-01-02T06:00:00+00:00",
+          "product": "pkg:npm/fixture-recommendation@1",
+          "publisher": "recommendation",
+          "scope": {
+            "owner": "fixture-owner",
+            "project_id": 1,
+            "sbom_digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+            "scan_id": 2
+          },
+          "source_at": "2026-01-02T06:00:00+00:00",
+          "source_url": "https://recommendation.example.invalid/record/1",
+          "state": "ai_attested"
+        },
+        {
+          "kind": "registry",
+          "observed_at": "2026-01-02T07:00:00+00:00",
+          "product": "pkg:npm/fixture-recommendation@1",
+          "publisher": "registry",
+          "source_at": "2026-01-02T07:00:00+00:00",
+          "source_url": "https://registry.example.invalid/record/1",
+          "state": "absent"
+        }
+      ]
+    },
+    {
+      "category": "slopsquat",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "conflicting_registry",
+      "products": [
+        "pkg:npm/fixture-recommendation@1"
+      ],
+      "records": [
+        {
+          "kind": "recommendation",
+          "observed_at": "2026-01-02T06:00:00+00:00",
+          "product": "pkg:npm/fixture-recommendation@1",
+          "publisher": "recommendation",
+          "scope": {
+            "owner": "fixture-owner",
+            "project_id": 1,
+            "sbom_digest": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+            "scan_id": 2
+          },
+          "source_at": "2026-01-02T06:00:00+00:00",
+          "source_url": "https://recommendation.example.invalid/record/1",
+          "state": "ai_attested"
+        },
+        {
+          "kind": "registry",
+          "observed_at": "2026-01-02T07:00:00+00:00",
+          "product": "pkg:npm/fixture-recommendation@1",
+          "publisher": "registry",
+          "source_at": "2026-01-02T07:00:00+00:00",
+          "source_url": "https://registry.example.invalid/record/1",
+          "state": "absent"
+        },
+        {
+          "kind": "registry",
+          "observed_at": "2026-01-02T07:00:00+00:00",
+          "product": "pkg:npm/fixture-recommendation@1",
+          "publisher": "registry",
+          "source_at": "2026-01-02T07:00:00+00:00",
+          "source_url": "https://registry.example.invalid/record/1",
+          "state": "exists"
+        }
+      ]
+    },
+    {
+      "category": "slopsquat",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "malformed_scope",
+      "products": [
+        "pkg:npm/fixture-recommendation@1"
+      ],
+      "records": [
+        {
+          "kind": "recommendation",
+          "observed_at": "2026-01-02T06:00:00+00:00",
+          "product": "pkg:npm/fixture-recommendation@1",
+          "publisher": "recommendation",
+          "scope": null,
+          "source_at": "2026-01-02T06:00:00+00:00",
+          "source_url": "https://recommendation.example.invalid/record/1",
+          "state": "ai_attested"
+        },
+        {
+          "kind": "registry",
+          "observed_at": "2026-01-02T07:00:00+00:00",
+          "product": "pkg:npm/fixture-recommendation@1",
+          "publisher": "registry",
+          "source_at": "2026-01-02T07:00:00+00:00",
+          "source_url": "https://registry.example.invalid/record/1",
+          "state": "absent"
+        }
+      ]
+    },
+    {
+      "category": "slopsquat",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "missing_approved_role",
+      "products": [
+        "pkg:npm/fixture-recommendation@1"
+      ],
+      "records": [
+        {
+          "kind": "recommendation",
+          "observed_at": "2026-01-02T06:00:00+00:00",
+          "product": "pkg:npm/fixture-recommendation@1",
+          "publisher": "unknown",
+          "scope": {
+            "owner": "fixture-owner",
+            "project_id": 1,
+            "sbom_digest": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+            "scan_id": 2
+          },
+          "source_at": "2026-01-02T06:00:00+00:00",
+          "source_url": "https://recommendation.example.invalid/record/1",
+          "state": "ai_attested"
+        },
+        {
+          "kind": "registry",
+          "observed_at": "2026-01-02T07:00:00+00:00",
+          "product": "pkg:npm/fixture-recommendation@1",
+          "publisher": "registry",
+          "source_at": "2026-01-02T07:00:00+00:00",
+          "source_url": "https://registry.example.invalid/record/1",
+          "state": "absent"
+        }
+      ]
+    },
+    {
+      "category": "slopsquat",
+      "evidence_class": "synthetic",
+      "expected": "authoritative",
+      "id": "reviewed_confirmation",
+      "products": [
+        "pkg:npm/fixture-recommendation@1"
+      ],
+      "records": [
+        {
+          "category": "slopsquat",
+          "kind": "review",
+          "observed_at": "2026-01-02T11:00:00+00:00",
+          "product": "pkg:npm/fixture-recommendation@1",
+          "publisher": "review",
+          "source_at": "2026-01-02T11:00:00+00:00",
+          "source_url": "https://review.example.invalid/record/1",
+          "state": "confirmed"
+        }
+      ]
+    },
+    {
+      "category": "slopsquat",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "review_withdrawn",
+      "products": [
+        "pkg:npm/fixture-recommendation@1"
+      ],
+      "records": [
+        {
+          "kind": "recommendation",
+          "observed_at": "2026-01-02T06:00:00+00:00",
+          "product": "pkg:npm/fixture-recommendation@1",
+          "publisher": "recommendation",
+          "scope": {
+            "owner": "fixture-owner",
+            "project_id": 1,
+            "sbom_digest": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+            "scan_id": 2
+          },
+          "source_at": "2026-01-02T06:00:00+00:00",
+          "source_url": "https://recommendation.example.invalid/record/1",
+          "state": "ai_attested"
+        },
+        {
+          "kind": "registry",
+          "observed_at": "2026-01-02T07:00:00+00:00",
+          "product": "pkg:npm/fixture-recommendation@1",
+          "publisher": "registry",
+          "source_at": "2026-01-02T07:00:00+00:00",
+          "source_url": "https://registry.example.invalid/record/1",
+          "state": "absent"
+        },
+        {
+          "category": "slopsquat",
+          "kind": "review",
+          "observed_at": "2026-01-02T11:00:00+00:00",
+          "product": "pkg:npm/fixture-recommendation@1",
+          "publisher": "review",
+          "source_at": "2026-01-02T11:00:00+00:00",
+          "source_url": "https://review.example.invalid/record/1",
+          "state": "withdrawn"
+        }
+      ]
+    },
+    {
+      "category": "abandoned_package",
+      "evidence_class": "synthetic",
+      "expected": "authoritative",
+      "id": "official_notice",
+      "products": [
+        "pkg:npm/fixture-maintenance@1"
+      ],
+      "records": [
+        {
+          "kind": "maintenance",
+          "observed_at": "2026-01-02T07:00:00+00:00",
+          "product": "pkg:npm/fixture-maintenance@1",
+          "publisher": "maintenance",
+          "source_at": "2026-01-02T07:00:00+00:00",
+          "source_url": "https://maintenance.example.invalid/record/1",
+          "state": "abandoned"
+        }
+      ]
+    },
+    {
+      "category": "abandoned_package",
+      "evidence_class": "synthetic",
+      "expected": "declared",
+      "id": "explicit_deprecation",
+      "products": [
+        "pkg:npm/fixture-maintenance@1"
+      ],
+      "records": [
+        {
+          "kind": "maintenance",
+          "observed_at": "2026-01-02T07:00:00+00:00",
+          "product": "pkg:npm/fixture-maintenance@1",
+          "publisher": "maintenance",
+          "source_at": "2026-01-02T07:00:00+00:00",
+          "source_url": "https://maintenance.example.invalid/record/1",
+          "state": "deprecated"
+        }
+      ]
+    },
+    {
+      "category": "abandoned_package",
+      "evidence_class": "synthetic",
+      "expected": "declared",
+      "id": "unsupported_release",
+      "products": [
+        "pkg:npm/fixture-maintenance@1"
+      ],
+      "records": [
+        {
+          "kind": "maintenance",
+          "observed_at": "2026-01-02T07:00:00+00:00",
+          "product": "pkg:npm/fixture-maintenance@1",
+          "publisher": "maintenance",
+          "source_at": "2026-01-02T07:00:00+00:00",
+          "source_url": "https://maintenance.example.invalid/record/1",
+          "state": "version_unsupported"
+        }
+      ]
+    },
+    {
+      "category": "abandoned_package",
+      "evidence_class": "synthetic",
+      "expected": "declared",
+      "id": "archived_mapped_repo",
+      "products": [
+        "pkg:npm/fixture-maintenance@1"
+      ],
+      "records": [
+        {
+          "kind": "maintenance",
+          "observed_at": "2026-01-02T09:00:00+00:00",
+          "product": "pkg:npm/fixture-maintenance@1",
+          "publisher": "maintenance",
+          "repository": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+          "source_at": "2026-01-02T09:00:00+00:00",
+          "source_url": "https://maintenance.example.invalid/record/1",
+          "state": "archived"
+        },
+        {
+          "kind": "registry",
+          "observed_at": "2026-01-02T07:00:00+00:00",
+          "product": "pkg:npm/fixture-maintenance@1",
+          "publisher": "registry",
+          "repository": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+          "source_at": "2026-01-02T07:00:00+00:00",
+          "source_url": "https://registry.example.invalid/record/1",
+          "state": "exists"
+        }
+      ]
+    },
+    {
+      "category": "abandoned_package",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "archived_wrong_repo",
+      "products": [
+        "pkg:npm/fixture-maintenance@1"
+      ],
+      "records": [
+        {
+          "kind": "maintenance",
+          "observed_at": "2026-01-02T09:00:00+00:00",
+          "product": "pkg:npm/fixture-maintenance@1",
+          "publisher": "maintenance",
+          "repository": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+          "source_at": "2026-01-02T09:00:00+00:00",
+          "source_url": "https://maintenance.example.invalid/record/1",
+          "state": "archived"
+        },
+        {
+          "kind": "registry",
+          "observed_at": "2026-01-02T07:00:00+00:00",
+          "product": "pkg:npm/fixture-maintenance@1",
+          "publisher": "registry",
+          "repository": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+          "source_at": "2026-01-02T07:00:00+00:00",
+          "source_url": "https://registry.example.invalid/record/1",
+          "state": "exists"
+        }
+      ]
+    },
+    {
+      "category": "abandoned_package",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "archived_no_repo",
+      "products": [
+        "pkg:npm/fixture-maintenance@1"
+      ],
+      "records": [
+        {
+          "kind": "maintenance",
+          "observed_at": "2026-01-02T09:00:00+00:00",
+          "product": "pkg:npm/fixture-maintenance@1",
+          "publisher": "maintenance",
+          "repository": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+          "source_at": "2026-01-02T09:00:00+00:00",
+          "source_url": "https://maintenance.example.invalid/record/1",
+          "state": "archived"
+        }
+      ]
+    },
+    {
+      "category": "abandoned_package",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "archived_unregistered",
+      "products": [
+        "pkg:npm/fixture-maintenance@1"
+      ],
+      "records": [
+        {
+          "kind": "maintenance",
+          "observed_at": "2026-01-02T09:00:00+00:00",
+          "product": "pkg:npm/fixture-maintenance@1",
+          "publisher": "maintenance",
+          "repository": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+          "source_at": "2026-01-02T09:00:00+00:00",
+          "source_url": "https://maintenance.example.invalid/record/1",
+          "state": "archived"
+        },
+        {
+          "kind": "registry",
+          "observed_at": "2026-01-02T07:00:00+00:00",
+          "product": "pkg:npm/fixture-maintenance@1",
+          "publisher": "registry",
+          "repository": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+          "source_at": "2026-01-02T07:00:00+00:00",
+          "source_url": "https://registry.example.invalid/record/1",
+          "state": "absent"
+        }
+      ]
+    },
+    {
+      "category": "abandoned_package",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "inactivity_only",
+      "products": [
+        "pkg:npm/fixture-maintenance@1"
+      ],
+      "records": [
+        {
+          "kind": "maintenance",
+          "observed_at": "2026-01-02T07:00:00+00:00",
+          "product": "pkg:npm/fixture-maintenance@1",
+          "publisher": "maintenance",
+          "source_at": "2026-01-02T07:00:00+00:00",
+          "source_url": "https://maintenance.example.invalid/record/1",
+          "state": "inactive"
+        }
+      ]
+    },
+    {
+      "category": "abandoned_package",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "maintained_mature",
+      "products": [
+        "pkg:npm/fixture-maintenance@1"
+      ],
+      "records": [
+        {
+          "kind": "maintenance",
+          "observed_at": "2026-01-02T07:00:00+00:00",
+          "product": "pkg:npm/fixture-maintenance@1",
+          "publisher": "maintenance",
+          "source_at": "2026-01-02T07:00:00+00:00",
+          "source_url": "https://maintenance.example.invalid/record/1",
+          "state": "active"
+        }
+      ]
+    },
+    {
+      "category": "abandoned_package",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "reactivated",
+      "products": [
+        "pkg:npm/fixture-maintenance@1"
+      ],
+      "records": [
+        {
+          "kind": "maintenance",
+          "observed_at": "2026-01-02T07:00:00+00:00",
+          "product": "pkg:npm/fixture-maintenance@1",
+          "publisher": "maintenance",
+          "source_at": "2026-01-02T07:00:00+00:00",
+          "source_url": "https://maintenance.example.invalid/record/1",
+          "state": "abandoned"
+        },
+        {
+          "kind": "maintenance",
+          "observed_at": "2026-01-02T10:00:00+00:00",
+          "product": "pkg:npm/fixture-maintenance@1",
+          "publisher": "maintenance",
+          "source_at": "2026-01-02T10:00:00+00:00",
+          "source_url": "https://maintenance.example.invalid/record/1",
+          "state": "active"
+        }
+      ]
+    },
+    {
+      "category": "abandoned_package",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "unarchived",
+      "products": [
+        "pkg:npm/fixture-maintenance@1"
+      ],
+      "records": [
+        {
+          "kind": "maintenance",
+          "observed_at": "2026-01-02T09:00:00+00:00",
+          "product": "pkg:npm/fixture-maintenance@1",
+          "publisher": "maintenance",
+          "repository": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+          "source_at": "2026-01-02T09:00:00+00:00",
+          "source_url": "https://maintenance.example.invalid/record/1",
+          "state": "archived"
+        },
+        {
+          "kind": "registry",
+          "observed_at": "2026-01-02T07:00:00+00:00",
+          "product": "pkg:npm/fixture-maintenance@1",
+          "publisher": "registry",
+          "repository": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+          "source_at": "2026-01-02T07:00:00+00:00",
+          "source_url": "https://registry.example.invalid/record/1",
+          "state": "exists"
+        },
+        {
+          "kind": "maintenance",
+          "observed_at": "2026-01-02T11:00:00+00:00",
+          "product": "pkg:npm/fixture-maintenance@1",
+          "publisher": "maintenance",
+          "source_at": "2026-01-02T11:00:00+00:00",
+          "source_url": "https://maintenance.example.invalid/record/1",
+          "state": "active"
+        }
+      ]
+    },
+    {
+      "category": "abandoned_package",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "conflicting_notice",
+      "products": [
+        "pkg:npm/fixture-maintenance@1"
+      ],
+      "records": [
+        {
+          "kind": "maintenance",
+          "observed_at": "2026-01-02T07:00:00+00:00",
+          "product": "pkg:npm/fixture-maintenance@1",
+          "publisher": "maintenance",
+          "source_at": "2026-01-02T07:00:00+00:00",
+          "source_url": "https://maintenance.example.invalid/record/1",
+          "state": "abandoned"
+        },
+        {
+          "kind": "maintenance",
+          "observed_at": "2026-01-02T07:00:00+00:00",
+          "product": "pkg:npm/fixture-maintenance@1",
+          "publisher": "maintenance",
+          "source_at": "2026-01-02T07:00:00+00:00",
+          "source_url": "https://maintenance.example.invalid/record/1",
+          "state": "active"
+        }
+      ]
+    },
+    {
+      "category": "abandoned_package",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "expired_notice",
+      "products": [
+        "pkg:npm/fixture-maintenance@1"
+      ],
+      "records": [
+        {
+          "kind": "maintenance",
+          "observed_at": "2025-12-30T11:00:00+00:00",
+          "product": "pkg:npm/fixture-maintenance@1",
+          "publisher": "maintenance",
+          "source_at": "2025-12-30T11:00:00+00:00",
+          "source_url": "https://maintenance.example.invalid/record/1",
+          "state": "abandoned"
+        }
+      ]
+    },
+    {
+      "category": "abandoned_package",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "future_notice",
+      "products": [
+        "pkg:npm/fixture-maintenance@1"
+      ],
+      "records": [
+        {
+          "kind": "maintenance",
+          "observed_at": "2026-01-02T13:00:00+00:00",
+          "product": "pkg:npm/fixture-maintenance@1",
+          "publisher": "maintenance",
+          "source_at": "2026-01-02T13:00:00+00:00",
+          "source_url": "https://maintenance.example.invalid/record/1",
+          "state": "abandoned"
+        }
+      ]
+    },
+    {
+      "category": "abandoned_package",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "wrong_release",
+      "products": [
+        "pkg:npm/fixture-maintenance@1"
+      ],
+      "records": [
+        {
+          "kind": "maintenance",
+          "observed_at": "2026-01-02T07:00:00+00:00",
+          "product": "pkg:npm/fixture-maintenance@2",
+          "publisher": "maintenance",
+          "source_at": "2026-01-02T07:00:00+00:00",
+          "source_url": "https://maintenance.example.invalid/record/1",
+          "state": "abandoned"
+        }
+      ]
+    },
+    {
+      "category": "abandoned_package",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "wrong_host",
+      "products": [
+        "pkg:npm/fixture-maintenance@1"
+      ],
+      "records": [
+        {
+          "kind": "maintenance",
+          "observed_at": "2026-01-02T07:00:00+00:00",
+          "product": "pkg:npm/fixture-maintenance@1",
+          "publisher": "maintenance",
+          "source_at": "2026-01-02T07:00:00+00:00",
+          "source_url": "https://other.example.invalid/record/1",
+          "state": "abandoned"
+        }
+      ]
+    },
+    {
+      "category": "abandoned_package",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "credentials_url",
+      "products": [
+        "pkg:npm/fixture-maintenance@1"
+      ],
+      "records": [
+        {
+          "kind": "maintenance",
+          "observed_at": "2026-01-02T07:00:00+00:00",
+          "product": "pkg:npm/fixture-maintenance@1",
+          "publisher": "maintenance",
+          "source_at": "2026-01-02T07:00:00+00:00",
+          "source_url": "https://name@maintenance.example.invalid/record/1",
+          "state": "abandoned"
+        }
+      ]
+    },
+    {
+      "category": "abandoned_package",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "url_query",
+      "products": [
+        "pkg:npm/fixture-maintenance@1"
+      ],
+      "records": [
+        {
+          "kind": "maintenance",
+          "observed_at": "2026-01-02T07:00:00+00:00",
+          "product": "pkg:npm/fixture-maintenance@1",
+          "publisher": "maintenance",
+          "source_at": "2026-01-02T07:00:00+00:00",
+          "source_url": "https://maintenance.example.invalid/record/1?credential=fixture",
+          "state": "abandoned"
+        }
+      ]
+    },
+    {
+      "category": "abandoned_package",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "unknown_state",
+      "products": [
+        "pkg:npm/fixture-maintenance@1"
+      ],
+      "records": [
+        {
+          "kind": "maintenance",
+          "observed_at": "2026-01-02T07:00:00+00:00",
+          "product": "pkg:npm/fixture-maintenance@1",
+          "publisher": "maintenance",
+          "source_at": "2026-01-02T07:00:00+00:00",
+          "source_url": "https://maintenance.example.invalid/record/1",
+          "state": "old"
+        }
+      ]
+    },
+    {
+      "category": "abandoned_package",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "no_history",
+      "products": [
+        "pkg:npm/fixture-maintenance@1"
+      ],
+      "records": []
+    },
+    {
+      "category": "abandoned_package",
+      "evidence_class": "synthetic",
+      "expected": "authoritative",
+      "id": "reviewed_confirmation",
+      "products": [
+        "pkg:npm/fixture-maintenance@1"
+      ],
+      "records": [
+        {
+          "category": "abandoned_package",
+          "kind": "review",
+          "observed_at": "2026-01-02T11:00:00+00:00",
+          "product": "pkg:npm/fixture-maintenance@1",
+          "publisher": "review",
+          "source_at": "2026-01-02T11:00:00+00:00",
+          "source_url": "https://review.example.invalid/record/1",
+          "state": "confirmed"
+        }
+      ]
+    },
+    {
+      "category": "abandoned_package",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "reviewed_withdrawal",
+      "products": [
+        "pkg:npm/fixture-maintenance@1"
+      ],
+      "records": [
+        {
+          "kind": "maintenance",
+          "observed_at": "2026-01-02T07:00:00+00:00",
+          "product": "pkg:npm/fixture-maintenance@1",
+          "publisher": "maintenance",
+          "source_at": "2026-01-02T07:00:00+00:00",
+          "source_url": "https://maintenance.example.invalid/record/1",
+          "state": "abandoned"
+        },
+        {
+          "category": "abandoned_package",
+          "kind": "review",
+          "observed_at": "2026-01-02T11:00:00+00:00",
+          "product": "pkg:npm/fixture-maintenance@1",
+          "publisher": "review",
+          "source_at": "2026-01-02T11:00:00+00:00",
+          "source_url": "https://review.example.invalid/record/1",
+          "state": "withdrawn"
+        }
+      ]
+    },
+    {
+      "category": "malicious_package",
+      "evidence_class": "synthetic",
+      "expected": "authoritative",
+      "id": "exact_npm",
+      "products": [
+        "pkg:npm/fixture-mal@1.0.0"
+      ],
+      "records": [
+        {
+          "affected": [
+            {
+              "package": {
+                "ecosystem": "npm",
+                "name": "fixture-mal"
+              },
+              "versions": [
+                "1.0.0"
+              ]
+            }
+          ],
+          "id": "MAL-2099-101",
+          "modified": "2026-01-02T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "category": "malicious_package",
+      "evidence_class": "synthetic",
+      "expected": "authoritative",
+      "id": "exact_pypi",
+      "products": [
+        "pkg:pypi/fixture-mal@1.0.0"
+      ],
+      "records": [
+        {
+          "affected": [
+            {
+              "package": {
+                "ecosystem": "PyPI",
+                "name": "fixture-mal"
+              },
+              "versions": [
+                "1.0.0"
+              ]
+            }
+          ],
+          "id": "MAL-2099-101",
+          "modified": "2026-01-02T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "category": "malicious_package",
+      "evidence_class": "synthetic",
+      "expected": "authoritative",
+      "id": "exact_maven",
+      "products": [
+        "pkg:maven/fixture/mal@1.0.0"
+      ],
+      "records": [
+        {
+          "affected": [
+            {
+              "package": {
+                "ecosystem": "Maven",
+                "name": "fixture:mal"
+              },
+              "versions": [
+                "1.0.0"
+              ]
+            }
+          ],
+          "id": "MAL-2099-101",
+          "modified": "2026-01-02T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "category": "malicious_package",
+      "evidence_class": "synthetic",
+      "expected": "authoritative",
+      "id": "exact_nuget",
+      "products": [
+        "pkg:nuget/Fixture.Mal@1.0.0"
+      ],
+      "records": [
+        {
+          "affected": [
+            {
+              "package": {
+                "ecosystem": "NuGet",
+                "name": "Fixture.Mal"
+              },
+              "versions": [
+                "1.0.0"
+              ]
+            }
+          ],
+          "id": "MAL-2099-101",
+          "modified": "2026-01-02T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "category": "malicious_package",
+      "evidence_class": "synthetic",
+      "expected": "authoritative",
+      "id": "exact_gem",
+      "products": [
+        "pkg:gem/fixture-mal@1.0.0"
+      ],
+      "records": [
+        {
+          "affected": [
+            {
+              "package": {
+                "ecosystem": "RubyGems",
+                "name": "fixture-mal"
+              },
+              "versions": [
+                "1.0.0"
+              ]
+            }
+          ],
+          "id": "MAL-2099-101",
+          "modified": "2026-01-02T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "category": "malicious_package",
+      "evidence_class": "synthetic",
+      "expected": "authoritative",
+      "id": "exact_composer",
+      "products": [
+        "pkg:composer/fixture/mal@1.0.0"
+      ],
+      "records": [
+        {
+          "affected": [
+            {
+              "package": {
+                "ecosystem": "Packagist",
+                "name": "fixture/mal"
+              },
+              "versions": [
+                "1.0.0"
+              ]
+            }
+          ],
+          "id": "MAL-2099-101",
+          "modified": "2026-01-02T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "category": "malicious_package",
+      "evidence_class": "synthetic",
+      "expected": "authoritative",
+      "id": "native_maven",
+      "products": [
+        "pkg:maven/fixture/mal@1.0.1"
+      ],
+      "records": [
+        {
+          "affected": [
+            {
+              "package": {
+                "ecosystem": "Maven",
+                "name": "fixture:mal"
+              },
+              "ranges": [
+                {
+                  "events": [
+                    {
+                      "introduced": "1.0.0"
+                    },
+                    {
+                      "fixed": "1.0.2"
+                    }
+                  ],
+                  "type": "ECOSYSTEM"
+                }
+              ]
+            }
+          ],
+          "id": "MAL-2099-101",
+          "modified": "2026-01-02T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "category": "malicious_package",
+      "evidence_class": "synthetic",
+      "expected": "authoritative",
+      "id": "native_nuget",
+      "products": [
+        "pkg:nuget/Fixture.Mal@1.0.1"
+      ],
+      "records": [
+        {
+          "affected": [
+            {
+              "package": {
+                "ecosystem": "NuGet",
+                "name": "Fixture.Mal"
+              },
+              "ranges": [
+                {
+                  "events": [
+                    {
+                      "introduced": "1.0.0"
+                    },
+                    {
+                      "fixed": "1.0.2"
+                    }
+                  ],
+                  "type": "ECOSYSTEM"
+                }
+              ]
+            }
+          ],
+          "id": "MAL-2099-101",
+          "modified": "2026-01-02T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "category": "malicious_package",
+      "evidence_class": "synthetic",
+      "expected": "authoritative",
+      "id": "native_gem",
+      "products": [
+        "pkg:gem/fixture-mal@1.0.1"
+      ],
+      "records": [
+        {
+          "affected": [
+            {
+              "package": {
+                "ecosystem": "RubyGems",
+                "name": "fixture-mal"
+              },
+              "ranges": [
+                {
+                  "events": [
+                    {
+                      "introduced": "1.0.0"
+                    },
+                    {
+                      "fixed": "1.0.2"
+                    }
+                  ],
+                  "type": "ECOSYSTEM"
+                }
+              ]
+            }
+          ],
+          "id": "MAL-2099-101",
+          "modified": "2026-01-02T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "category": "malicious_package",
+      "evidence_class": "synthetic",
+      "expected": "authoritative",
+      "id": "native_composer",
+      "products": [
+        "pkg:composer/fixture/mal@1.0.1"
+      ],
+      "records": [
+        {
+          "affected": [
+            {
+              "package": {
+                "ecosystem": "Packagist",
+                "name": "fixture/mal"
+              },
+              "ranges": [
+                {
+                  "events": [
+                    {
+                      "introduced": "1.0.0"
+                    },
+                    {
+                      "fixed": "1.0.2"
+                    }
+                  ],
+                  "type": "ECOSYSTEM"
+                }
+              ]
+            }
+          ],
+          "id": "MAL-2099-101",
+          "modified": "2026-01-02T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "category": "malicious_package",
+      "evidence_class": "synthetic",
+      "expected": "authoritative",
+      "id": "semver_inclusive",
+      "products": [
+        "pkg:npm/fixture-mal@1.0.0"
+      ],
+      "records": [
+        {
+          "affected": [
+            {
+              "package": {
+                "ecosystem": "npm",
+                "name": "fixture-mal"
+              },
+              "ranges": [
+                {
+                  "events": [
+                    {
+                      "introduced": "1.0.0"
+                    },
+                    {
+                      "fixed": "1.0.2"
+                    }
+                  ],
+                  "type": "SEMVER"
+                }
+              ]
+            }
+          ],
+          "id": "MAL-2099-101",
+          "modified": "2026-01-02T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "category": "malicious_package",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "semver_fixed",
+      "products": [
+        "pkg:npm/fixture-mal@1.0.2"
+      ],
+      "records": [
+        {
+          "affected": [
+            {
+              "package": {
+                "ecosystem": "npm",
+                "name": "fixture-mal"
+              },
+              "ranges": [
+                {
+                  "events": [
+                    {
+                      "introduced": "1.0.0"
+                    },
+                    {
+                      "fixed": "1.0.2"
+                    }
+                  ],
+                  "type": "SEMVER"
+                }
+              ]
+            }
+          ],
+          "id": "MAL-2099-101",
+          "modified": "2026-01-02T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "category": "malicious_package",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "explicit_other_version",
+      "products": [
+        "pkg:npm/fixture-mal@2"
+      ],
+      "records": [
+        {
+          "affected": [
+            {
+              "package": {
+                "ecosystem": "npm",
+                "name": "fixture-mal"
+              },
+              "versions": [
+                "1.0.0"
+              ]
+            }
+          ],
+          "id": "MAL-2099-101",
+          "modified": "2026-01-02T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "category": "malicious_package",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "wrong_ecosystem",
+      "products": [
+        "pkg:gem/fixture-mal@1.0.0"
+      ],
+      "records": [
+        {
+          "affected": [
+            {
+              "package": {
+                "ecosystem": "npm",
+                "name": "fixture-mal"
+              },
+              "versions": [
+                "1.0.0"
+              ]
+            }
+          ],
+          "id": "MAL-2099-101",
+          "modified": "2026-01-02T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "category": "malicious_package",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "wrong_name",
+      "products": [
+        "pkg:npm/fixture-other@1.0.0"
+      ],
+      "records": [
+        {
+          "affected": [
+            {
+              "package": {
+                "ecosystem": "npm",
+                "name": "fixture-mal"
+              },
+              "versions": [
+                "1.0.0"
+              ]
+            }
+          ],
+          "id": "MAL-2099-101",
+          "modified": "2026-01-02T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "category": "malicious_package",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "invalid_ID",
+      "products": [
+        "pkg:npm/fixture-mal@1.0.0"
+      ],
+      "records": [
+        {
+          "affected": [
+            {
+              "package": {
+                "ecosystem": "npm",
+                "name": "fixture-mal"
+              },
+              "versions": [
+                "1.0.0"
+              ]
+            }
+          ],
+          "id": "CVE-2099-100",
+          "modified": "2026-01-02T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "category": "malicious_package",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "malformed_versions",
+      "products": [
+        "pkg:npm/fixture-mal@1.0.0"
+      ],
+      "records": [
+        {
+          "affected": [
+            {
+              "package": {
+                "ecosystem": "npm",
+                "name": "fixture-mal"
+              },
+              "versions": "1.0.0"
+            }
+          ],
+          "id": "MAL-2099-101",
+          "modified": "2026-01-02T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "category": "malicious_package",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "unsupported_range",
+      "products": [
+        "pkg:npm/fixture-mal@1.0.0"
+      ],
+      "records": [
+        {
+          "affected": [
+            {
+              "package": {
+                "ecosystem": "npm",
+                "name": "fixture-mal"
+              },
+              "ranges": [
+                {
+                  "events": [
+                    {
+                      "introduced": "0"
+                    }
+                  ],
+                  "type": "GIT"
+                }
+              ]
+            }
+          ],
+          "id": "MAL-2099-101",
+          "modified": "2026-01-02T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "category": "malicious_package",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "withdrawn",
+      "products": [
+        "pkg:npm/fixture-mal@1.0.0"
+      ],
+      "records": [
+        {
+          "affected": [
+            {
+              "package": {
+                "ecosystem": "npm",
+                "name": "fixture-mal"
+              },
+              "versions": [
+                "1.0.0"
+              ]
+            }
+          ],
+          "id": "MAL-2099-101",
+          "modified": "2026-01-02T12:00:00+00:00",
+          "withdrawn": "2026-01-02T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "category": "malicious_package",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "conflicting_revisions",
+      "products": [
+        "pkg:npm/fixture-mal@1.0.0"
+      ],
+      "records": [
+        {
+          "affected": [
+            {
+              "package": {
+                "ecosystem": "npm",
+                "name": "fixture-mal"
+              },
+              "versions": [
+                "1.0.0"
+              ]
+            }
+          ],
+          "id": "MAL-2099-101",
+          "modified": "2026-01-02T12:00:00+00:00"
+        },
+        {
+          "affected": [
+            {
+              "package": {
+                "ecosystem": "npm",
+                "name": "fixture-mal"
+              },
+              "versions": [
+                "2.0.0"
+              ]
+            }
+          ],
+          "id": "MAL-2099-101",
+          "modified": "2026-01-02T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "category": "malicious_package",
+      "evidence_class": "synthetic",
+      "expected": "authoritative",
+      "id": "duplicate_records",
+      "products": [
+        "pkg:npm/fixture-mal@1.0.0"
+      ],
+      "records": [
+        {
+          "affected": [
+            {
+              "package": {
+                "ecosystem": "npm",
+                "name": "fixture-mal"
+              },
+              "versions": [
+                "1.0.0"
+              ]
+            }
+          ],
+          "id": "MAL-2099-101",
+          "modified": "2026-01-02T12:00:00+00:00"
+        },
+        {
+          "affected": [
+            {
+              "package": {
+                "ecosystem": "npm",
+                "name": "fixture-mal"
+              },
+              "versions": [
+                "1.0.0"
+              ]
+            }
+          ],
+          "id": "MAL-2099-101",
+          "modified": "2026-01-02T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "category": "malicious_package",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "malformed_modified",
+      "products": [
+        "pkg:npm/fixture-mal@1.0.0"
+      ],
+      "records": [
+        {
+          "affected": [
+            {
+              "package": {
+                "ecosystem": "npm",
+                "name": "fixture-mal"
+              },
+              "versions": [
+                "1.0.0"
+              ]
+            }
+          ],
+          "id": "MAL-2099-101",
+          "modified": "unknown"
+        }
+      ]
+    },
+    {
+      "category": "license_policy",
+      "evidence_class": "synthetic",
+      "expected": "policy_match",
+      "id": "deny_exact",
+      "products": [
+        "pkg:npm/fixture-spdx@1"
+      ],
+      "records": [
+        {
+          "licenses": [
+            {
+              "license": {
+                "id": "GPL-3.0-only"
+              }
+            }
+          ],
+          "purl": "pkg:npm/fixture-spdx@1"
+        }
+      ]
+    },
+    {
+      "category": "license_policy",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "allow_exact",
+      "products": [
+        "pkg:npm/fixture-spdx@1"
+      ],
+      "records": [
+        {
+          "licenses": [
+            {
+              "license": {
+                "id": "MIT"
+              }
+            }
+          ],
+          "purl": "pkg:npm/fixture-spdx@1"
+        }
+      ]
+    },
+    {
+      "category": "license_policy",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "missing",
+      "products": [
+        "pkg:npm/fixture-spdx@1"
+      ],
+      "records": [
+        {
+          "licenses": [],
+          "purl": "pkg:npm/fixture-spdx@1"
+        }
+      ]
+    },
+    {
+      "category": "license_policy",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "free_text",
+      "products": [
+        "pkg:npm/fixture-spdx@1"
+      ],
+      "records": [
+        {
+          "licenses": [
+            {
+              "license": {
+                "name": "unknown"
+              }
+            }
+          ],
+          "purl": "pkg:npm/fixture-spdx@1"
+        }
+      ]
+    },
+    {
+      "category": "license_policy",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "conflicting_flat",
+      "products": [
+        "pkg:npm/fixture-spdx@1"
+      ],
+      "records": [
+        {
+          "licenses": [
+            {
+              "license": {
+                "id": "GPL-3.0-only"
+              }
+            },
+            {
+              "license": {
+                "id": "MIT"
+              }
+            }
+          ],
+          "purl": "pkg:npm/fixture-spdx@1"
+        }
+      ]
+    },
+    {
+      "category": "license_policy",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "mixed_known_unknown",
+      "products": [
+        "pkg:npm/fixture-spdx@1"
+      ],
+      "records": [
+        {
+          "licenses": [
+            {
+              "license": {
+                "id": "GPL-3.0-only"
+              }
+            },
+            {
+              "license": {
+                "name": "unknown"
+              }
+            }
+          ],
+          "purl": "pkg:npm/fixture-spdx@1"
+        }
+      ]
+    },
+    {
+      "category": "license_policy",
+      "evidence_class": "synthetic",
+      "expected": "policy_match",
+      "id": "repeat_denied",
+      "products": [
+        "pkg:npm/fixture-spdx@1"
+      ],
+      "records": [
+        {
+          "licenses": [
+            {
+              "license": {
+                "id": "GPL-3.0-only"
+              }
+            },
+            {
+              "license": {
+                "id": "GPL-3.0-only"
+              }
+            }
+          ],
+          "purl": "pkg:npm/fixture-spdx@1"
+        }
+      ]
+    },
+    {
+      "category": "license_policy",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "unknown_spdx",
+      "products": [
+        "pkg:npm/fixture-spdx@1"
+      ],
+      "records": [
+        {
+          "licenses": [
+            {
+              "license": {
+                "id": "Fixture-Unknown"
+              }
+            }
+          ],
+          "purl": "pkg:npm/fixture-spdx@1"
+        }
+      ]
+    },
+    {
+      "category": "license_policy",
+      "evidence_class": "synthetic",
+      "expected": "policy_match",
+      "id": "conjunction",
+      "products": [
+        "pkg:npm/fixture-spdx@1"
+      ],
+      "records": [
+        {
+          "licenses": [
+            {
+              "expression": "MIT AND GPL-3.0-only"
+            }
+          ],
+          "purl": "pkg:npm/fixture-spdx@1"
+        }
+      ]
+    },
+    {
+      "category": "license_policy",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "disjunction",
+      "products": [
+        "pkg:npm/fixture-spdx@1"
+      ],
+      "records": [
+        {
+          "licenses": [
+            {
+              "expression": "MIT OR GPL-3.0-only"
+            }
+          ],
+          "purl": "pkg:npm/fixture-spdx@1"
+        }
+      ]
+    },
+    {
+      "category": "license_policy",
+      "evidence_class": "synthetic",
+      "expected": "policy_match",
+      "id": "both_alternatives_denied",
+      "products": [
+        "pkg:npm/fixture-spdx@1"
+      ],
+      "records": [
+        {
+          "licenses": [
+            {
+              "expression": "GPL-3.0-only OR AGPL-3.0-only"
+            }
+          ],
+          "purl": "pkg:npm/fixture-spdx@1"
+        }
+      ]
+    },
+    {
+      "category": "license_policy",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "plain_exception",
+      "products": [
+        "pkg:npm/fixture-spdx@1"
+      ],
+      "records": [
+        {
+          "licenses": [
+            {
+              "expression": "GPL-3.0-only WITH Classpath-exception-2.0"
+            }
+          ],
+          "purl": "pkg:npm/fixture-spdx@1"
+        }
+      ]
+    },
+    {
+      "category": "license_policy",
+      "evidence_class": "synthetic",
+      "expected": "policy_match",
+      "id": "explicit_exception",
+      "products": [
+        "pkg:npm/fixture-spdx@1"
+      ],
+      "records": [
+        {
+          "licenses": [
+            {
+              "expression": "GPL-2.0-only WITH Classpath-exception-2.0"
+            }
+          ],
+          "purl": "pkg:npm/fixture-spdx@1"
+        }
+      ]
+    },
+    {
+      "category": "license_policy",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "ambiguous_expression",
+      "products": [
+        "pkg:npm/fixture-spdx@1"
+      ],
+      "records": [
+        {
+          "licenses": [
+            {
+              "expression": "MIT"
+            },
+            {
+              "expression": "GPL-3.0-only"
+            }
+          ],
+          "purl": "pkg:npm/fixture-spdx@1"
+        }
+      ]
+    },
+    {
+      "category": "license_policy",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "unknown_expression",
+      "products": [
+        "pkg:npm/fixture-spdx@1"
+      ],
+      "records": [
+        {
+          "licenses": [
+            {
+              "expression": "Fixture-Unknown AND GPL-3.0-only"
+            }
+          ],
+          "purl": "pkg:npm/fixture-spdx@1"
+        }
+      ]
+    },
+    {
+      "category": "license_policy",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "malformed_expression",
+      "products": [
+        "pkg:npm/fixture-spdx@1"
+      ],
+      "records": [
+        {
+          "licenses": [
+            {
+              "expression": "(GPL-3.0-only"
+            }
+          ],
+          "purl": "pkg:npm/fixture-spdx@1"
+        }
+      ]
+    },
+    {
+      "category": "license_policy",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "nested_or",
+      "products": [
+        "pkg:npm/fixture-spdx@1"
+      ],
+      "records": [
+        {
+          "licenses": [
+            {
+              "expression": "(MIT AND GPL-3.0-only) OR Apache-2.0"
+            }
+          ],
+          "purl": "pkg:npm/fixture-spdx@1"
+        }
+      ]
+    },
+    {
+      "category": "license_policy",
+      "evidence_class": "synthetic",
+      "expected": "policy_match",
+      "id": "nested_and",
+      "products": [
+        "pkg:npm/fixture-spdx@1"
+      ],
+      "records": [
+        {
+          "licenses": [
+            {
+              "expression": "(MIT OR Apache-2.0) AND GPL-3.0-only"
+            }
+          ],
+          "purl": "pkg:npm/fixture-spdx@1"
+        }
+      ]
+    },
+    {
+      "category": "license_policy",
+      "evidence_class": "synthetic",
+      "expected": "none",
+      "id": "conditional_mixed",
+      "products": [
+        "pkg:npm/fixture-spdx@1"
+      ],
+      "records": [
+        {
+          "licenses": [
+            {
+              "expression": "MIT OR (GPL-3.0-only WITH Classpath-exception-2.0)"
+            }
+          ],
+          "purl": "pkg:npm/fixture-spdx@1"
+        }
+      ]
+    },
+    {
+      "category": "license_policy",
+      "evidence_class": "synthetic",
+      "expected": "policy_match",
+      "id": "both_declared_denied",
+      "products": [
+        "pkg:npm/fixture-spdx@1"
+      ],
+      "records": [
+        {
+          "licenses": [
+            {
+              "license": {
+                "id": "GPL-3.0-only"
+              }
+            },
+            {
+              "expression": "AGPL-3.0-only"
+            }
+          ],
+          "purl": "pkg:npm/fixture-spdx@1"
+        }
+      ]
+    }
+  ],
+  "policy": {
+    "rules": [
+      {
+        "host": "registry.example.invalid",
+        "kind": "registry",
+        "max_age_hours": 72,
+        "path_prefix": "/record/",
+        "publisher": "registry"
+      },
+      {
+        "host": "reference.example.invalid",
+        "kind": "reference",
+        "max_age_hours": 72,
+        "path_prefix": "/record/",
+        "publisher": "reference"
+      },
+      {
+        "host": "recommendation.example.invalid",
+        "kind": "recommendation",
+        "max_age_hours": 72,
+        "path_prefix": "/record/",
+        "publisher": "recommendation"
+      },
+      {
+        "host": "maintenance.example.invalid",
+        "kind": "maintenance",
+        "max_age_hours": 72,
+        "path_prefix": "/record/",
+        "publisher": "maintenance"
+      },
+      {
+        "host": "review.example.invalid",
+        "kind": "review",
+        "max_age_hours": 72,
+        "path_prefix": "/record/",
+        "publisher": "review"
+      }
+    ],
+    "version": "1.0"
+  },
+  "scope": {
+    "owner": "fixture-owner",
+    "project_id": 1,
+    "sbom_digest": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "scan_id": 2
+  }
+}

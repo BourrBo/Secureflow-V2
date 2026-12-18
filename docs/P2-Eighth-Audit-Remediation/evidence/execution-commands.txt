@@ -1,0 +1,21 @@
+Cumulative v8 development verification
+Run the project with isolated Supabase Auth/API on loopback 57721 and PostgreSQL on loopback 57722 under synthetic accounts. Rehearse P2-001 separately in the explicitly named local recovery database on port 54522.
+Use the pinned Python 3.13 environment and set PYTHONPATH to the selected application's backend. Set PYTHONDONTWRITEBYTECODE=1 and suppress repository auto-probes with a disabled executable path. Set TZ=UTC for the final combined test process to align the shared time-dependent fixture with its verifier. System timezone settings remain intact.
+
+From the selected backend:
+  python -m pytest -p no:cacheprovider tests <P2 phase directory> -q -ra --basetemp=<scratch> --junitxml=<receipt>
+  python -m pytest --import-mode=importlib -p no:cacheprovider -q -ra <evidence>/test_independent_metadata.py <evidence>/test_sixth.py <evidence>/test_seventh.py <evidence>/test_eighth.py
+  python -m pytest -p conftest -p no:cacheprovider -q -ra <evidence>/test_eighth_http.py
+For the HTTP replay set PYTHONPATH to the backend, the P2 conftest directory and the evidence directory. Set EIGHTH_LEGACY_SNAPSHOT to a disposable legacy file built with v6 using legacy_profile.py. For the prior pure replay include the evidence directory on PYTHONPATH for the historical test support import.
+  python <evidence>/legacy-benchmark.py <scratch>/legacy-benchmark.json
+  python <evidence>/rebuild-benchmark.py <scratch>/rebuild-benchmark.json
+  python <evidence>/catalog_benchmark.py <scratch>/catalog-benchmark.json
+  python <evidence>/reviewed-path-profile.py 64
+  python -m pytest -p no:cacheprovider -p independent_benchmark_profiles -q <Phase 7>/benchmark_graph.py
+The graph test writes to P2_PHASE7_BENCHMARK_CSV. Auth uses approved disposable credentials only. The combined suite reuses pinned Trivy with a copied offline database cache and writes P2_PHASE7_ROUTE_RECEIPT.
+  python <Phase 5>/verification/replay_corpus.py <Phase 5>/fixtures/phase5-cleanup <scratch>/public
+  python <Phase 6>/verification/replay_signals.py <scratch>/signals.csv <scratch>/signals.json
+  python <Fourth audit>/evidence/verify-maven-differential.py <pinned Maven JAR> <Fourth audit>/evidence/MavenAudit.java
+  python <Fourth audit>/evidence/t01-fixture-from-third-audit.py
+  python <Phase 5>/verification/verify-native-ordering.py <scratch>/native-live --maven-jar <pinned Maven JAR> --nuget-dll <pinned 6.14.0 net472 DLL> --nuget-hash <verified DLL SHA> --composer <pinned Composer Semver 3.4.4>
+Frontend used scoped ESLint and Prettier, TypeScript tsc --noEmit, npm ci --offline and npm run build in both feature modes. Authenticated smoke_graph.mjs ran against dedicated UI 16594/16595 and API 19434/19435.

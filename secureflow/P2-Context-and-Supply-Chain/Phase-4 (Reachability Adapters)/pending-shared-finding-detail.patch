@@ -1,0 +1,25 @@
+--- a/secureflow/src/components/dashboard/FindingDetailDialog.tsx
++++ b/secureflow/src/components/dashboard/FindingDetailDialog.tsx
+@@ -25,6 +25,7 @@
+   type FindingStatusKey,
+ } from "@/lib/security";
+ import { api } from "@/lib/api";
++import { ReachabilityEvidence } from "../../../P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/ReachabilityEvidence";
+ import { ExternalLink, Copy, Loader2 } from "lucide-react";
+ 
+ function Section({ title, children }: { title: string; children: React.ReactNode }) {
+@@ -242,6 +243,14 @@
+                     <VexPanel key={`vex-${active.id}`} finding={active} projectId={active.raw.project_id} />
+                   )}
+                 </>
++              )}
++
++              {import.meta.env.VITE_P2_CONTEXT_ENABLED === "true" && active.raw.project_id != null && (
++                <ReachabilityEvidence
++                  key={String(active.raw.project_id) + ":" + active.id}
++                  projectId={String(active.raw.project_id)}
++                  findingId={Number(active.id)}
++                />
+               )}
+ 
+               {!isDuplicate && active.duplicateCount > 0 && (

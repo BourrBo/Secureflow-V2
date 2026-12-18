@@ -1,0 +1,36 @@
+{
+  "before": {
+    "passed": 599,
+    "failure": 3,
+    "skipped": 2
+  },
+  "after": {
+    "passed": 601,
+    "failure": 3,
+    "skipped": 2
+  },
+  "retained_outcomes": 604,
+  "original_cases": 180,
+  "original_p2_cases": 152,
+  "phase0_current": 30,
+  "phase1_current": 49,
+  "phase2_current": 17,
+  "phase3_current": 18,
+  "phase4_current": 90,
+  "phase5_current": 30,
+  "phase6_current": 118,
+  "phase7_current": 25,
+  "p2_current": 377,
+  "new_passing_phase7_cases": [
+    "Phase-7 (Hardening and Handoff)/test_phase7_advisory_integrity.py::test_invalid_osv_package_ecosystem_does_not_hide_valid_siblings",
+    "Phase-7 (Hardening and Handoff)/test_phase7_advisory_integrity.py::test_post_issue_revision_cannot_hide_current_advisory"
+  ],
+  "inherited_outcomes": {
+    "tests/test_binary_limits.py::TestIsolationLimits::test_child_gets_the_scaled_cap": "failure",
+    "tests/test_binary_limits.py::TestIsolationLimits::test_real_child_is_actually_memory_capped": "skipped",
+    "tests/test_binary_limits.py::test_large_apk_end_to_end": "skipped",
+    "tests/test_binary_scanners.py::TestUploadIntake::test_valid_apk_and_exe_saved_with_server_chosen_name": "failure",
+    "tests/test_code_context.py::test_symlink_escaping_scan_root_is_refused": "failure"
+  },
+  "maven_reference_cases_passing": 10
+}

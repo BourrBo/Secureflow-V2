@@ -1,0 +1,140 @@
+.FF                                                                      [100%]
+================================== FAILURES ===================================
+_ test_approved_feed_window_through_owned_signal_api[00.1234559-00.1234567-evaluated] _
+
+owned_document = (<starlette.testclient.TestClient object at 0x00000183A0933ED0>, {'Authorization': 'Bearer [redacted]'}, '/api/p2/v1/projects/3', 2, 'ab616f74a956fcb679f629c13e41b9d970aca32c543e4289d378fbc36f82a10b', ...)
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x00000183A090AC40>
+tmp_path = WindowsPath('C:/secureflow-main/.secureflow-v9-verification/baseline-http-tmp/test_approved_feed_window_thro0')
+issued = '00.1234559', expires = '00.1234567', expected_state = 'evaluated'
+
+    @pytest.mark.parametrize(
+        "issued,expires,expected_state",
+        [
+            ("00.1234559", "00.1234567", "evaluated"),
+            ("00.1234567", "01.1234567", "unavailable"),
+        ],
+    )
+    def test_approved_feed_window_through_owned_signal_api(
+        owned_document, monkeypatch, tmp_path, issued, expires, expected_state
+    ):
+        client, own, other, prefix, scan, digest, _ = owned_document
+    
+        class FeedClock(datetime):
+            @classmethod
+            def now(cls, tz=None):
+                return NOW.astimezone(tz)
+    
+        base = "2026-10-05T12:05:"
+        body = {
+            "schema_version": "1.0", "purpose": "osv_malicious",
+            "issued_at": base + issued + "Z", "expires_at": base + expires + "Z",
+            "records": [{
+                "id": "MAL-2099-9918", "modified": base + "00.1234550Z",
+                "affected": [
+                    {"package": {"name": "ninth-frontend", "ecosystem": "npm"}, "versions": ["1.0.0"]},
+                    {"package": {"name": "ninth-library", "ecosystem": "npm"}, "versions": ["2.1.0"]},
+                ],
+            }],
+        }
+        snapshot = tmp_path / "audit.json"
+        raw = json.dumps(body).encode()
+        snapshot.write_bytes(raw)
+        monkeypatch.setattr(evidence_feed, "datetime", FeedClock)
+        monkeypatch.setenv("P2_SIGNALS_ENABLED", "true")
+        monkeypatch.setenv("P2_OSV_MALICIOUS_SNAPSHOT", str(snapshot))
+        monkeypatch.setenv("P2_OSV_MALICIOUS_SNAPSHOT_SHA256", sha256(raw).hexdigest())
+        route = f"{prefix}/scans/{scan}/sboms/{digest}/signals"
+        assert client.get(route, headers=other).status_code == 404
+        result = client.get(route, headers=own)
+>       assert result.status_code == 200
+E       assert 503 == 200
+E        +  where 503 = <Response [503 Service Unavailable]>.status_code
+
+..\..\..\audit\SecureFlow-V2-P2-Ninth-Independent-Audit\scripts\test_owned_workflows.py:95: AssertionError
+_ test_approved_feed_window_through_owned_signal_api[00.1234567-01.1234567-unavailable] _
+
+owned_document = (<starlette.testclient.TestClient object at 0x00000183A0DE6490>, {'Authorization': 'Bearer [redacted]'}, '/api/p2/v1/projects/5', 3, 'ab616f74a956fcb679f629c13e41b9d970aca32c543e4289d378fbc36f82a10b', ...)
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x00000183A090B6F0>
+tmp_path = WindowsPath('C:/secureflow-main/.secureflow-v9-verification/baseline-http-tmp/test_approved_feed_window_thro1')
+issued = '00.1234567', expires = '01.1234567', expected_state = 'unavailable'
+
+    @pytest.mark.parametrize(
+        "issued,expires,expected_state",
+        [
+            ("00.1234559", "00.1234567", "evaluated"),
+            ("00.1234567", "01.1234567", "unavailable"),
+        ],
+    )
+    def test_approved_feed_window_through_owned_signal_api(
+        owned_document, monkeypatch, tmp_path, issued, expires, expected_state
+    ):
+        client, own, other, prefix, scan, digest, _ = owned_document
+    
+        class FeedClock(datetime):
+            @classmethod
+            def now(cls, tz=None):
+                return NOW.astimezone(tz)
+    
+        base = "2026-10-05T12:05:"
+        body = {
+            "schema_version": "1.0", "purpose": "osv_malicious",
+            "issued_at": base + issued + "Z", "expires_at": base + expires + "Z",
+            "records": [{
+                "id": "MAL-2099-9918", "modified": base + "00.1234550Z",
+                "affected": [
+                    {"package": {"name": "ninth-frontend", "ecosystem": "npm"}, "versions": ["1.0.0"]},
+                    {"package": {"name": "ninth-library", "ecosystem": "npm"}, "versions": ["2.1.0"]},
+                ],
+            }],
+        }
+        snapshot = tmp_path / "audit.json"
+        raw = json.dumps(body).encode()
+        snapshot.write_bytes(raw)
+        monkeypatch.setattr(evidence_feed, "datetime", FeedClock)
+        monkeypatch.setenv("P2_SIGNALS_ENABLED", "true")
+        monkeypatch.setenv("P2_OSV_MALICIOUS_SNAPSHOT", str(snapshot))
+        monkeypatch.setenv("P2_OSV_MALICIOUS_SNAPSHOT_SHA256", sha256(raw).hexdigest())
+        route = f"{prefix}/scans/{scan}/sboms/{digest}/signals"
+        assert client.get(route, headers=other).status_code == 404
+        result = client.get(route, headers=own)
+        assert result.status_code == 200
+        data = result.json()
+        observed_state = data["source_coverage"]["osv_malicious"]
+        print({"expected": expected_state, "actual": observed_state, "observed_signals": len(data["signals"])})
+>       assert observed_state == expected_state
+E       AssertionError: assert 'evaluated' == 'unavailable'
+E         
+E         - unavailable
+E         + evaluated
+
+..\..\..\audit\SecureFlow-V2-P2-Ninth-Independent-Audit\scripts\test_owned_workflows.py:99: AssertionError
+---------------------------- Captured stdout call -----------------------------
+{'expected': 'unavailable', 'actual': 'evaluated', 'observed_signals': 1}
+============================== warnings summary ===============================
+..\..\..\..\.secureflow-v6-verification\venv\Lib\site-packages\fastapi\testclient.py:1
+  C:\secureflow-main\.secureflow-v6-verification\venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+audit/SecureFlow-V2-P2-Ninth-Independent-Audit/scripts/test_owned_workflows.py::test_mounted_scope_with_valid_input_and_graph_limits
+  C:\secureflow-main\.secureflow-v9-verification\baseline\SecureFlow-V2-Integrated\backend\integrations\app.py:145: DeprecationWarning: 
+          on_event is deprecated, use lifespan event handlers instead.
+  
+          Read more about it in the
+          [FastAPI docs for Lifespan Events](https://fastapi.tiangolo.com/advanced/events/).
+          
+    @app.on_event("startup")
+
+audit/SecureFlow-V2-P2-Ninth-Independent-Audit/scripts/test_owned_workflows.py::test_mounted_scope_with_valid_input_and_graph_limits
+  C:\secureflow-main\.secureflow-v6-verification\venv\Lib\site-packages\fastapi\applications.py:4681: DeprecationWarning: 
+          on_event is deprecated, use lifespan event handlers instead.
+  
+          Read more about it in the
+          [FastAPI docs for Lifespan Events](https://fastapi.tiangolo.com/advanced/events/).
+          
+    return self.router.on_event(event_type)  # ty: ignore[deprecated]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ===========================
+FAILED ..\..\..\audit\SecureFlow-V2-P2-Ninth-Independent-Audit\scripts\test_owned_workflows.py::test_approved_feed_window_through_owned_signal_api[00.1234559-00.1234567-evaluated]
+FAILED ..\..\..\audit\SecureFlow-V2-P2-Ninth-Independent-Audit\scripts\test_owned_workflows.py::test_approved_feed_window_through_owned_signal_api[00.1234567-01.1234567-unavailable]
+2 failed, 1 passed, 3 warnings in 8.86s

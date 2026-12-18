@@ -1,0 +1,6 @@
+# Phase 7 benchmark plan
+
+The existing P2 API and migrated local PostgreSQL are used with two synthetic Auth users and an owned synthetic project. Exercise component inventories of 256, 1,000 and 2,500 nodes. Build an ordered chain plus forward links at fixed strides to vary density. Stay inside the existing 2,500-node and 10,000-edge caps. Run one warm-up per operation. Measure sequential rebuild, full first page, asset-kind filter, lazy selection, page offset and depth-three path retrieval. Run a six-read concurrent wave, then a mixed wave with a held rebuild lock to produce one repeatable HTTP 409 and successful reads. Record all durations and statuses. Verify nodes and edge counts, repeated response equality, and one admission refusal above the node cap without projecting the graph.
+
+Durations measure in-process FastAPI HTTP test-client round trips including Auth verification and local database work. They omit browser rendering and external traffic. Capture hardware, Docker limits, DB version and best-effort process RSS and CPU. Use median, inclusive sample p95 and max. Use p99 only with at least 100 samples in an operation group. This is a controlled local workload, without approved release targets.
+

@@ -1,0 +1,118 @@
+{
+  "users": 2,
+  "workers": 4,
+  "scenarios": [
+    {
+      "size": 64,
+      "rebuild": {
+        "schema_version": "1.0",
+        "nodes": 64,
+        "edges": 63,
+        "partial": false,
+        "orphan_refs": [],
+        "duplicate_refs": [],
+        "skipped_components": 0
+      },
+      "graph": {
+        "http_statuses": {
+          "200": 60
+        },
+        "p50_ms": 453.7,
+        "p95_ms": 522.6,
+        "p99_ms": 538.2
+      },
+      "paths": {
+        "http_statuses": {
+          "200": 24
+        },
+        "p50_ms": 462.7,
+        "p95_ms": 490.9,
+        "p99_ms": 492.8
+      },
+      "mixed": {
+        "http_statuses": {
+          "200": 16
+        },
+        "p50_ms": 504.5,
+        "p95_ms": 529.5,
+        "p99_ms": 529.5
+      },
+      "foreign_owner_graph_status": 404
+    },
+    {
+      "size": 512,
+      "rebuild": {
+        "schema_version": "1.0",
+        "nodes": 512,
+        "edges": 2038,
+        "partial": false,
+        "orphan_refs": [],
+        "duplicate_refs": [],
+        "skipped_components": 0
+      },
+      "graph": {
+        "http_statuses": {
+          "200": 60
+        },
+        "p50_ms": 507.4,
+        "p95_ms": 695.6,
+        "p99_ms": 727.5
+      },
+      "paths": {
+        "http_statuses": {
+          "200": 24
+        },
+        "p50_ms": 530.9,
+        "p95_ms": 596.1,
+        "p99_ms": 601.6
+      },
+      "mixed": {
+        "http_statuses": {
+          "200": 16
+        },
+        "p50_ms": 656.5,
+        "p95_ms": 831.1,
+        "p99_ms": 831.1
+      },
+      "foreign_owner_graph_status": 404
+    },
+    {
+      "size": 2450,
+      "rebuild": {
+        "schema_version": "1.0",
+        "nodes": 2450,
+        "edges": 9790,
+        "partial": false,
+        "orphan_refs": [],
+        "duplicate_refs": [],
+        "skipped_components": 0
+      },
+      "graph": {
+        "http_statuses": {
+          "200": 60
+        },
+        "p50_ms": 849.0,
+        "p95_ms": 1099.4,
+        "p99_ms": 1118.2
+      },
+      "paths": {
+        "http_statuses": {
+          "200": 24
+        },
+        "p50_ms": 1039.6,
+        "p95_ms": 1093.2,
+        "p99_ms": 1095.5
+      },
+      "mixed": {
+        "http_statuses": {
+          "200": 14,
+          "409": 2
+        },
+        "p50_ms": 844.7,
+        "p95_ms": 2677.0,
+        "p99_ms": 2677.0
+      },
+      "foreign_owner_graph_status": 404
+    }
+  ]
+}

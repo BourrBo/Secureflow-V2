@@ -1,0 +1,168 @@
+..............................................................FFFFF..... [ 49%]
+........................................................................ [ 98%]
+..                                                                       [100%]
+================================== FAILURES ===================================
+_________ test_depsentry_requires_agreeing_optional_package_identity __________
+
+tmp_path = WindowsPath('C:/secureflow-main/.secureflow-v7-verification/baseline-temp/test_depsentry_requires_agreei0')
+
+    def test_depsentry_requires_agreeing_optional_package_identity(tmp_path):
+        path = tmp_path / "reviewed.sqlite"
+        de.index_advisories(path, [
+            dep_record("SEVENTH-CONFLICT", release("identity-one", ["1.0.0"], purl="pkg:nuget/identity-two")),
+            dep_record("SEVENTH-GOOD", release("identity-one", ["2.0.0"], purl="pkg:nuget/identity-one")),
+        ])
+        observed = de.compare_snapshot(path, ["pkg:nuget/identity-one@1.0.0", "pkg:nuget/identity-one@2.0.0"])
+>       assert pairs(observed) == {("pkg:nuget/identity-one@2.0.0", "SEVENTH-GOOD")}
+E       AssertionError: assert {('pkg:nuget/...EVENTH-GOOD')} == {('pkg:nuget/...EVENTH-GOOD')}
+E         
+E         Extra items in the left set:
+E         ('pkg:nuget/identity-one@1.0.0', 'SEVENTH-CONFLICT')
+E         Use -v to get more diff
+
+..\..\SecureFlow-V2-P2-Seventh-Independent-Audit\evidence\test_seventh.py:189: AssertionError
+__________ test_depsentry_equivalent_revision_versions_permutations ___________
+
+tmp_path = WindowsPath('C:/secureflow-main/.secureflow-v7-verification/baseline-temp/test_depsentry_equivalent_revi0')
+
+    def test_depsentry_equivalent_revision_versions_permutations(tmp_path):
+        rows = [
+            dep_record("SEVENTH-DUP", release("example", ["1.0.0","2.0.0"])),
+            dep_record("SEVENTH-DUP", release("example", ["2.0.0","1.0.0"])),
+            dep_record("SEVENTH-OTHER", release("independent", ["1.0.0"])),
+        ]
+        for ix, ordered in enumerate(itertools.permutations(rows)):
+            path = tmp_path / f"case-{ix}.sqlite"
+>           de.index_advisories(path, list(ordered))
+
+..\..\SecureFlow-V2-P2-Seventh-Independent-Audit\evidence\test_seventh.py:201: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+p2\phase05\depsentry.py:116: in index_advisories
+    skipped_ranges = _write_index(staged, records, native_ranges)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+path = WindowsPath('C:/secureflow-main/.secureflow-v7-verification/baseline-temp/test_depsentry_equivalent_revi0/tmphinv9awl/advisories.sqlite')
+records = [Advisory(id='SEVENTH-DUP', source='https://osv.dev/vulnerability/SEVENTH-DUP', modified=datetime.datetime(2026, 12, 1...'package': {'name': 'independent', 'ecosystem': 'NuGet'}, 'versions': ['1.0.0']}], withdrawn=None, superseded_by=None)]
+native_ranges = True
+
+    def _write_index(path: Path, records: list[Advisory], native_ranges: bool) -> int:
+        skipped_by_package: Counter[str] = Counter()
+        invalid_by_package: Counter[str] = Counter()
+        revisions: dict[str, list[Advisory]] = {}
+        for record in records:
+            if record.source != f"https://osv.dev/vulnerability/{record.id}":
+                raise ValueError("The advisory source must identify the indexed record")
+            revisions.setdefault(record.id, []).append(record)
+        current: dict[str, Advisory] = {}
+        for identifier, candidates in revisions.items():
+            if len(candidates) == 1:
+                current[identifier] = candidates[0]
+                continue
+            usable, rejected = [], []
+            for row in candidates:
+                (usable if _eligible_revision(row, native_ranges) else rejected).append(row)
+            pool = usable or rejected
+            latest = max(row.modified for row in pool)
+            contenders = [row for row in pool if row.modified == latest]
+            selected = next((row for row in contenders if row.withdrawn), contenders[0])
+            if any(
+                row != selected and bool(row.withdrawn) == bool(selected.withdrawn)
+                for row in contenders
+            ):
+>               raise ValueError(f"Conflicting revisions for {identifier}")
+E               ValueError: Conflicting revisions for SEVENTH-DUP
+
+p2\phase05\depsentry.py:145: ValueError
+______________ test_osv_uncomparable_inventory_is_visible_in_api ______________
+
+tmp_path = WindowsPath('C:/secureflow-main/.secureflow-v7-verification/baseline-temp/test_osv_uncomparable_inventor0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000001A6D4E12BA0>
+
+    def test_osv_uncomparable_inventory_is_visible_in_api(tmp_path, monkeypatch):
+        signal_scope(monkeypatch, "pkg:npm/seventh-example@latest")
+        row = mal(affected=[{"package": package("seventh-example","npm"),
+                            "ranges":[{"type":"SEMVER","events":[{"introduced":"1.0.0"}]}]}])
+        pin(monkeypatch,tmp_path,"P2_OSV_MALICIOUS_SNAPSHOT","osv_malicious",[row])
+        result = signal_route.signals(1,1,"0"*64,"synthetic-owner")
+        assert not result["signals"]
+>       assert result["osv_malicious_coverage"]["state"] == "partial"
+E       AssertionError: assert 'evaluated' == 'partial'
+E         
+E         - partial
+E         + evaluated
+
+..\..\SecureFlow-V2-P2-Seventh-Independent-Audit\evidence\test_seventh.py:213: AssertionError
+________________ test_osv_equivalent_partitioned_selector_tie _________________
+
+    def test_osv_equivalent_partitioned_selector_tie():
+        a = mal(affected=[release("seventh-example", ["1.0.0","2.0.0"], "npm")])
+        b = mal(affected=[release("seventh-example", ["1.0.0"], "npm"),
+                          release("seventh-example", ["2.0.0"], "npm")])
+        for rows in ([a,b],[b,a]):
+            signals, coverage = evaluate_malicious_snapshot(rows,{PRODUCT},issued_at=TIME)
+>           assert len(signals) == 1 and coverage["conflicting_revisions"] == 0
+E           assert (0 == 1)
+E            +  where 0 = len([])
+
+..\..\SecureFlow-V2-P2-Seventh-Independent-Audit\evidence\test_seventh.py:222: AssertionError
+______ test_signal_snapshot_failure_isolated_from_other_approved_source _______
+
+tmp_path = WindowsPath('C:/secureflow-main/.secureflow-v7-verification/baseline-temp/test_signal_snapshot_failure_i0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000001A6D4E11710>
+
+    def test_signal_snapshot_failure_isolated_from_other_approved_source(tmp_path, monkeypatch):
+        signal_scope(monkeypatch)
+        pin(monkeypatch,tmp_path,"P2_OSV_MALICIOUS_SNAPSHOT","osv_malicious",[mal()])
+        pin(monkeypatch,tmp_path,"P2_LICENSE_POLICY","license_policy",[])
+        monkeypatch.setenv("P2_LICENSE_POLICY_SHA256", "f"*64)
+>       result = signal_route.signals(1,1,"0"*64,"synthetic-owner")
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+..\..\SecureFlow-V2-P2-Seventh-Independent-Audit\evidence\test_seventh.py:230: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+project_id = 1, scan_id = 1
+digest = '0000000000000000000000000000000000000000000000000000000000000000'
+user_id = 'synthetic-owner'
+
+    @router.get("/{digest}/signals")
+    def signals(project_id: RecordId, scan_id: RecordId, digest: Digest, user_id: Session):
+        if os.getenv("P2_SIGNALS_ENABLED", "").lower() != "true":
+            raise HTTPException(404, "Supply-chain signals are disabled")
+        document = require_document(user_id, project_id, scan_id, digest)
+        now = datetime.now(UTC)
+        components = list(sbom_components(document.bom))
+        purls = set()
+        for component in components:
+            try:
+                purls.add(canonical_purl(component.get("purl") or ""))
+            except ValueError:
+                continue
+        try:
+            legacy, legacy_available, malicious_coverage = _read_legacy(
+                components, purls, now
+            )
+            legacy_state = "evaluated" if legacy_available else malicious_coverage["state"]
+        except (OSError, ValueError, RecursionError, ValidationError):
+            legacy, legacy_available, legacy_state = [], False, "unavailable"
+            malicious_coverage = {"state": "unavailable"}
+        derived, coverage = _read_observations(
+            Scope(
+                owner=user_id, project_id=project_id, scan_id=scan_id, sbom_digest=digest
+            ),
+            purls,
+            now,
+        )
+        if not legacy_available and coverage["state"] in {"not_configured", "unavailable"}:
+>           raise HTTPException(503, "Supply-chain signal snapshot is unavailable")
+E           fastapi.exceptions.HTTPException: 503: Supply-chain signal snapshot is unavailable
+
+p2\phase06\routes.py:202: HTTPException
+=========================== short test summary info ===========================
+FAILED ..\..\SecureFlow-V2-P2-Seventh-Independent-Audit\evidence\test_seventh.py::test_depsentry_requires_agreeing_optional_package_identity
+FAILED ..\..\SecureFlow-V2-P2-Seventh-Independent-Audit\evidence\test_seventh.py::test_depsentry_equivalent_revision_versions_permutations
+FAILED ..\..\SecureFlow-V2-P2-Seventh-Independent-Audit\evidence\test_seventh.py::test_osv_uncomparable_inventory_is_visible_in_api
+FAILED ..\..\SecureFlow-V2-P2-Seventh-Independent-Audit\evidence\test_seventh.py::test_osv_equivalent_partitioned_selector_tie
+FAILED ..\..\SecureFlow-V2-P2-Seventh-Independent-Audit\evidence\test_seventh.py::test_signal_snapshot_failure_isolated_from_other_approved_source
+5 failed, 141 passed in 5.25s

@@ -1,0 +1,41 @@
+[
+  {
+    "packages": 3,
+    "advisories": 3,
+    "revisions": 6,
+    "version_selectors": 2400,
+    "base_wall_ms": 203.7,
+    "duplicate_traced_wall_ms": 1775.74,
+    "rebuild_python_peak_bytes": 589249,
+    "bytes": 245760,
+    "confirmed": 3,
+    "coverage": "supported_scope",
+    "candidate_budget": false
+  },
+  {
+    "packages": 8,
+    "advisories": 8,
+    "revisions": 16,
+    "version_selectors": 24000,
+    "base_wall_ms": 1384.04,
+    "duplicate_traced_wall_ms": 15753.01,
+    "rebuild_python_peak_bytes": 3397754,
+    "bytes": 2146304,
+    "confirmed": 8,
+    "coverage": "supported_scope",
+    "candidate_budget": false
+  },
+  {
+    "packages": 12,
+    "advisories": 12,
+    "revisions": 24,
+    "version_selectors": 120024,
+    "base_wall_ms": 4222.11,
+    "duplicate_traced_wall_ms": 58949.44,
+    "rebuild_python_peak_bytes": 17139523,
+    "bytes": 10698752,
+    "confirmed": 12,
+    "coverage": "partial",
+    "candidate_budget": true
+  }
+]

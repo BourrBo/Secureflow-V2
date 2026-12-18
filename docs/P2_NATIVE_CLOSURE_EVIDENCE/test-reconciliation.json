@@ -1,0 +1,47 @@
+{
+  "combined": {
+    "passed": 366,
+    "failure": 3,
+    "skipped": 2
+  },
+  "phase_cases": {
+    "passed": 142
+  },
+  "original_cases_passed": 180,
+  "original_findings_regression_passed": 12,
+  "added_test_ids": [
+    "Phase-5 (Depsentry SCA Engine)/test_native_reference.py::test_frozen_native_reference_matches_ecosystem_ordering_and_advisories"
+  ],
+  "inherited_nonpasses": [
+    {
+      "test_id": "tests/test_binary_limits.py::TestIsolationLimits::test_child_gets_the_scaled_cap",
+      "outcome": "failure",
+      "message": "KeyError: 'preexec_fn'"
+    },
+    {
+      "test_id": "tests/test_binary_limits.py::TestIsolationLimits::test_real_child_is_actually_memory_capped",
+      "outcome": "skipped",
+      "message": "RLIMIT_AS is POSIX only"
+    },
+    {
+      "test_id": "tests/test_binary_limits.py::test_large_apk_end_to_end",
+      "outcome": "skipped",
+      "message": "set SF_LARGE_TESTS=1 (writes ~1.5 GB)"
+    },
+    {
+      "test_id": "tests/test_binary_scanners.py::TestUploadIntake::test_valid_apk_and_exe_saved_with_server_chosen_name",
+      "outcome": "failure",
+      "message": "AssertionError: assert not True\n +  where True = <built-in function access>('C:\\\\secureflow-main\\\\SecureFlow-V2-Integrated\\\\backend\\\\tmp_scans\\\\apk_vwhrhvvo\\\\sample.apk', 1)\n +    where <built-in function access> = os.access\n +    and   1 = os.X_OK"
+    },
+    {
+      "test_id": "tests/test_code_context.py::test_symlink_escaping_scan_root_is_refused",
+      "outcome": "failure",
+      "message": "OSError: [WinError 1314] A required privilege is not held by the client: 'C:\\\\Users\\\\sujal\\\\AppData\\\\Local\\\\Temp\\\\pytest-of-sujal\\\\pytest-347\\\\outside2.txt' -> 'C:\\\\Users\\\\sujal\\\\AppData\\\\Local\\\\Temp\\\\pytest-of-sujal\\\\pytest-347\\\\test_symlink_escaping_scan_roo0\\\\link.txt'"
+    }
+  ],
+  "frontend_lint": {
+    "errors": 156,
+    "warnings": 28,
+    "same_counts_as_v2": true
+  }
+}

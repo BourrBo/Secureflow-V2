@@ -1,0 +1,5 @@
+# OSV-Scanner verification
+
+The archived adapter pins OSV-Scanner **2.7.1**. The retained Windows CLI reported 2.7.1 and OSV-SCALIBR 0.5.3. Its help names Go and experimental Rust. The tagged documentation identifies the Go compiler requirement and the Rust build-script and target limitations. Only help and version were run during this verification.
+
+Go input must match the package ecosystem, module, version and advisory or known alias. A relevant positive can support REACHABLE in an eligible completed artifact. A negative requires completely evaluated relevant group members, an explicit negative across that coverage, and full supported scope. Absent or malformed members and unrelated group outcomes cannot establish safety. Eight unapproved language selections returned NOT_SUPPORTED without dispatch. [CLI receipt](PHASE_4_EVIDENCE/osv-cli-version-help.log) · [Tagged upstream documentation](https://github.com/google/osv-scanner/blob/v2.7.1/docs/scan-source.md#scanning-with-call-analysis)

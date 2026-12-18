@@ -1,0 +1,3 @@
+# End-to-end verification
+
+The new local test uses isolated Supabase Auth and PostgreSQL, the mounted CycloneDX upload route, stored scope and digest, signed-in reads, approved local feed pins and unauthorized requests. It verifies original evidence, valid sibling results, explicit coverage gaps and failed source status at the HTTP boundary. Native finding persistence, P2 graph and table behavior, and existing receipt/authorization coverage are also in the cumulative roster. P2 advisory signals are computed from approved snapshots and persisted SBOMs, with evidence references. The current API is read-only and has no separate derived signal persistence store.

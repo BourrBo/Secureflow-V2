@@ -1,0 +1,11 @@
+{
+  "archive": "C:\\Users\\sujal\\AppData\\Local\\Temp\\SecureFlow-P2-remediation-v2-20261204\\source-candidate.zip",
+  "sha256": "e60434e48275b040bf0b5336d7857ad1185a5fb606a75dcf670e53f7f4899637",
+  "files": 465,
+  "preserved_original_files": 455,
+  "modified": 42,
+  "added": 10,
+  "phases": 8,
+  "crc_and_extraction": "passed",
+  "audited_zip_sha256": "437f6e0ff2b1d01740ae1c53c929531905b5680af336bfce0d4063f48086e192"
+}

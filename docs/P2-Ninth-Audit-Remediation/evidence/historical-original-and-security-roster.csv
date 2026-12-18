@@ -1,0 +1,352 @@
+source_group,test_id,outcome
+backend,Phase-0 (Ground Truth and Safety Net)/test_characterization.py::test_checkov_canary_accepts_both_report_shapes[False],passed
+backend,Phase-0 (Ground Truth and Safety Net)/test_characterization.py::test_checkov_canary_accepts_both_report_shapes[True],passed
+backend,Phase-0 (Ground Truth and Safety Net)/test_characterization.py::test_container_normalization_keeps_image_and_uses_existing_defaults,passed
+backend,Phase-0 (Ground Truth and Safety Net)/test_characterization.py::test_dedup_identity_is_unchanged_across_rescans,passed
+backend,Phase-0 (Ground Truth and Safety Net)/test_characterization.py::test_insert_findings_keeps_ids_and_canonical_triage[False],passed
+backend,Phase-0 (Ground Truth and Safety Net)/test_characterization.py::test_insert_findings_keeps_ids_and_canonical_triage[True],passed
+backend,Phase-0 (Ground Truth and Safety Net)/test_characterization.py::test_scanner_pins_match_canary_review,passed
+backend,Phase-0 (Ground Truth and Safety Net)/test_characterization.py::test_semgrep_canary_matches_finding_contract,passed
+backend,Phase-0 (Ground Truth and Safety Net)/test_characterization.py::test_trivy_checks_architecture_and_archive_before_unpacking,passed
+backend,Phase-0 (Ground Truth and Safety Net)/test_characterization.py::test_trivy_normalization_preserves_existing_finding_fields,passed
+backend,Phase-0 (Ground Truth and Safety Net)/test_contracts.py::test_failed_or_unsupported_analysis_cannot_claim_safety[updates0-invalid for the scanner],passed
+backend,Phase-0 (Ground Truth and Safety Net)/test_contracts.py::test_failed_or_unsupported_analysis_cannot_claim_safety[updates1-invalid for the scanner],passed
+backend,Phase-0 (Ground Truth and Safety Net)/test_contracts.py::test_failed_or_unsupported_analysis_cannot_claim_safety[updates2-requires an evidence reference],passed
+backend,Phase-0 (Ground Truth and Safety Net)/test_contracts.py::test_failed_or_unsupported_analysis_cannot_claim_safety[updates3-requires a limitation],passed
+backend,Phase-0 (Ground Truth and Safety Net)/test_contracts.py::test_fixture_rejects_records_from_other_scopes[edges],passed
+backend,Phase-0 (Ground Truth and Safety Net)/test_contracts.py::test_fixture_rejects_records_from_other_scopes[endpoints],passed
+backend,Phase-0 (Ground Truth and Safety Net)/test_contracts.py::test_fixture_rejects_records_from_other_scopes[reachability],passed
+backend,Phase-0 (Ground Truth and Safety Net)/test_contracts.py::test_fixture_rejects_unknown_version,passed
+backend,Phase-0 (Ground Truth and Safety Net)/test_contracts.py::test_fixture_round_trips_through_versioned_models,passed
+backend,Phase-0 (Ground Truth and Safety Net)/test_contracts.py::test_mock_source_requires_matching_tenant_and_project,passed
+backend,Phase-0 (Ground Truth and Safety Net)/test_local_supabase.py::test_local_supabase_existing_projects_and_scan_lifecycle,passed
+backend,Phase-1 (Supply Chain Evidence Foundation)/test_finding_links.py::test_scanner_finding_links_require_exact_unambiguous_inventory_evidence,passed
+backend,Phase-1 (Supply Chain Evidence Foundation)/test_local_trivy.py::test_local_supabase_trivy_pin_and_sbom_reproducibility,passed
+backend,Phase-1 (Supply Chain Evidence Foundation)/test_local_zip_sbom.py::test_local_supabase_zip_scan_records_incomplete_empty_inventory,passed
+backend,Phase-1 (Supply Chain Evidence Foundation)/test_openvex_import.py::test_local_openvex_source_history_retry_scope_and_rollback,passed
+backend,Phase-1 (Supply Chain Evidence Foundation)/test_openvex_import.py::test_openvex_requires_exact_products_and_rejects_duplicate_decisions,passed
+backend,Phase-1 (Supply Chain Evidence Foundation)/test_supply_chain_evidence.py::test_digest_resolution_requires_a_unique_match,passed
+backend,Phase-1 (Supply Chain Evidence Foundation)/test_supply_chain_evidence.py::test_local_supabase_sbom_vex_history_and_rls,passed
+backend,Phase-1 (Supply Chain Evidence Foundation)/test_supply_chain_evidence.py::test_missing_cyclonedx_fields_reject_import,passed
+backend,Phase-1 (Supply Chain Evidence Foundation)/test_supply_chain_evidence.py::test_registry_adapter_resolves_only_the_selected_repository,passed
+backend,Phase-1 (Supply Chain Evidence Foundation)/test_supply_chain_evidence.py::test_sbom_preserves_document_and_direct_transitive_relationships,passed
+backend,Phase-1 (Supply Chain Evidence Foundation)/test_supply_chain_evidence.py::test_vex_formats_preserve_reviewer_statement[affected],passed
+backend,Phase-1 (Supply Chain Evidence Foundation)/test_supply_chain_evidence.py::test_vex_formats_preserve_reviewer_statement[fixed],passed
+backend,Phase-1 (Supply Chain Evidence Foundation)/test_supply_chain_evidence.py::test_vex_formats_preserve_reviewer_statement[not_affected],passed
+backend,Phase-1 (Supply Chain Evidence Foundation)/test_supply_chain_evidence.py::test_vex_formats_preserve_reviewer_statement[under_investigation],passed
+backend,Phase-2 (Asset Identity and Graph Storage)/test_graph_storage.py::test_graph_reconciles_missing_references_keeps_stable_asset_ids_and_bounds,passed
+backend,Phase-2 (Asset Identity and Graph Storage)/test_graph_storage.py::test_identity_is_scoped_and_does_not_use_short_names,passed
+backend,Phase-2 (Asset Identity and Graph Storage)/test_graph_storage.py::test_local_supabase_graph_rebuild_scope_and_deterministic_paths,passed
+backend,Phase-2 (Asset Identity and Graph Storage)/test_repository_projection.py::test_missing_inventory_is_partial_when_requested,passed
+backend,Phase-2 (Asset Identity and Graph Storage)/test_repository_projection.py::test_verified_scanner_repository_metadata_projects_canonical_commit,passed
+backend,Phase-3 (Attack Paths API and Graph UI)/test_dependency_paths.py::test_declared_edge_cannot_promote_path_and_depth_is_bounded,passed
+backend,Phase-3 (Attack Paths API and Graph UI)/test_dependency_paths.py::test_parsed_dependency_chain_is_not_hidden_by_declared_shortcut,passed
+backend,Phase-3 (Attack Paths API and Graph UI)/test_dependency_paths.py::test_paths_order_by_mock_p1_score_then_kev_before_the_page_limit,passed
+backend,Phase-3 (Attack Paths API and Graph UI)/test_verified_path_receipts.py::test_reviewed_path_cannot_promote_an_unmatched_or_unsupported_relation,passed
+backend,Phase-4 (Reachability Adapters)/test_finding_context.py::test_a05_sealed_go_observation_requires_exact_scope_and_subject,passed
+backend,Phase-4 (Reachability Adapters)/test_finding_context.py::test_malformed_go_artifact_stays_inconclusive[report0],passed
+backend,Phase-4 (Reachability Adapters)/test_finding_context.py::test_malformed_go_artifact_stays_inconclusive[report1],passed
+backend,Phase-4 (Reachability Adapters)/test_finding_context.py::test_passive_context_for_each_live_scanner[checkov-UNKNOWN],passed
+backend,Phase-4 (Reachability Adapters)/test_finding_context.py::test_passive_context_for_each_live_scanner[container-IMAGE_COMPONENT_PRESENT],passed
+backend,Phase-4 (Reachability Adapters)/test_finding_context.py::test_passive_context_for_each_live_scanner[dast-NEEDS_REVIEW],passed
+backend,Phase-4 (Reachability Adapters)/test_finding_context.py::test_passive_context_for_each_live_scanner[secrets-PRESENT],passed
+backend,Phase-4 (Reachability Adapters)/test_finding_context.py::test_passive_context_for_each_live_scanner[semgrep-UNKNOWN],passed
+backend,Phase-4 (Reachability Adapters)/test_finding_context.py::test_passive_context_for_each_live_scanner[trivy-PRESENT],passed
+backend,Phase-4 (Reachability Adapters)/test_finding_context.py::test_pinned_go_artifact_contract[False-False-True-2.7.1-UNKNOWN],passed
+backend,Phase-4 (Reachability Adapters)/test_finding_context.py::test_pinned_go_artifact_contract[False-True-False-2.7.1-UNKNOWN],passed
+backend,Phase-4 (Reachability Adapters)/test_finding_context.py::test_pinned_go_artifact_contract[False-True-True-0.0.1-UNKNOWN],passed
+backend,Phase-4 (Reachability Adapters)/test_finding_context.py::test_pinned_go_artifact_contract[False-True-True-2.7.1-NOT_REACHED_BY_ANALYSIS],passed
+backend,Phase-4 (Reachability Adapters)/test_finding_context.py::test_pinned_go_artifact_contract[None-True-True-2.7.1-UNKNOWN],passed
+backend,Phase-4 (Reachability Adapters)/test_finding_context.py::test_pinned_go_artifact_contract[True-True-True-2.7.1-REACHABLE],passed
+backend,Phase-4 (Reachability Adapters)/test_finding_context.py::test_placeholder_versions_do_not_infer_package_presence,passed
+backend,Phase-4 (Reachability Adapters)/test_reachability.py::test_osv_adapter_preserves_unknown_and_unsupported,passed
+backend,Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[container-DEPLOYED_AS],passed
+backend,Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[container-IMAGE_COMPONENT_PRESENT],passed
+backend,Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[container-RUNTIME_EVIDENCE_AVAILABLE],passed
+backend,Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[container-UNKNOWN],passed
+backend,Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[dast-NEEDS_REVIEW],passed
+backend,Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[dast-NOT_REPRODUCED_IN_TEST],passed
+backend,Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[dast-REPRODUCED],passed
+backend,Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[dast-UNKNOWN],passed
+backend,Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[iac-CONNECTED_BY_CONFIG],passed
+backend,Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[iac-DECLARED_PUBLIC],passed
+backend,Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[iac-PRIVATE_BY_CONFIG],passed
+backend,Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[iac-UNKNOWN],passed
+backend,Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[sast-NOT_SUPPORTED],passed
+backend,Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[sast-NO_PATH_IN_SUPPORTED_ANALYSIS],passed
+backend,Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[sast-SOURCE_TO_SINK],passed
+backend,Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[sast-UNKNOWN],passed
+backend,Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[sca-NOT_REACHED_BY_ANALYSIS],passed
+backend,Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[sca-NOT_SUPPORTED],passed
+backend,Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[sca-PRESENT],passed
+backend,Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[sca-REACHABLE],passed
+backend,Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[sca-REFERENCED],passed
+backend,Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[sca-UNKNOWN],passed
+backend,Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[secrets-CUSTOMER_VALIDATED],passed
+backend,Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[secrets-MASKED],passed
+backend,Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[secrets-PRESENT],passed
+backend,Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[secrets-UNKNOWN],passed
+backend,Phase-4 (Reachability Adapters)/test_receipts.py::test_adapter_receipt_produces_only_completed_scoped_evidence[container-DEPLOYED_AS-deployment_record],passed
+backend,Phase-4 (Reachability Adapters)/test_receipts.py::test_adapter_receipt_produces_only_completed_scoped_evidence[container-RUNTIME_EVIDENCE_AVAILABLE-runtime_record],passed
+backend,Phase-4 (Reachability Adapters)/test_receipts.py::test_adapter_receipt_produces_only_completed_scoped_evidence[dast-NOT_REPRODUCED_IN_TEST-authorized_review],passed
+backend,Phase-4 (Reachability Adapters)/test_receipts.py::test_adapter_receipt_produces_only_completed_scoped_evidence[dast-REPRODUCED-authorized_review],passed
+backend,Phase-4 (Reachability Adapters)/test_receipts.py::test_adapter_receipt_produces_only_completed_scoped_evidence[iac-CONNECTED_BY_CONFIG-evaluated_configuration],passed
+backend,Phase-4 (Reachability Adapters)/test_receipts.py::test_adapter_receipt_produces_only_completed_scoped_evidence[iac-DECLARED_PUBLIC-evaluated_configuration],passed
+backend,Phase-4 (Reachability Adapters)/test_receipts.py::test_adapter_receipt_produces_only_completed_scoped_evidence[iac-PRIVATE_BY_CONFIG-evaluated_configuration],passed
+backend,Phase-4 (Reachability Adapters)/test_receipts.py::test_adapter_receipt_produces_only_completed_scoped_evidence[sast-NO_PATH_IN_SUPPORTED_ANALYSIS-scanner_flow],passed
+backend,Phase-4 (Reachability Adapters)/test_receipts.py::test_adapter_receipt_produces_only_completed_scoped_evidence[sast-SOURCE_TO_SINK-scanner_flow],passed
+backend,Phase-4 (Reachability Adapters)/test_receipts.py::test_adapter_receipt_produces_only_completed_scoped_evidence[sca-NOT_REACHED_BY_ANALYSIS-call_analysis],passed
+backend,Phase-4 (Reachability Adapters)/test_receipts.py::test_adapter_receipt_produces_only_completed_scoped_evidence[sca-REACHABLE-call_analysis],passed
+backend,Phase-4 (Reachability Adapters)/test_receipts.py::test_adapter_receipt_produces_only_completed_scoped_evidence[sca-REFERENCED-scanner_reference],passed
+backend,Phase-4 (Reachability Adapters)/test_receipts.py::test_adapter_receipt_produces_only_completed_scoped_evidence[secrets-CUSTOMER_VALIDATED-customer_review],passed
+backend,Phase-4 (Reachability Adapters)/test_receipts.py::test_adapter_receipt_produces_only_completed_scoped_evidence[secrets-MASKED-redaction_record],passed
+backend,Phase-4 (Reachability Adapters)/test_receipts.py::test_negative_receipt_requires_full_scope,passed
+backend,Phase-5 (Depsentry SCA Engine)/test_depsentry.py::test_all_four_ecosystems_compare_exact_versions_and_keep_trivy_default,passed
+backend,Phase-5 (Depsentry SCA Engine)/test_depsentry.py::test_invalid_advisory_does_not_publish_a_snapshot,passed
+backend,Phase-5 (Depsentry SCA Engine)/test_osv_ranges.py::test_comparison_rejects_malformed_manifest_before_network,passed
+backend,Phase-5 (Depsentry SCA Engine)/test_osv_ranges.py::test_expanded_corpus_offline_replay_retains_asymmetry_and_versions,passed
+backend,Phase-5 (Depsentry SCA Engine)/test_osv_ranges.py::test_frozen_depsentry_corpus_replays_without_live_clients,passed
+backend,Phase-5 (Depsentry SCA Engine)/test_osv_ranges.py::test_offline_explicit_semver_and_ambiguous_ecosystem_ranges,passed
+backend,Phase-6 (Supply Chain Intelligence)/test_supply_chain_signals.py::test_expression_flags_only_when_all_declared_choices_violate_policy[(MIT AND GPL-3.0-only) OR (MIT AND AGPL-3.0-only)-True],passed
+backend,Phase-6 (Supply Chain Intelligence)/test_supply_chain_signals.py::test_expression_flags_only_when_all_declared_choices_violate_policy[GPL-3.0-only OR AGPL-3.0-only-True],passed
+backend,Phase-6 (Supply Chain Intelligence)/test_supply_chain_signals.py::test_expression_flags_only_when_all_declared_choices_violate_policy[GPL-3.0-only WITH Classpath-exception-2.0-False],passed
+backend,Phase-6 (Supply Chain Intelligence)/test_supply_chain_signals.py::test_expression_flags_only_when_all_declared_choices_violate_policy[MIT AND GPL-3.0-only-True],passed
+backend,Phase-6 (Supply Chain Intelligence)/test_supply_chain_signals.py::test_expression_flags_only_when_all_declared_choices_violate_policy[MIT OR GPL-3.0-only-False],passed
+backend,Phase-6 (Supply Chain Intelligence)/test_supply_chain_signals.py::test_expression_flags_only_when_all_declared_choices_violate_policy[Unknown-ID AND GPL-3.0-only-False],passed
+backend,Phase-6 (Supply Chain Intelligence)/test_supply_chain_signals.py::test_license_policy_requires_explicit_spdx_identity,passed
+backend,Phase-6 (Supply Chain Intelligence)/test_supply_chain_signals.py::test_malicious_signal_respects_supported_ranges_and_withdrawals,passed
+backend,Phase-6 (Supply Chain Intelligence)/test_supply_chain_signals.py::test_signal_labels_require_trusted_source_version_and_time,passed
+backend,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a01_deletion_removes_physical_evidence,passed
+backend,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a01_disposable_auth_account_removal_cascades_to_evidence,passed
+backend,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a01_explicit_hold_is_atomic_and_not_user_writable,passed
+backend,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a02_project_ownership_is_not_publisher_authority,passed
+backend,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a03_customer_only_topology_stays_declared,passed
+backend,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a04_missing_inventory_for_one_target_is_partial,passed
+backend,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a04_persistence_rolls_back_with_invalid_capture_state,passed
+backend,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a05_configured_path_review_reaches_scoped_http_route,passed
+backend,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a06_refresh_keeps_original_snapshot_and_selects_active_revision,passed
+backend,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a06_withdrawn_snapshot_record_is_not_active,passed
+backend,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a07_parallel_rebuild_does_not_wait_for_the_same_project,passed
+backend,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a08_curated_snapshot_must_be_fresh_and_digest_pinned,passed
+backend,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a09_application_root_preserves_declared_dependency,passed
+backend,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a09_native_project_scoped_asset_is_projected_and_persisted,passed
+backend,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a12_history_has_scoped_stable_pages,passed
+backend,Phase-7 (Hardening and Handoff)/test_local_handoff.py::test_local_supabase_bounded_graph_and_supply_chain_isolation,passed
+backend,Phase-7 (Hardening and Handoff)/test_migrated_closure.py::test_migrated_app_vex_reachability_and_rls,passed
+backend,Phase-7 (Hardening and Handoff)/test_route_acceptance.py::test_local_supabase_scopes_every_p2_route,passed
+backend,tests/test_attack_strength.py::test_default_attack_strength_is_medium,passed
+backend,tests/test_attack_strength.py::test_explicit_attack_strength_roundtrips,passed
+backend,tests/test_attack_strength.py::test_high_strength_honored_on_standard_profile,passed
+backend,tests/test_attack_strength.py::test_insane_still_available_when_explicitly_chosen,passed
+backend,tests/test_attack_strength.py::test_invalid_attack_strength_rejected,passed
+backend,tests/test_attack_strength.py::test_invalid_strength_falls_back_to_medium,passed
+backend,tests/test_attack_strength.py::test_low_strength_honored,passed
+backend,tests/test_attack_strength.py::test_medium_strength_honored,passed
+backend,tests/test_attack_strength.py::test_omitted_strength_defaults_to_medium_never_insane,passed
+backend,tests/test_bitbucket_integration.py::test_authenticated_user,passed
+backend,tests/test_bitbucket_integration.py::test_authorize_settings_returns_client_id_and_redirect,passed
+backend,tests/test_bitbucket_integration.py::test_bitbucket_get_401_maps_to_reconnect_style_error,passed
+backend,tests/test_bitbucket_integration.py::test_bitbucket_get_logs_upstream_failure_but_hides_body_from_caller,passed
+backend,tests/test_bitbucket_integration.py::test_exchange_code_rejected,passed
+backend,tests/test_bitbucket_integration.py::test_exchange_code_success,passed
+backend,tests/test_bitbucket_integration.py::test_get_repository_rejects_malformed_full_name,passed
+backend,tests/test_bitbucket_integration.py::test_get_repository_selection,passed
+backend,tests/test_bitbucket_integration.py::test_list_repositories_uses_user_workspaces_and_nested_slug,passed
+backend,tests/test_iso27001.py::test_cwe_takes_priority_over_scanner,passed
+backend,tests/test_iso27001.py::test_every_known_scanner_resolves_without_error[checkov],passed
+backend,tests/test_iso27001.py::test_every_known_scanner_resolves_without_error[container],passed
+backend,tests/test_iso27001.py::test_every_known_scanner_resolves_without_error[secrets],passed
+backend,tests/test_iso27001.py::test_every_known_scanner_resolves_without_error[semgrep],passed
+backend,tests/test_iso27001.py::test_every_known_scanner_resolves_without_error[trivy],passed
+backend,tests/test_iso27001.py::test_known_cwe_resolves_specific_control,passed
+backend,tests/test_iso27001.py::test_no_cwe_uses_scanner_default,passed
+backend,tests/test_iso27001.py::test_nothing_known_falls_back_to_absolute_default,passed
+backend,tests/test_iso27001.py::test_unknown_cwe_falls_back_to_scanner_default,passed
+backend,tests/test_iso27001.py::test_unrecognized_scanner_falls_back_to_absolute_default,passed
+backend,tests/test_semgrep_parser.py::test_code_content_matches_source_lines,passed
+backend,tests/test_semgrep_parser.py::test_context_is_clamped_at_file_boundaries,passed
+backend,tests/test_semgrep_parser.py::test_highlight_flag_marks_only_the_finding_range,passed
+backend,tests/test_semgrep_parser.py::test_missing_file_returns_empty_list_instead_of_raising,passed
+backend,tests/test_semgrep_parser.py::test_reads_lines_with_context_padding,passed
+backend,tests/test_severity.py::test_already_canonical_passes_through,passed
+backend,tests/test_severity.py::test_canonical_is_case_insensitive,passed
+backend,tests/test_severity.py::test_checkov_info_and_trivy_unknown_map_to_low,passed
+backend,tests/test_severity.py::test_completely_unrecognized_value_defaults_medium,passed
+backend,tests/test_severity.py::test_empty_or_missing_value_defaults_medium,passed
+backend,tests/test_severity.py::test_semgrep_unrecognized_value_defaults_medium,passed
+backend,tests/test_severity.py::test_semgrep_vocabulary_is_mapped,passed
+backend,tests/test_severity.py::test_whitespace_is_trimmed,passed
+backend,tests/test_zap_utils.py::test_reachable_client_returns_none,passed
+backend,tests/test_zap_utils.py::test_unexpected_error_type_is_still_reported_not_raised,passed
+backend,tests/test_zap_utils.py::test_unreachable_client_returns_error_message,passed
+P2,Phase-0 (Ground Truth and Safety Net)/test_characterization.py::test_checkov_canary_accepts_both_report_shapes[False],passed
+P2,Phase-0 (Ground Truth and Safety Net)/test_characterization.py::test_checkov_canary_accepts_both_report_shapes[True],passed
+P2,Phase-0 (Ground Truth and Safety Net)/test_characterization.py::test_container_normalization_keeps_image_and_uses_existing_defaults,passed
+P2,Phase-0 (Ground Truth and Safety Net)/test_characterization.py::test_dedup_identity_is_unchanged_across_rescans,passed
+P2,Phase-0 (Ground Truth and Safety Net)/test_characterization.py::test_insert_findings_keeps_ids_and_canonical_triage[False],passed
+P2,Phase-0 (Ground Truth and Safety Net)/test_characterization.py::test_insert_findings_keeps_ids_and_canonical_triage[True],passed
+P2,Phase-0 (Ground Truth and Safety Net)/test_characterization.py::test_scanner_pins_match_canary_review,passed
+P2,Phase-0 (Ground Truth and Safety Net)/test_characterization.py::test_semgrep_canary_matches_finding_contract,passed
+P2,Phase-0 (Ground Truth and Safety Net)/test_characterization.py::test_trivy_checks_architecture_and_archive_before_unpacking,passed
+P2,Phase-0 (Ground Truth and Safety Net)/test_characterization.py::test_trivy_normalization_preserves_existing_finding_fields,passed
+P2,Phase-0 (Ground Truth and Safety Net)/test_contracts.py::test_failed_or_unsupported_analysis_cannot_claim_safety[updates0-invalid for the scanner],passed
+P2,Phase-0 (Ground Truth and Safety Net)/test_contracts.py::test_failed_or_unsupported_analysis_cannot_claim_safety[updates1-invalid for the scanner],passed
+P2,Phase-0 (Ground Truth and Safety Net)/test_contracts.py::test_failed_or_unsupported_analysis_cannot_claim_safety[updates2-requires an evidence reference],passed
+P2,Phase-0 (Ground Truth and Safety Net)/test_contracts.py::test_failed_or_unsupported_analysis_cannot_claim_safety[updates3-requires a limitation],passed
+P2,Phase-0 (Ground Truth and Safety Net)/test_contracts.py::test_fixture_rejects_records_from_other_scopes[edges],passed
+P2,Phase-0 (Ground Truth and Safety Net)/test_contracts.py::test_fixture_rejects_records_from_other_scopes[endpoints],passed
+P2,Phase-0 (Ground Truth and Safety Net)/test_contracts.py::test_fixture_rejects_records_from_other_scopes[reachability],passed
+P2,Phase-0 (Ground Truth and Safety Net)/test_contracts.py::test_fixture_rejects_unknown_version,passed
+P2,Phase-0 (Ground Truth and Safety Net)/test_contracts.py::test_fixture_round_trips_through_versioned_models,passed
+P2,Phase-0 (Ground Truth and Safety Net)/test_contracts.py::test_mock_source_requires_matching_tenant_and_project,passed
+P2,Phase-0 (Ground Truth and Safety Net)/test_local_supabase.py::test_local_supabase_existing_projects_and_scan_lifecycle,passed
+P2,Phase-1 (Supply Chain Evidence Foundation)/test_finding_links.py::test_scanner_finding_links_require_exact_unambiguous_inventory_evidence,passed
+P2,Phase-1 (Supply Chain Evidence Foundation)/test_local_trivy.py::test_local_supabase_trivy_pin_and_sbom_reproducibility,passed
+P2,Phase-1 (Supply Chain Evidence Foundation)/test_local_zip_sbom.py::test_local_supabase_zip_scan_records_incomplete_empty_inventory,passed
+P2,Phase-1 (Supply Chain Evidence Foundation)/test_openvex_import.py::test_local_openvex_source_history_retry_scope_and_rollback,passed
+P2,Phase-1 (Supply Chain Evidence Foundation)/test_openvex_import.py::test_openvex_requires_exact_products_and_rejects_duplicate_decisions,passed
+P2,Phase-1 (Supply Chain Evidence Foundation)/test_supply_chain_evidence.py::test_digest_resolution_requires_a_unique_match,passed
+P2,Phase-1 (Supply Chain Evidence Foundation)/test_supply_chain_evidence.py::test_local_supabase_sbom_vex_history_and_rls,passed
+P2,Phase-1 (Supply Chain Evidence Foundation)/test_supply_chain_evidence.py::test_missing_cyclonedx_fields_reject_import,passed
+P2,Phase-1 (Supply Chain Evidence Foundation)/test_supply_chain_evidence.py::test_registry_adapter_resolves_only_the_selected_repository,passed
+P2,Phase-1 (Supply Chain Evidence Foundation)/test_supply_chain_evidence.py::test_sbom_preserves_document_and_direct_transitive_relationships,passed
+P2,Phase-1 (Supply Chain Evidence Foundation)/test_supply_chain_evidence.py::test_vex_formats_preserve_reviewer_statement[affected],passed
+P2,Phase-1 (Supply Chain Evidence Foundation)/test_supply_chain_evidence.py::test_vex_formats_preserve_reviewer_statement[fixed],passed
+P2,Phase-1 (Supply Chain Evidence Foundation)/test_supply_chain_evidence.py::test_vex_formats_preserve_reviewer_statement[not_affected],passed
+P2,Phase-1 (Supply Chain Evidence Foundation)/test_supply_chain_evidence.py::test_vex_formats_preserve_reviewer_statement[under_investigation],passed
+P2,Phase-2 (Asset Identity and Graph Storage)/test_graph_storage.py::test_graph_reconciles_missing_references_keeps_stable_asset_ids_and_bounds,passed
+P2,Phase-2 (Asset Identity and Graph Storage)/test_graph_storage.py::test_identity_is_scoped_and_does_not_use_short_names,passed
+P2,Phase-2 (Asset Identity and Graph Storage)/test_graph_storage.py::test_local_supabase_graph_rebuild_scope_and_deterministic_paths,passed
+P2,Phase-2 (Asset Identity and Graph Storage)/test_repository_projection.py::test_missing_inventory_is_partial_when_requested,passed
+P2,Phase-2 (Asset Identity and Graph Storage)/test_repository_projection.py::test_verified_scanner_repository_metadata_projects_canonical_commit,passed
+P2,Phase-3 (Attack Paths API and Graph UI)/test_dependency_paths.py::test_declared_edge_cannot_promote_path_and_depth_is_bounded,passed
+P2,Phase-3 (Attack Paths API and Graph UI)/test_dependency_paths.py::test_parsed_dependency_chain_is_not_hidden_by_declared_shortcut,passed
+P2,Phase-3 (Attack Paths API and Graph UI)/test_dependency_paths.py::test_paths_order_by_mock_p1_score_then_kev_before_the_page_limit,passed
+P2,Phase-3 (Attack Paths API and Graph UI)/test_verified_path_receipts.py::test_reviewed_path_cannot_promote_an_unmatched_or_unsupported_relation,passed
+P2,Phase-4 (Reachability Adapters)/test_finding_context.py::test_a05_sealed_go_observation_requires_exact_scope_and_subject,passed
+P2,Phase-4 (Reachability Adapters)/test_finding_context.py::test_malformed_go_artifact_stays_inconclusive[report0],passed
+P2,Phase-4 (Reachability Adapters)/test_finding_context.py::test_malformed_go_artifact_stays_inconclusive[report1],passed
+P2,Phase-4 (Reachability Adapters)/test_finding_context.py::test_passive_context_for_each_live_scanner[checkov-UNKNOWN],passed
+P2,Phase-4 (Reachability Adapters)/test_finding_context.py::test_passive_context_for_each_live_scanner[container-IMAGE_COMPONENT_PRESENT],passed
+P2,Phase-4 (Reachability Adapters)/test_finding_context.py::test_passive_context_for_each_live_scanner[dast-NEEDS_REVIEW],passed
+P2,Phase-4 (Reachability Adapters)/test_finding_context.py::test_passive_context_for_each_live_scanner[secrets-PRESENT],passed
+P2,Phase-4 (Reachability Adapters)/test_finding_context.py::test_passive_context_for_each_live_scanner[semgrep-UNKNOWN],passed
+P2,Phase-4 (Reachability Adapters)/test_finding_context.py::test_passive_context_for_each_live_scanner[trivy-PRESENT],passed
+P2,Phase-4 (Reachability Adapters)/test_finding_context.py::test_pinned_go_artifact_contract[False-False-True-2.7.1-UNKNOWN],passed
+P2,Phase-4 (Reachability Adapters)/test_finding_context.py::test_pinned_go_artifact_contract[False-True-False-2.7.1-UNKNOWN],passed
+P2,Phase-4 (Reachability Adapters)/test_finding_context.py::test_pinned_go_artifact_contract[False-True-True-0.0.1-UNKNOWN],passed
+P2,Phase-4 (Reachability Adapters)/test_finding_context.py::test_pinned_go_artifact_contract[False-True-True-2.7.1-NOT_REACHED_BY_ANALYSIS],passed
+P2,Phase-4 (Reachability Adapters)/test_finding_context.py::test_pinned_go_artifact_contract[None-True-True-2.7.1-UNKNOWN],passed
+P2,Phase-4 (Reachability Adapters)/test_finding_context.py::test_pinned_go_artifact_contract[True-True-True-2.7.1-REACHABLE],passed
+P2,Phase-4 (Reachability Adapters)/test_finding_context.py::test_placeholder_versions_do_not_infer_package_presence,passed
+P2,Phase-4 (Reachability Adapters)/test_finding_context.py::test_sealed_native_observation_binds_finding_fingerprint,passed
+P2,Phase-4 (Reachability Adapters)/test_reachability.py::test_osv_adapter_preserves_unknown_and_unsupported,passed
+P2,Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[container-DEPLOYED_AS],passed
+P2,Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[container-IMAGE_COMPONENT_PRESENT],passed
+P2,Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[container-RUNTIME_EVIDENCE_AVAILABLE],passed
+P2,Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[container-UNKNOWN],passed
+P2,Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[dast-NEEDS_REVIEW],passed
+P2,Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[dast-NOT_REPRODUCED_IN_TEST],passed
+P2,Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[dast-REPRODUCED],passed
+P2,Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[dast-UNKNOWN],passed
+P2,Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[iac-CONNECTED_BY_CONFIG],passed
+P2,Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[iac-DECLARED_PUBLIC],passed
+P2,Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[iac-PRIVATE_BY_CONFIG],passed
+P2,Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[iac-UNKNOWN],passed
+P2,Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[sast-NOT_SUPPORTED],passed
+P2,Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[sast-NO_PATH_IN_SUPPORTED_ANALYSIS],passed
+P2,Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[sast-SOURCE_TO_SINK],passed
+P2,Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[sast-UNKNOWN],passed
+P2,Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[sca-NOT_REACHED_BY_ANALYSIS],passed
+P2,Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[sca-NOT_SUPPORTED],passed
+P2,Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[sca-PRESENT],passed
+P2,Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[sca-REACHABLE],passed
+P2,Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[sca-REFERENCED],passed
+P2,Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[sca-UNKNOWN],passed
+P2,Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[secrets-CUSTOMER_VALIDATED],passed
+P2,Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[secrets-MASKED],passed
+P2,Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[secrets-PRESENT],passed
+P2,Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[secrets-UNKNOWN],passed
+P2,Phase-4 (Reachability Adapters)/test_receipts.py::test_adapter_receipt_produces_only_completed_scoped_evidence[container-DEPLOYED_AS-deployment_record],passed
+P2,Phase-4 (Reachability Adapters)/test_receipts.py::test_adapter_receipt_produces_only_completed_scoped_evidence[container-RUNTIME_EVIDENCE_AVAILABLE-runtime_record],passed
+P2,Phase-4 (Reachability Adapters)/test_receipts.py::test_adapter_receipt_produces_only_completed_scoped_evidence[dast-NOT_REPRODUCED_IN_TEST-authorized_review],passed
+P2,Phase-4 (Reachability Adapters)/test_receipts.py::test_adapter_receipt_produces_only_completed_scoped_evidence[dast-REPRODUCED-authorized_review],passed
+P2,Phase-4 (Reachability Adapters)/test_receipts.py::test_adapter_receipt_produces_only_completed_scoped_evidence[iac-CONNECTED_BY_CONFIG-evaluated_configuration],passed
+P2,Phase-4 (Reachability Adapters)/test_receipts.py::test_adapter_receipt_produces_only_completed_scoped_evidence[iac-DECLARED_PUBLIC-evaluated_configuration],passed
+P2,Phase-4 (Reachability Adapters)/test_receipts.py::test_adapter_receipt_produces_only_completed_scoped_evidence[iac-PRIVATE_BY_CONFIG-evaluated_configuration],passed
+P2,Phase-4 (Reachability Adapters)/test_receipts.py::test_adapter_receipt_produces_only_completed_scoped_evidence[sast-NO_PATH_IN_SUPPORTED_ANALYSIS-scanner_flow],passed
+P2,Phase-4 (Reachability Adapters)/test_receipts.py::test_adapter_receipt_produces_only_completed_scoped_evidence[sast-SOURCE_TO_SINK-scanner_flow],passed
+P2,Phase-4 (Reachability Adapters)/test_receipts.py::test_adapter_receipt_produces_only_completed_scoped_evidence[sca-NOT_REACHED_BY_ANALYSIS-call_analysis],passed
+P2,Phase-4 (Reachability Adapters)/test_receipts.py::test_adapter_receipt_produces_only_completed_scoped_evidence[sca-REACHABLE-call_analysis],passed
+P2,Phase-4 (Reachability Adapters)/test_receipts.py::test_adapter_receipt_produces_only_completed_scoped_evidence[sca-REFERENCED-scanner_reference],passed
+P2,Phase-4 (Reachability Adapters)/test_receipts.py::test_adapter_receipt_produces_only_completed_scoped_evidence[secrets-CUSTOMER_VALIDATED-customer_review],passed
+P2,Phase-4 (Reachability Adapters)/test_receipts.py::test_adapter_receipt_produces_only_completed_scoped_evidence[secrets-MASKED-redaction_record],passed
+P2,Phase-4 (Reachability Adapters)/test_receipts.py::test_negative_receipt_requires_full_scope,passed
+P2,Phase-5 (Depsentry SCA Engine)/test_depsentry.py::test_all_four_ecosystems_compare_exact_versions_and_keep_trivy_default,passed
+P2,Phase-5 (Depsentry SCA Engine)/test_depsentry.py::test_invalid_advisory_does_not_publish_a_snapshot,passed
+P2,Phase-5 (Depsentry SCA Engine)/test_maven_reference.py::test_legacy_maven_range_index_requires_rebuild_and_keeps_exact_matches,passed
+P2,Phase-5 (Depsentry SCA Engine)/test_maven_reference.py::test_maven_osv_boundaries[disjoint-unsorted-intervals],passed
+P2,Phase-5 (Depsentry SCA Engine)/test_maven_reference.py::test_maven_osv_boundaries[equivalent-single-release],passed
+P2,Phase-5 (Depsentry SCA Engine)/test_maven_reference.py::test_maven_osv_boundaries[exclusive-alternative-limits],passed
+P2,Phase-5 (Depsentry SCA Engine)/test_maven_reference.py::test_maven_osv_boundaries[introduced-and-fixed],passed
+P2,Phase-5 (Depsentry SCA Engine)/test_maven_reference.py::test_maven_osv_boundaries[last-affected-inclusive],passed
+P2,Phase-5 (Depsentry SCA Engine)/test_maven_reference.py::test_maven_osv_boundaries[unbounded-limit],passed
+P2,Phase-5 (Depsentry SCA Engine)/test_maven_reference.py::test_maven_precedence_matches_apache_reference,passed
+P2,Phase-5 (Depsentry SCA Engine)/test_maven_reference.py::test_third_audit_maven_release_is_affected,passed
+P2,Phase-5 (Depsentry SCA Engine)/test_maven_reference.py::test_unsupported_and_incomplete_maven_evaluation,passed
+P2,Phase-5 (Depsentry SCA Engine)/test_native_reference.py::test_frozen_native_reference_matches_ecosystem_ordering_and_advisories,passed
+P2,Phase-5 (Depsentry SCA Engine)/test_osv_ranges.py::test_comparison_rejects_malformed_manifest_before_network,passed
+P2,Phase-5 (Depsentry SCA Engine)/test_osv_ranges.py::test_expanded_corpus_offline_replay_retains_asymmetry_and_versions,passed
+P2,Phase-5 (Depsentry SCA Engine)/test_osv_ranges.py::test_frozen_depsentry_corpus_replays_without_live_clients,passed
+P2,Phase-5 (Depsentry SCA Engine)/test_osv_ranges.py::test_offline_explicit_semver_and_ambiguous_ecosystem_ranges,passed
+P2,Phase-6 (Supply Chain Intelligence)/test_supply_chain_signals.py::test_expression_flags_only_when_all_declared_choices_violate_policy[(MIT AND GPL-3.0-only) OR (MIT AND AGPL-3.0-only)-True],passed
+P2,Phase-6 (Supply Chain Intelligence)/test_supply_chain_signals.py::test_expression_flags_only_when_all_declared_choices_violate_policy[GPL-3.0-only OR AGPL-3.0-only-True],passed
+P2,Phase-6 (Supply Chain Intelligence)/test_supply_chain_signals.py::test_expression_flags_only_when_all_declared_choices_violate_policy[GPL-3.0-only WITH Classpath-exception-2.0-False],passed
+P2,Phase-6 (Supply Chain Intelligence)/test_supply_chain_signals.py::test_expression_flags_only_when_all_declared_choices_violate_policy[MIT AND GPL-3.0-only-True],passed
+P2,Phase-6 (Supply Chain Intelligence)/test_supply_chain_signals.py::test_expression_flags_only_when_all_declared_choices_violate_policy[MIT OR GPL-3.0-only-False],passed
+P2,Phase-6 (Supply Chain Intelligence)/test_supply_chain_signals.py::test_expression_flags_only_when_all_declared_choices_violate_policy[Unknown-ID AND GPL-3.0-only-False],passed
+P2,Phase-6 (Supply Chain Intelligence)/test_supply_chain_signals.py::test_license_policy_requires_explicit_spdx_identity,passed
+P2,Phase-6 (Supply Chain Intelligence)/test_supply_chain_signals.py::test_malicious_signal_respects_supported_ranges_and_withdrawals,passed
+P2,Phase-6 (Supply Chain Intelligence)/test_supply_chain_signals.py::test_signal_labels_require_trusted_source_version_and_time,passed
+P2,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a01_deletion_removes_physical_evidence,passed
+P2,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a01_disposable_auth_account_removal_cascades_to_evidence,passed
+P2,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a01_explicit_hold_is_atomic_and_not_user_writable,passed
+P2,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a02_project_ownership_is_not_publisher_authority,passed
+P2,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a03_customer_only_topology_stays_declared,passed
+P2,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a04_missing_inventory_for_one_target_is_partial,passed
+P2,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a04_persistence_rolls_back_with_invalid_capture_state,passed
+P2,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a05_configured_path_review_reaches_scoped_http_route,passed
+P2,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a06_refresh_keeps_original_snapshot_and_selects_active_revision,passed
+P2,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a06_withdrawn_snapshot_record_is_not_active,passed
+P2,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a07_parallel_rebuild_does_not_wait_for_the_same_project,passed
+P2,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a08_curated_snapshot_must_be_fresh_and_digest_pinned,passed
+P2,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a09_application_root_preserves_declared_dependency,passed
+P2,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a09_native_project_scoped_asset_is_projected_and_persisted,passed
+P2,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a12_history_has_scoped_stable_pages,passed
+P2,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_publisher_grant_expiry_revocation_rotation_and_withdrawal,passed
+P2,Phase-7 (Hardening and Handoff)/test_local_handoff.py::test_local_supabase_bounded_graph_and_supply_chain_isolation,passed
+P2,Phase-7 (Hardening and Handoff)/test_migrated_closure.py::test_migrated_app_vex_reachability_and_rls,passed
+P2,Phase-7 (Hardening and Handoff)/test_route_acceptance.py::test_local_supabase_scopes_every_p2_route,passed
+P2,Phase-7 (Hardening and Handoff)/test_target_risk.py::test_target_risk_is_reused_under_owned_scan_scope,passed
+P2,Phase-7 (Hardening and Handoff)/test_v2_evidence_boundaries.py::test_native_sbom_is_scoped_and_matches_p2_input,passed
+P2,Phase-7 (Hardening and Handoff)/test_v2_evidence_boundaries.py::test_organization_roles_do_not_grant_p2_project_access,passed
+P2,Phase-7 (Hardening and Handoff)/test_v2_evidence_boundaries.py::test_postgrest_native_evidence_is_read_only_for_authenticated_clients,passed
+A01,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a01_deletion_removes_physical_evidence,passed
+A01,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a01_explicit_hold_is_atomic_and_not_user_writable,passed
+A02,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a02_project_ownership_is_not_publisher_authority,passed
+A02,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_publisher_grant_expiry_revocation_rotation_and_withdrawal,passed
+A03,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a03_customer_only_topology_stays_declared,passed
+A04,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a04_missing_inventory_for_one_target_is_partial,passed
+A04,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a04_persistence_rolls_back_with_invalid_capture_state,passed
+A05,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a05_configured_path_review_reaches_scoped_http_route,passed
+A05,Phase-4 (Reachability Adapters)/test_finding_context.py::test_a05_sealed_go_observation_requires_exact_scope_and_subject,passed
+A06,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a06_withdrawn_snapshot_record_is_not_active,passed
+A06,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a06_refresh_keeps_original_snapshot_and_selects_active_revision,passed
+A07,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a07_parallel_rebuild_does_not_wait_for_the_same_project,passed
+A08,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a08_curated_snapshot_must_be_fresh_and_digest_pinned,passed
+A09,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a09_native_project_scoped_asset_is_projected_and_persisted,passed
+A09,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a09_application_root_preserves_declared_dependency,passed
+A10,Phase-7 (Hardening and Handoff)/test_route_acceptance.py::test_local_supabase_scopes_every_p2_route,passed
+A11,Phase-0 (Ground Truth and Safety Net)/test_characterization.py::test_scanner_pins_match_canary_review,passed
+A11,Phase-0 (Ground Truth and Safety Net)/test_characterization.py::test_trivy_checks_architecture_and_archive_before_unpacking,passed
+A12,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a12_history_has_scoped_stable_pages,passed

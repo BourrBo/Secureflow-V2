@@ -1,0 +1,55 @@
+[
+  {
+    "packages": 101,
+    "revisions": 103,
+    "legacy_exact_rows": 100,
+    "snapshot_bytes": 196608,
+    "build_ms": 173.05,
+    "median_ms": 13.32,
+    "max_ms": 14.07,
+    "peak_python_bytes": 65984,
+    "query_plan": [
+      "SEARCH advisories USING COVERING INDEX sqlite_autoindex_advisories_1 (purl>? AND purl<?)"
+    ],
+    "matches": 3,
+    "incomplete_catalogs": {}
+  },
+  {
+    "packages": 601,
+    "revisions": 603,
+    "legacy_exact_rows": 5200,
+    "snapshot_bytes": 1880064,
+    "build_ms": 1196.39,
+    "median_ms": 368.8,
+    "max_ms": 403.5,
+    "peak_python_bytes": 2694569,
+    "query_plan": [
+      "SEARCH advisories USING COVERING INDEX sqlite_autoindex_advisories_1 (purl>? AND purl<?)"
+    ],
+    "matches": 3,
+    "incomplete_catalogs": {
+      "pkg:nuget/mixed.legacy": [
+        "exact"
+      ]
+    }
+  },
+  {
+    "packages": 1201,
+    "revisions": 1203,
+    "legacy_exact_rows": 6000,
+    "snapshot_bytes": 2883584,
+    "build_ms": 1793.14,
+    "median_ms": 404.29,
+    "max_ms": 445.11,
+    "peak_python_bytes": 2694971,
+    "query_plan": [
+      "SEARCH advisories USING COVERING INDEX sqlite_autoindex_advisories_1 (purl>? AND purl<?)"
+    ],
+    "matches": 3,
+    "incomplete_catalogs": {
+      "pkg:nuget/mixed.legacy": [
+        "exact"
+      ]
+    }
+  }
+]

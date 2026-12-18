@@ -1,0 +1,1 @@
+{"nodes": 2500, "edges": 7471, "authorized_alternate_receipts": 64, "returned_paths": 192, "validated_paths": 0, "requests": 36, "p50_ms": 5.518150006537326, "p95_ms": 6.2288250046549365, "max_ms": 6.599799991818145, "process_cpu_seconds": 0.203125, "peak_traced_traversal_bytes": 909576}

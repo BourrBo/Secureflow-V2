@@ -1,0 +1,39 @@
+{
+  "combined": {
+    "passed": 376,
+    "failure": 3,
+    "skipped": 2
+  },
+  "phase_passes": {
+    "Phase-0 (Ground Truth and Safety Net)": 21,
+    "Phase-1 (Supply Chain Evidence Foundation)": 14,
+    "Phase-2 (Asset Identity and Graph Storage)": 5,
+    "Phase-3 (Attack Paths API and Graph UI)": 4,
+    "Phase-4 (Reachability Adapters)": 59,
+    "Phase-5 (Depsentry SCA Engine)": 17,
+    "Phase-6 (Supply Chain Intelligence)": 9,
+    "Phase-7 (Hardening and Handoff)": 23
+  },
+  "new_passing_tests": [
+    "Phase-5 (Depsentry SCA Engine)/test_maven_reference.py::test_legacy_maven_range_index_requires_rebuild_and_keeps_exact_matches",
+    "Phase-5 (Depsentry SCA Engine)/test_maven_reference.py::test_maven_osv_boundaries[disjoint-unsorted-intervals]",
+    "Phase-5 (Depsentry SCA Engine)/test_maven_reference.py::test_maven_osv_boundaries[equivalent-single-release]",
+    "Phase-5 (Depsentry SCA Engine)/test_maven_reference.py::test_maven_osv_boundaries[exclusive-alternative-limits]",
+    "Phase-5 (Depsentry SCA Engine)/test_maven_reference.py::test_maven_osv_boundaries[introduced-and-fixed]",
+    "Phase-5 (Depsentry SCA Engine)/test_maven_reference.py::test_maven_osv_boundaries[last-affected-inclusive]",
+    "Phase-5 (Depsentry SCA Engine)/test_maven_reference.py::test_maven_osv_boundaries[unbounded-limit]",
+    "Phase-5 (Depsentry SCA Engine)/test_maven_reference.py::test_maven_precedence_matches_apache_reference",
+    "Phase-5 (Depsentry SCA Engine)/test_maven_reference.py::test_third_audit_maven_release_is_affected",
+    "Phase-5 (Depsentry SCA Engine)/test_maven_reference.py::test_unsupported_and_incomplete_maven_evaluation"
+  ],
+  "original_ids_passed": 180,
+  "original_finding_tests_passed": 19,
+  "all_v3_outcomes_preserved": true,
+  "inherited_nonpasses": {
+    "tests/test_binary_limits/TestIsolationLimits.py::test_child_gets_the_scaled_cap": "failure",
+    "tests/test_binary_limits/TestIsolationLimits.py::test_real_child_is_actually_memory_capped": "skipped",
+    "tests/test_binary_limits.py::test_large_apk_end_to_end": "skipped",
+    "tests/test_binary_scanners/TestUploadIntake.py::test_valid_apk_and_exe_saved_with_server_chosen_name": "failure",
+    "tests/test_code_context.py::test_symlink_escaping_scan_root_is_refused": "failure"
+  }
+}

@@ -1,0 +1,10 @@
+1-alpha1	1.beta2	Maven=-1	Depsentry=1
+1-a1	1.beta2	Maven=-1	Depsentry=1
+1.beta2	1-b2	Maven=0	Depsentry=-1
+1.beta2	1-alpha-1	Maven=1	Depsentry=-1
+1.beta2	1-alpha-2	Maven=1	Depsentry=-1
+1.beta2	1-alpha-10	Maven=1	Depsentry=-1
+1.beta2	1-alpha2	Maven=1	Depsentry=-1
+1.beta2	1-alpha1.0	Maven=1	Depsentry=-1
+1.beta2	1-alpha.1	Maven=1	Depsentry=-1
+Comparisons=666 mismatches=9

@@ -1,0 +1,5 @@
+finding,severity,requirement,original_result,v5_result,correction_source,status,independent_verification
+A5-01,Medium,N2.6,0 scanned and incomplete for valid metadata root,1 scanned and affected for original fixture,backend/p2/phase05/routes.py; phase01/evidence.py,Locally remediated,Pending
+A5-02,Medium,N2.6,Unsupported NuGet version was marked affected,Unsupported version has no authoritative match,backend/p2/phase05/depsentry.py,Locally remediated,Pending
+A5-03,Medium,N2.3,Exact authorized alternate omitted,Alternate evidence and review returned as Validated,backend/p2/phase03/paths.py,Locally remediated,Pending
+A5-04,Medium,N2.8,Malformed withdrawal suppressed eligible evidence,Eligible prior revision retained with partial source coverage,backend/p2/phase06/sources.py; routes.py,Locally remediated,Pending

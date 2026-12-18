@@ -1,0 +1,62 @@
+{
+  "before": {
+    "passed": 385,
+    "failure": 3,
+    "skipped": 2
+  },
+  "after": {
+    "passed": 420,
+    "failure": 3,
+    "skipped": 2
+  },
+  "retained_outcomes": 390,
+  "original_cases": 180,
+  "original_p2_cases": 152,
+  "phase0_current": 30,
+  "phase1_current": 49,
+  "p2_current": 196,
+  "new_passing_phase1_cases": [
+    "Phase-1 (Supply Chain Evidence Foundation)/test_container_evidence.py::test_bad_reference_returns_422_before_resolution[@sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa]",
+    "Phase-1 (Supply Chain Evidence Foundation)/test_container_evidence.py::test_bad_reference_returns_422_before_resolution[Image:tag]",
+    "Phase-1 (Supply Chain Evidence Foundation)/test_container_evidence.py::test_bad_reference_returns_422_before_resolution[]",
+    "Phase-1 (Supply Chain Evidence Foundation)/test_container_evidence.py::test_bad_reference_returns_422_before_resolution[fixture.invalid:/image]",
+    "Phase-1 (Supply Chain Evidence Foundation)/test_container_evidence.py::test_bad_reference_returns_422_before_resolution[fixture.invalid:70000/team/image:tag]",
+    "Phase-1 (Supply Chain Evidence Foundation)/test_container_evidence.py::test_bad_reference_returns_422_before_resolution[https://fixture.invalid/repo:tag]",
+    "Phase-1 (Supply Chain Evidence Foundation)/test_container_evidence.py::test_bad_reference_returns_422_before_resolution[image:bad:tag]",
+    "Phase-1 (Supply Chain Evidence Foundation)/test_container_evidence.py::test_bad_reference_returns_422_before_resolution[image:tag with space]",
+    "Phase-1 (Supply Chain Evidence Foundation)/test_container_evidence.py::test_bad_reference_returns_422_before_resolution[image@]",
+    "Phase-1 (Supply Chain Evidence Foundation)/test_container_evidence.py::test_bad_reference_returns_422_before_resolution[image@sha256:bad]",
+    "Phase-1 (Supply Chain Evidence Foundation)/test_container_evidence.py::test_bad_reference_returns_422_before_resolution[image@sha256:fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff]",
+    "Phase-1 (Supply Chain Evidence Foundation)/test_container_evidence.py::test_bad_reference_returns_422_before_resolution[image@sha256:xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx]",
+    "Phase-1 (Supply Chain Evidence Foundation)/test_container_evidence.py::test_bad_reference_returns_422_before_resolution[image@sha512:ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff]",
+    "Phase-1 (Supply Chain Evidence Foundation)/test_container_evidence.py::test_bad_reference_returns_422_before_resolution[team//image:tag]",
+    "Phase-1 (Supply Chain Evidence Foundation)/test_container_evidence.py::test_missing_approved_adapter_never_resolves_from_user_input",
+    "Phase-1 (Supply Chain Evidence Foundation)/test_container_evidence.py::test_missing_or_mismatched_registry_pin_fails_closed[None]",
+    "Phase-1 (Supply Chain Evidence Foundation)/test_container_evidence.py::test_missing_or_mismatched_registry_pin_fails_closed[fixture.invalid/team/image:tag]",
+    "Phase-1 (Supply Chain Evidence Foundation)/test_container_evidence.py::test_missing_or_mismatched_registry_pin_fails_closed[fixture.invalid/team/image@sha256:bad]",
+    "Phase-1 (Supply Chain Evidence Foundation)/test_container_evidence.py::test_missing_or_mismatched_registry_pin_fails_closed[fixture.invalid/team/other@sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa]",
+    "Phase-1 (Supply Chain Evidence Foundation)/test_container_evidence.py::test_missing_or_mismatched_registry_pin_fails_closed[other.invalid/team/image@sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa]",
+    "Phase-1 (Supply Chain Evidence Foundation)/test_container_evidence.py::test_provider_authentication_error_is_sanitized",
+    "Phase-1 (Supply Chain Evidence Foundation)/test_container_evidence.py::test_scanner_cannot_claim_mismatched_or_unreported_pin[None]",
+    "Phase-1 (Supply Chain Evidence Foundation)/test_container_evidence.py::test_scanner_cannot_claim_mismatched_or_unreported_pin[]",
+    "Phase-1 (Supply Chain Evidence Foundation)/test_container_evidence.py::test_scanner_cannot_claim_mismatched_or_unreported_pin[alpine:latest]",
+    "Phase-1 (Supply Chain Evidence Foundation)/test_container_evidence.py::test_scanner_cannot_claim_mismatched_or_unreported_pin[alpine@sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb]",
+    "Phase-1 (Supply Chain Evidence Foundation)/test_container_evidence.py::test_scanner_cannot_claim_mismatched_or_unreported_pin[registry.invalid/alpine@sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa]",
+    "Phase-1 (Supply Chain Evidence Foundation)/test_container_evidence.py::test_scanner_error_is_sanitized",
+    "Phase-1 (Supply Chain Evidence Foundation)/test_container_evidence.py::test_scanner_pins_exact_artifact_and_preserves_scan_environment",
+    "Phase-1 (Supply Chain Evidence Foundation)/test_container_evidence.py::test_valid_explicit_digest_bypasses_the_resolver",
+    "Phase-1 (Supply Chain Evidence Foundation)/test_container_evidence.py::test_valid_tags_use_the_approved_resolver[[::1]:5000/team/image:tag-[::1]:5000/team/image:tag]",
+    "Phase-1 (Supply Chain Evidence Foundation)/test_container_evidence.py::test_valid_tags_use_the_approved_resolver[alpine-docker.io/library/alpine:latest]",
+    "Phase-1 (Supply Chain Evidence Foundation)/test_container_evidence.py::test_valid_tags_use_the_approved_resolver[fixture.invalid:5000/team/image:RC1-fixture.invalid:5000/team/image:RC1]",
+    "Phase-1 (Supply Chain Evidence Foundation)/test_container_evidence.py::test_valid_tags_use_the_approved_resolver[index.docker.io/alpine:3.20-docker.io/library/alpine:3.20]",
+    "Phase-1 (Supply Chain Evidence Foundation)/test_container_evidence.py::test_valid_tags_use_the_approved_resolver[team/alpine:stable-docker.io/team/alpine:stable]",
+    "Phase-1 (Supply Chain Evidence Foundation)/test_container_evidence.py::test_verified_provenance_uses_existing_scoped_capture"
+  ],
+  "inherited_outcomes": {
+    "tests/test_binary_limits.py::TestIsolationLimits::test_child_gets_the_scaled_cap": "failure",
+    "tests/test_binary_limits.py::TestIsolationLimits::test_real_child_is_actually_memory_capped": "skipped",
+    "tests/test_binary_limits.py::test_large_apk_end_to_end": "skipped",
+    "tests/test_binary_scanners.py::TestUploadIntake::test_valid_apk_and_exe_saved_with_server_chosen_name": "failure",
+    "tests/test_code_context.py::test_symlink_escaping_scan_root_is_refused": "failure"
+  }
+}

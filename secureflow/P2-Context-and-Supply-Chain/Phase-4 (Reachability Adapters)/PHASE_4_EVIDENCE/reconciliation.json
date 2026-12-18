@@ -1,0 +1,62 @@
+{
+  "before": {
+    "passed": 446,
+    "failure": 3,
+    "skipped": 2
+  },
+  "after": {
+    "passed": 477,
+    "failure": 3,
+    "skipped": 2
+  },
+  "retained_outcomes": 451,
+  "original_cases": 180,
+  "original_p2_cases": 152,
+  "phase0_current": 30,
+  "phase1_current": 49,
+  "phase2_current": 17,
+  "phase3_current": 18,
+  "phase4_current": 90,
+  "p2_current": 253,
+  "new_passing_phase4_cases": [
+    "Phase-4 (Reachability Adapters)/test_phase4_receipt_integrity.py::test_go_result_uses_exact_advisory_and_complete_negative_scope[report0-True-True-REACHABLE]",
+    "Phase-4 (Reachability Adapters)/test_phase4_receipt_integrity.py::test_go_result_uses_exact_advisory_and_complete_negative_scope[report1-True-True-NOT_REACHED_BY_ANALYSIS]",
+    "Phase-4 (Reachability Adapters)/test_phase4_receipt_integrity.py::test_go_result_uses_exact_advisory_and_complete_negative_scope[report2-True-False-UNKNOWN]",
+    "Phase-4 (Reachability Adapters)/test_phase4_receipt_integrity.py::test_go_result_uses_exact_advisory_and_complete_negative_scope[report3-False-True-UNKNOWN]",
+    "Phase-4 (Reachability Adapters)/test_phase4_receipt_integrity.py::test_go_result_uses_exact_advisory_and_complete_negative_scope[report4-True-True-UNKNOWN]",
+    "Phase-4 (Reachability Adapters)/test_phase4_receipt_integrity.py::test_go_result_uses_exact_advisory_and_complete_negative_scope[report5-True-True-UNKNOWN]",
+    "Phase-4 (Reachability Adapters)/test_phase4_receipt_integrity.py::test_go_result_uses_exact_advisory_and_complete_negative_scope[report6-True-True-UNKNOWN]",
+    "Phase-4 (Reachability Adapters)/test_phase4_receipt_integrity.py::test_go_result_uses_exact_advisory_and_complete_negative_scope[report7-True-True-UNKNOWN]",
+    "Phase-4 (Reachability Adapters)/test_phase4_receipt_integrity.py::test_live_reachability_is_read_only_scoped_and_bound_to_container_digest",
+    "Phase-4 (Reachability Adapters)/test_phase4_receipt_integrity.py::test_pinned_receipt_requires_kind_specific_proof[dast-authorized_review-REPRODUCED-fields7-finding_fields7-NEEDS_REVIEW]",
+    "Phase-4 (Reachability Adapters)/test_phase4_receipt_integrity.py::test_pinned_receipt_requires_kind_specific_proof[dast-authorized_review-REPRODUCED-fields8-finding_fields8-UNKNOWN]",
+    "Phase-4 (Reachability Adapters)/test_phase4_receipt_integrity.py::test_pinned_receipt_requires_kind_specific_proof[dast-authorized_review-REPRODUCED-fields9-finding_fields9-REPRODUCED]",
+    "Phase-4 (Reachability Adapters)/test_phase4_receipt_integrity.py::test_pinned_receipt_requires_kind_specific_proof[iac-evaluated_configuration-CONNECTED_BY_CONFIG-fields3-finding_fields3-CONNECTED_BY_CONFIG]",
+    "Phase-4 (Reachability Adapters)/test_phase4_receipt_integrity.py::test_pinned_receipt_requires_kind_specific_proof[iac-evaluated_configuration-PRIVATE_BY_CONFIG-fields4-finding_fields4-UNKNOWN]",
+    "Phase-4 (Reachability Adapters)/test_phase4_receipt_integrity.py::test_pinned_receipt_requires_kind_specific_proof[sast-scanner_flow-NO_PATH_IN_SUPPORTED_ANALYSIS-fields2-finding_fields2-NO_PATH_IN_SUPPORTED_ANALYSIS]",
+    "Phase-4 (Reachability Adapters)/test_phase4_receipt_integrity.py::test_pinned_receipt_requires_kind_specific_proof[sast-scanner_flow-SOURCE_TO_SINK-fields0-finding_fields0-UNKNOWN]",
+    "Phase-4 (Reachability Adapters)/test_phase4_receipt_integrity.py::test_pinned_receipt_requires_kind_specific_proof[sast-scanner_flow-SOURCE_TO_SINK-fields1-finding_fields1-SOURCE_TO_SINK]",
+    "Phase-4 (Reachability Adapters)/test_phase4_receipt_integrity.py::test_pinned_receipt_requires_kind_specific_proof[secrets-customer_review-CUSTOMER_VALIDATED-fields5-finding_fields5-UNKNOWN]",
+    "Phase-4 (Reachability Adapters)/test_phase4_receipt_integrity.py::test_pinned_receipt_requires_kind_specific_proof[secrets-customer_review-CUSTOMER_VALIDATED-fields6-finding_fields6-CUSTOMER_VALIDATED]",
+    "Phase-4 (Reachability Adapters)/test_phase4_receipt_integrity.py::test_receipt_health_is_visible_without_promoting[fields0-incomplete]",
+    "Phase-4 (Reachability Adapters)/test_phase4_receipt_integrity.py::test_receipt_health_is_visible_without_promoting[fields1-unsupported]",
+    "Phase-4 (Reachability Adapters)/test_phase4_receipt_integrity.py::test_receipt_health_is_visible_without_promoting[fields2-inconclusive]",
+    "Phase-4 (Reachability Adapters)/test_phase4_receipt_integrity.py::test_receipt_health_is_visible_without_promoting[fields3-stale]",
+    "Phase-4 (Reachability Adapters)/test_phase4_receipt_integrity.py::test_unapproved_languages_never_dispatch[dotnet]",
+    "Phase-4 (Reachability Adapters)/test_phase4_receipt_integrity.py::test_unapproved_languages_never_dispatch[java]",
+    "Phase-4 (Reachability Adapters)/test_phase4_receipt_integrity.py::test_unapproved_languages_never_dispatch[javascript]",
+    "Phase-4 (Reachability Adapters)/test_phase4_receipt_integrity.py::test_unapproved_languages_never_dispatch[php]",
+    "Phase-4 (Reachability Adapters)/test_phase4_receipt_integrity.py::test_unapproved_languages_never_dispatch[python]",
+    "Phase-4 (Reachability Adapters)/test_phase4_receipt_integrity.py::test_unapproved_languages_never_dispatch[ruby]",
+    "Phase-4 (Reachability Adapters)/test_phase4_receipt_integrity.py::test_unapproved_languages_never_dispatch[rust]",
+    "Phase-4 (Reachability Adapters)/test_phase4_receipt_integrity.py::test_unapproved_languages_never_dispatch[typescript]"
+  ],
+  "inherited_outcomes": {
+    "tests/test_binary_limits.py::TestIsolationLimits::test_child_gets_the_scaled_cap": "failure",
+    "tests/test_binary_limits.py::TestIsolationLimits::test_real_child_is_actually_memory_capped": "skipped",
+    "tests/test_binary_limits.py::test_large_apk_end_to_end": "skipped",
+    "tests/test_binary_scanners.py::TestUploadIntake::test_valid_apk_and_exe_saved_with_server_chosen_name": "failure",
+    "tests/test_code_context.py::test_symlink_escaping_scan_root_is_refused": "failure"
+  },
+  "maven_reference_cases_passing": 10
+}

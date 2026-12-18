@@ -1,0 +1,7 @@
+Phase 1 proposed paths
+backend/p2/phase01/container_evidence.py: strict parsing, approved resolver callback, verified scan attribution.
+backend/p2/phase01/capture.py and evidence.py: additive verified provenance only.
+Phase 1: new container evidence tests, disposable registry integration test, validator harness, 16 required reports and selected receipts.
+Phase 0 master register: append Phase 1 status/evidence columns only.
+P2 integration manifest and progress: append current traceability.
+No approval found to modify backend/routes/container.py, backend/integrations/app.py, models, scanners, migration files or flags.

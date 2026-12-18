@@ -1,0 +1,48 @@
+{
+  "combined": {
+    "passed": 723,
+    "failure": 3,
+    "skipped": 2
+  },
+  "packaged_p2": 499,
+  "new_packaged": 31,
+  "original_backend": 180,
+  "original_p2": 152,
+  "historical_security_findings": 12,
+  "historical_security_case_ids": 19,
+  "other_audit_cases": {
+    "test_seventh": 67,
+    "test_sixth": 58,
+    "test_independent_metadata": 21
+  },
+  "exits": {
+    "corpus5": 0,
+    "corpus6": 0,
+    "maven": 0,
+    "t01": 0,
+    "direct-db": 0,
+    "graph-v7": 0,
+    "reviewed-64": 0,
+    "recovery-package": 0,
+    "recovery-independent": 0,
+    "catalog-benchmark": 0,
+    "rebuild-benchmark": 0,
+    "ruff-check": 0,
+    "ruff-format": 0,
+    "eslint-scoped": 0,
+    "prettier-scoped": 0,
+    "typescript": 0,
+    "build-disabled": 0,
+    "build-enabled": 0
+  },
+  "route_method_path_pairs": 15,
+  "route_scenarios": 18,
+  "graph_requests": 226,
+  "expected_conflicts": 3,
+  "unexpected_graph": 0,
+  "reviewed_alternate_paths": 64,
+  "known_frontend_baseline": {
+    "errors": 156,
+    "warnings": 28
+  }
+}

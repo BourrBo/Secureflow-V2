@@ -1,0 +1,6 @@
+metadata-only root 1 supported_scope affected
+.malformed version 1 incomplete 0
+.reviewed alternate ('e2', 'e4') Validated in Authorised Test Environment
+......malformed withdrawal, retained eligible signals 1
+.............
+21 passed in 1.38s

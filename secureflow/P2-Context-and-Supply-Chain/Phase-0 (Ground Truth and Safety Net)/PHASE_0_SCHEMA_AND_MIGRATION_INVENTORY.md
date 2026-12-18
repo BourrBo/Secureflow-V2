@@ -1,0 +1,13 @@
+# Schema and migration inventory
+
+| Schema or source   | Verified role and limit                                                                                                                                                                                                                                           |
+| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Actual deployed V2 | Authorized schema-only export and applied ledger were unavailable. An actual deploy cannot be inferred from local data.                                                                                                                                           |
+| Native V2          | Runtime reads/writes public projects, scans, findings and evidence. The archived V2 dedup lifecycle script and native virtual/test bootstrap apply against the local fixture.                                                                                     |
+| Provisional local  | Phase 0 `local/provisional_core.sql`, `provisional_auxiliary.sql` and the archived `LOCAL_SCHEMA_EXPORT.sql` describe disposable rehearsal. Real local PostgreSQL and Auth supplied a new fixture, with actual schema-only `sf_p2` dump fingerprinted separately. |
+| P2 extension       | Phase 1 001–007 create evidence, original OpenVEX, lifetime/capture, native permission and publisher structures. Phase 2 001–003 create graph, live scope and application-root structures.                                                                        |
+| P1 and other teams | The supplied archive does not carry the named P1-001/P1-006 migrations. P1 and the database owner must supply their own ledger and recovery results. P4 owns authoritative organization-role mapping.                                                             |
+
+The complete isolated forward setup followed Phase 0 preflight, native dedup lifecycle and all ten P2 migrations. A second preflight on the migrated fixture refused because `sf_p2` already existed. That is the intended guard. The initial P2 graph 001 has a documented manual recovery path and no standalone down file. Track a safe recovery design in Phase 2. Phase 1 has down files for 002–005 and 007. Keep the standing safe-forward and native permission rules for 006. Phase 2 has down files for 002 and 003. No migration text changed.
+
+[Forward rehearsal](PHASE_0_EVIDENCE/migrations-forward.log) · [Reapply guard](PHASE_0_EVIDENCE/target-preflight-recheck.log) · [Disposable schema digest](PHASE_0_EVIDENCE/local-schema-sha256.txt)

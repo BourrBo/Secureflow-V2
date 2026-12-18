@@ -1,0 +1,159 @@
+--- backend/routes/container.py
++++ backend/routes/container.py
+@@ -1,10 +1,14 @@
+ import logging
++from collections.abc import Callable
+ 
+ from fastapi import APIRouter, Depends, HTTPException
+ 
+ from models.container_request import ContainerScanRequest
+ from models.finding import Finding
+-from p2.phase01.capture import capture_container_evidence, pinned_container_scan
++from p2.phase01.capture import (
++    capture_container_evidence, capture_trivy_document, evidence_enabled, pinned_container_scan,
++)
++from p2.phase01.container_evidence import prepare_container_scan, scan_prepared_container
+ from parsers.container_parser import normalize_container_findings
+ from scanners.container_runner import run_container_scan
+ from services.db_service import (
+@@ -21,6 +25,11 @@
+ 
+ router = APIRouter()
+ 
++
++def approved_container_digest_resolver() -> Callable[[str], str | None] | None:
++    """Default safely until the integrator binds an approved resolver for this principal."""
++    return None
++
+ logger = logging.getLogger(__name__)
+ 
+ 
+@@ -28,7 +37,11 @@
+     "/api/container/scan",
+     response_model=list[Finding],
+ )
+-def scan_container(request: ContainerScanRequest, user_id: str = Depends(require_module("container"))):
++def scan_container(
++    request: ContainerScanRequest,
++    user_id: str = Depends(require_module("container")),
++    resolver: Callable[[str], str | None] | None = Depends(approved_container_digest_resolver),
++):
+     """
+     Scan a container image with Trivy and persist the results, following
+     the same project/scan/findings pattern used by the SAST/SCA/IaC routes.
+@@ -39,6 +52,8 @@
+     }
+     """
+ 
++    plan = prepare_container_scan(request.image_name, resolver) if evidence_enabled() else None
++
+     project_id = get_or_create_project(
+         user_id,
+         name=request.image_name,
+@@ -48,7 +63,11 @@
+ 
+     scan_semaphore.acquire()
+     try:
+-        raw_results, digest_pinned = pinned_container_scan(request.image_name, run_container_scan)
++        if plan is None:
++            raw_results, digest_pinned = pinned_container_scan(request.image_name, run_container_scan)
++        else:
++            raw_results = scan_prepared_container(plan, run_container_scan)
++            digest_pinned = True
+ 
+         findings = normalize_container_findings(raw_results)
+ 
+@@ -61,20 +80,28 @@
+         except Exception:
+             logger.exception("Could not save CycloneDX SBOM for container scan #%s", scan_id)
+         finish_scan(user_id, scan_id, "completed")
+-        capture_container_evidence(user_id, project_id, scan_id, raw_results, digest_pinned)
++        if plan is None:
++            capture_container_evidence(user_id, project_id, scan_id, raw_results, digest_pinned)
++        else:
++            capture_trivy_document(
++                user_id, project_id, scan_id, raw_results, requested_image=plan.requested_reference,
++            )
+ 
+         return drop_false_positives(findings)
+ 
++    except HTTPException:
++        finish_scan(user_id, scan_id, "failed")
++        raise
+     except Exception as e:
+         # must still mark the scan failed and return a clean 500 instead of
+         # a raw traceback.
+-        logger.exception("Container scan failed for %s", request.image_name)
++        logger.warning("Container scan %s failed (%s)", scan_id, type(e).__name__)
+ 
+         finish_scan(user_id, scan_id, "failed")
+ 
+         raise HTTPException(
+             status_code=500,
+-            detail=str(e)
++            detail="Container scan failed"
+         ) from e
+ 
+     finally:
+--- backend/integrations/app.py
++++ backend/integrations/app.py
+@@ -32,8 +32,11 @@
+ # pipeline rather than re-implementing them � this is the one deliberate
+ # exception to this package's usual isolation from the legacy backend,
+ # because "scan the image" has no meaning as a duplicate implementation.
++from p2.phase01.container_evidence import prepare_container_scan, scan_prepared_container
+ from p2.phase01.capture import (
+     capture_container_evidence,
++    capture_trivy_document,
++    evidence_enabled,
+     pinned_container_scan,
+     resolve_registry_digest,
+ )
+@@ -264,24 +267,37 @@
+     image_ref = f"{reference_prefix}:{tag}"
+     env = registries.trivy_env(integration["provider"], credentials)
+ 
+-    resolved = resolve_registry_digest(
+-        reference_prefix, tag, selected,
+-        lambda repository: registries.list_tags(integration["provider"], credentials, repository),
+-    )
++    def resolve_selected_tag(_requested: str) -> str | None:
++        return resolve_registry_digest(
++            reference_prefix, tag, selected,
++            lambda repository: registries.list_tags(integration["provider"], credentials, repository),
++        )
++
++    plan = prepare_container_scan(image_ref, resolve_selected_tag) if evidence_enabled() else None
+     project_id = get_or_create_project(user_id, name=image_ref, source_type="upload")
+     scan_id = create_scan(user_id, project_id, "container")
+     try:
+-        raw_results, digest_pinned = pinned_container_scan(
+-            image_ref, run_container_scan, env=env, resolved=resolved
+-        )
++        if plan is None:
++            raw_results, digest_pinned = pinned_container_scan(image_ref, run_container_scan, env=env)
++        else:
++            raw_results = scan_prepared_container(plan, run_container_scan, env=env)
++            digest_pinned = True
+         findings = normalize_container_findings(raw_results)
+         insert_findings(user_id, scan_id, project_id, findings)
+         finish_scan(user_id, scan_id, "completed")
+-        capture_container_evidence(user_id, project_id, scan_id, raw_results, digest_pinned)
++        if plan is None:
++            capture_container_evidence(user_id, project_id, scan_id, raw_results, digest_pinned)
++        else:
++            capture_trivy_document(
++                user_id, project_id, scan_id, raw_results, requested_image=plan.requested_reference,
++            )
+         return {"image": image_ref, "findings": findings}
+-    except Exception as exc:
++    except HTTPException:
+         finish_scan(user_id, scan_id, "failed")
+-        raise HTTPException(status_code=500, detail=str(exc)) from exc
++        raise
++    except Exception:
++        finish_scan(user_id, scan_id, "failed")
++        raise HTTPException(status_code=500, detail="Container scan failed") from None
+ 
+ 
+ REGISTRY_PROVIDERS = ("dockerhub", "ecr", "ghcr")

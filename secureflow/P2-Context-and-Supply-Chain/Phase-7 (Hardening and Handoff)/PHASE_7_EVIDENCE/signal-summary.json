@@ -1,0 +1,58 @@
+{
+  "categories": {
+    "abandoned_package": {
+      "expected_authoritative": 2,
+      "expected_declared": 3,
+      "expected_none": 17,
+      "matches": 22,
+      "observed_authoritative": 2,
+      "observed_declared": 3,
+      "observed_none": 17,
+      "reverse_matches": 22,
+      "total": 22
+    },
+    "license_policy": {
+      "expected_none": 13,
+      "expected_policy_match": 7,
+      "matches": 20,
+      "observed_none": 13,
+      "observed_policy_match": 7,
+      "reverse_matches": 20,
+      "total": 20
+    },
+    "malicious_package": {
+      "expected_authoritative": 12,
+      "expected_none": 10,
+      "matches": 22,
+      "observed_authoritative": 12,
+      "observed_none": 10,
+      "reverse_matches": 22,
+      "total": 22
+    },
+    "slopsquat": {
+      "expected_authoritative": 1,
+      "expected_candidate": 4,
+      "expected_none": 17,
+      "matches": 22,
+      "observed_authoritative": 1,
+      "observed_candidate": 4,
+      "observed_none": 17,
+      "reverse_matches": 22,
+      "total": 22
+    },
+    "typosquat": {
+      "expected_authoritative": 1,
+      "expected_candidate": 11,
+      "expected_none": 10,
+      "matches": 22,
+      "observed_authoritative": 1,
+      "observed_candidate": 11,
+      "observed_none": 10,
+      "reverse_matches": 22,
+      "total": 22
+    }
+  },
+  "corpus_sha256": "acbf6ba9dd5b18f73b9d1897b55364c3ebd59ba19994cdd5c0bccd4608fd59c5",
+  "evidence_class": "synthetic",
+  "socket_guard": true
+}

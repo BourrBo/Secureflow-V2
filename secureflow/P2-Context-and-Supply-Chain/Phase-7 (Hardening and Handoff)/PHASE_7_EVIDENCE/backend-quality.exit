@@ -1,0 +1,4 @@
+p2_lint=0
+p2_format=0
+full_lint=1
+p2_compile=0

@@ -1,0 +1,5 @@
+# Evidence panels
+
+Node selection shows displayed identity, scan and recognizable evidence digest references. Focused package inspection resolves live linked findings and current VEX review IDs. The edge panel shows relationship, classification, source, scan, extractor, observation and reference. The provenance panel displays SBOM and input digests, source, scanner, engine and scan metadata. Path details show evidence and validated receipt references plus available recorded finding rank.
+
+The graph publishes only recognized source digests with deterministic hashed reference fragments. Free-form BOM selectors, review authorization strings and raw receipts are not emitted in the graph reference fields. Unknown references remain unavailable. The response does not contain VEX reviewer rationale or credential configuration. Stored authorized evidence and S06 boundaries remain unchanged. The live API test injected only a synthetic marker, verified that it never appeared as a response reference, then confirmed deleted-scan graph and path results disappeared. [Table and evidence screen](PHASE_3_EVIDENCE/after-browser-enabled-table.png)

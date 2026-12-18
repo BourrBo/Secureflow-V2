@@ -1,0 +1,401 @@
+{
+  "schema_version": 1,
+  "groups": [
+    {
+      "id": "FIXTURE-MAVEN-SINGLE-RELEASE",
+      "ecosystem": "Maven",
+      "package": "test.example:single-release",
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {"introduced": "1.0"},
+            {"last_affected": "1.0.Final"}
+          ]
+        }
+      ],
+      "cases": [
+        {"purl": "pkg:maven/test.example/single-release@1.0-rc1", "expected": false},
+        {"purl": "pkg:maven/test.example/single-release@1.0.ga", "expected": true},
+        {"purl": "pkg:maven/test.example/single-release@1.0-sp1", "expected": false}
+      ],
+      "oracle": "https://maven.apache.org/pom.html#version-order-specification"
+    },
+    {
+      "id": "FIXTURE-MAVEN",
+      "ecosystem": "Maven",
+      "package": "test.example:range",
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.0-beta"
+            },
+            {
+              "fixed": "1.0.Final"
+            },
+            {
+              "introduced": "1.0-sp1"
+            },
+            {
+              "fixed": "1.1"
+            }
+          ]
+        }
+      ],
+      "cases": [
+        {
+          "purl": "pkg:maven/test.example/range@1.0-alpha",
+          "expected": false
+        },
+        {
+          "purl": "pkg:maven/test.example/range@1.0-beta",
+          "expected": true
+        },
+        {
+          "purl": "pkg:maven/test.example/range@1.0-rc2",
+          "expected": true
+        },
+        {
+          "purl": "pkg:maven/test.example/range@1.0-RELEASE",
+          "expected": false
+        },
+        {
+          "purl": "pkg:maven/test.example/range@1.0-sp1",
+          "expected": true
+        },
+        {
+          "purl": "pkg:maven/test.example/range@1.1",
+          "expected": false
+        },
+        {
+          "purl": "pkg:maven/test.example/range@1.0-sp1?type=ear",
+          "expected": null
+        }
+      ],
+      "oracle": "https://maven.apache.org/pom.html#version-order-specification"
+    },
+    {
+      "id": "FIXTURE-NUGET",
+      "ecosystem": "NuGet",
+      "package": "Native.Range",
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.0.0-beta.2"
+            },
+            {
+              "fixed": "1.0.0-beta.11"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.0.0.1"
+            },
+            {
+              "last_affected": "1.0.0.4"
+            }
+          ]
+        }
+      ],
+      "cases": [
+        {
+          "purl": "pkg:nuget/Native.Range@1.0.0-beta.1",
+          "expected": false
+        },
+        {
+          "purl": "pkg:nuget/Native.Range@1.0.0-BETA.2",
+          "expected": true
+        },
+        {
+          "purl": "pkg:nuget/Native.Range@1.0.0-beta.10",
+          "expected": true
+        },
+        {
+          "purl": "pkg:nuget/Native.Range@1.0.0-BETA.11%2Bignored",
+          "expected": false
+        },
+        {
+          "purl": "pkg:nuget/Native.Range@1.0.0.0",
+          "expected": false
+        },
+        {
+          "purl": "pkg:nuget/Native.Range@1.0.0.1",
+          "expected": true
+        },
+        {
+          "purl": "pkg:nuget/Native.Range@1.0.0.4",
+          "expected": true
+        },
+        {
+          "purl": "pkg:nuget/Native.Range@1.0.0.5",
+          "expected": false
+        }
+      ],
+      "oracle": "https://learn.microsoft.com/en-us/nuget/concepts/package-versioning"
+    },
+    {
+      "id": "FIXTURE-GEM",
+      "ecosystem": "RubyGems",
+      "package": "range-fixture",
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "limit": "2.0"
+            },
+            {
+              "introduced": "1.0.0.pre"
+            },
+            {
+              "limit": "2.1"
+            }
+          ]
+        }
+      ],
+      "cases": [
+        {
+          "purl": "pkg:gem/range-fixture@1.0.0.alpha",
+          "expected": false
+        },
+        {
+          "purl": "pkg:gem/range-fixture@1.0.0.pre",
+          "expected": true
+        },
+        {
+          "purl": "pkg:gem/range-fixture@1.0.0.1",
+          "expected": true
+        },
+        {
+          "purl": "pkg:gem/range-fixture@2.0",
+          "expected": true
+        },
+        {
+          "purl": "pkg:gem/range-fixture@2.1.0",
+          "expected": false
+        }
+      ],
+      "oracle": "https://guides.rubygems.org/patterns/"
+    },
+    {
+      "id": "FIXTURE-COMPOSER",
+      "ecosystem": "Packagist",
+      "package": "example/range",
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "v1.2.3.4-beta2"
+            },
+            {
+              "last_affected": "1.2.3.4-pl1"
+            },
+            {
+              "limit": "*"
+            }
+          ]
+        }
+      ],
+      "cases": [
+        {
+          "purl": "pkg:composer/example/range@1.2.3.4-alpha1",
+          "expected": false
+        },
+        {
+          "purl": "pkg:composer/example/range@1.2.3.4-beta2-dev",
+          "expected": false
+        },
+        {
+          "purl": "pkg:composer/example/range@v1.2.3.4-beta2",
+          "expected": true
+        },
+        {
+          "purl": "pkg:composer/example/range@1.2.3.4-RC1",
+          "expected": true
+        },
+        {
+          "purl": "pkg:composer/example/range@1.2.3.4",
+          "expected": true
+        },
+        {
+          "purl": "pkg:composer/example/range@1.2.3.4-patch1",
+          "expected": true
+        },
+        {
+          "purl": "pkg:composer/example/range@1.2.3.4-pl2",
+          "expected": false
+        },
+        {
+          "purl": "pkg:composer/example/range@1.x-dev",
+          "expected": null
+        }
+      ],
+      "oracle": "https://getcomposer.org/doc/articles/versions.md"
+    },
+    {
+      "id": "FIXTURE-WILDCARD",
+      "ecosystem": "Packagist",
+      "package": "example/wildcard",
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "limit": "*"
+            }
+          ]
+        }
+      ],
+      "cases": [
+        {
+          "purl": "pkg:composer/example/wildcard@v0.0.1",
+          "expected": true
+        },
+        {
+          "purl": "pkg:composer/example/wildcard@8.0.0",
+          "expected": true
+        }
+      ],
+      "oracle": "https://github.com/ossf/osv-schema/blob/main/docs/schema.md#affectrangesfields"
+    },
+    {
+      "id": "FIXTURE-MALFORMED",
+      "ecosystem": "Maven",
+      "package": "test.example:malformed",
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "[1,2) || 3.*"
+            }
+          ]
+        }
+      ],
+      "cases": [
+        {
+          "purl": "pkg:maven/test.example/malformed@1.5",
+          "expected": null
+        }
+      ],
+      "oracle": "https://github.com/ossf/osv-schema/blob/main/docs/schema.md"
+    },
+    {
+      "id": "FIXTURE-GIT",
+      "ecosystem": "RubyGems",
+      "package": "revision-only",
+      "ranges": [
+        {
+          "type": "GIT",
+          "events": [
+            {
+              "introduced": "0"
+            }
+          ]
+        }
+      ],
+      "cases": [
+        {
+          "purl": "pkg:gem/revision-only@2.0",
+          "expected": null
+        }
+      ],
+      "oracle": "https://github.com/ossf/osv-schema/blob/main/docs/schema.md"
+    },
+    {
+      "id": "CVE-2020-5255",
+      "ecosystem": "Packagist",
+      "package": "symfony/http-foundation",
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.4.0"
+            },
+            {
+              "fixed": "4.4.7"
+            },
+            {
+              "introduced": "5.0.0"
+            },
+            {
+              "fixed": "5.0.7"
+            }
+          ]
+        }
+      ],
+      "cases": [
+        {
+          "purl": "pkg:composer/symfony/http-foundation@4.3.11",
+          "expected": false
+        },
+        {
+          "purl": "pkg:composer/symfony/http-foundation@4.4.0",
+          "expected": true
+        },
+        {
+          "purl": "pkg:composer/symfony/http-foundation@v4.4.6",
+          "expected": true
+        },
+        {
+          "purl": "pkg:composer/symfony/http-foundation@4.4.7",
+          "expected": false
+        },
+        {
+          "purl": "pkg:composer/symfony/http-foundation@5.0.6",
+          "expected": true
+        },
+        {
+          "purl": "pkg:composer/symfony/http-foundation@5.0.7",
+          "expected": false
+        }
+      ],
+      "oracle": "https://symfony.com/blog/cve-2020-5255-prevent-cache-poisoning-via-a-response-content-type-header"
+    },
+    {
+      "id": "GHSA-5crp-9r3c-p9vr",
+      "ecosystem": "NuGet",
+      "package": "Newtonsoft.Json",
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "13.0.1"
+            }
+          ]
+        }
+      ],
+      "cases": [
+        {
+          "purl": "pkg:nuget/Newtonsoft.Json@12.0.3",
+          "expected": true
+        },
+        {
+          "purl": "pkg:nuget/Newtonsoft.Json@13.0.1.0%2Bmetadata",
+          "expected": false
+        },
+        {
+          "purl": "pkg:nuget/Newtonsoft.Json@13.0.2",
+          "expected": false
+        }
+      ],
+      "oracle": "https://github.com/advisories/GHSA-5crp-9r3c-p9vr"
+    }
+  ]
+}

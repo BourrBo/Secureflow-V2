@@ -1,0 +1,109 @@
+FF..................                                                     [100%]
+================================== FAILURES ===================================
+_______ test_exact_approved_envelope_window[00.1234559-00.1234567-True] _______
+
+tmp_path = WindowsPath('C:/secureflow-main/.secureflow-v9-verification/baseline-pure-utc-tmp/test_exact_approved_envelope_w0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x0000016435D769E0>
+issued = '00.1234559', expiry = '00.1234567', eligible = True
+
+    @pytest.mark.parametrize(
+        "issued,expiry,eligible",
+        [
+            ("00.1234559", "00.1234567", True),
+            ("00.1234567", "01.0000000", False),
+            ("00.1234560", "01.0000000", True),
+            ("59.1234560", "59.1234561", False),
+            ("00.1234559", "00.1234560", False),
+            ("00.1234559", "00.1234559", False),
+        ],
+    )
+    def test_exact_approved_envelope_window(tmp_path, monkeypatch, issued, expiry, eligible):
+        class Clock(datetime):
+            @classmethod
+            def now(cls, tz=None):
+                return APPROVAL.astimezone(tz)
+        if Decimal(issued) < 1 and Decimal(expiry) < 1:
+            assert eligible == (Decimal(issued) <= Decimal("00.1234560") < Decimal(expiry))
+        monkeypatch.setattr(evidence_feed, "datetime", Clock)
+        feed(monkeypatch, tmp_path / "feed.json", issued=instant(issued), expiry=instant(expiry))
+        if eligible:
+>           assert evidence_feed.verified_feed(PREFIX, "osv_malicious", max_age=timedelta(days=1))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+..\..\..\audit\SecureFlow-V2-P2-Ninth-Independent-Audit\scripts\test_advisory_oracles.py:55: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+prefix = 'P2_OSV_MALICIOUS_SNAPSHOT', purpose = 'osv_malicious'
+max_age = datetime.timedelta(days=1)
+
+    def verified_feed(
+        prefix: str, purpose: str, *, max_age: timedelta
+    ) -> VerifiedFeed | None:
+        path, expected = os.getenv(prefix), os.getenv(f"{prefix}_SHA256")
+        if not (path or expected):
+            return None
+        if not path or not expected or not re.fullmatch(r"[a-fA-F0-9]{64}", expected):
+            raise ValueError("Evidence feed requires a configured SHA-256 pin")
+        with Path(path).open("rb") as source:
+            data = source.read(MAX_FEED_BYTES + 1)
+        if len(data) > MAX_FEED_BYTES:
+            raise ValueError("Evidence feed exceeds the size limit")
+        actual = hashlib.sha256(data).hexdigest()
+        if not hmac.compare_digest(actual, expected.lower()):
+            raise ValueError("Evidence feed digest mismatch")
+        envelope = json.loads(data)
+        if (
+            not isinstance(envelope, dict)
+            or envelope.get("schema_version") != "1.0"
+            or envelope.get("purpose") != purpose
+            or not isinstance(envelope.get("records"), list)
+            or len(envelope["records"]) > 5000
+        ):
+            raise ValueError("Invalid evidence feed envelope")
+        issued_raw = envelope.get("issued_at")
+        issued = TypeAdapter(AwareDatetime).validate_python(issued_raw)
+        expires = TypeAdapter(AwareDatetime).validate_python(envelope.get("expires_at"))
+        now = datetime.now(UTC)
+        if not now - max_age <= issued <= now < expires <= issued + max_age:
+>           raise ValueError("Evidence feed is expired or not yet effective")
+E           ValueError: Evidence feed is expired or not yet effective
+
+p2\phase00\evidence_feed.py:56: ValueError
+______ test_exact_approved_envelope_window[00.1234567-01.0000000-False] _______
+
+tmp_path = WindowsPath('C:/secureflow-main/.secureflow-v9-verification/baseline-pure-utc-tmp/test_exact_approved_envelope_w1')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x0000016435D768B0>
+issued = '00.1234567', expiry = '01.0000000', eligible = False
+
+    @pytest.mark.parametrize(
+        "issued,expiry,eligible",
+        [
+            ("00.1234559", "00.1234567", True),
+            ("00.1234567", "01.0000000", False),
+            ("00.1234560", "01.0000000", True),
+            ("59.1234560", "59.1234561", False),
+            ("00.1234559", "00.1234560", False),
+            ("00.1234559", "00.1234559", False),
+        ],
+    )
+    def test_exact_approved_envelope_window(tmp_path, monkeypatch, issued, expiry, eligible):
+        class Clock(datetime):
+            @classmethod
+            def now(cls, tz=None):
+                return APPROVAL.astimezone(tz)
+        if Decimal(issued) < 1 and Decimal(expiry) < 1:
+            assert eligible == (Decimal(issued) <= Decimal("00.1234560") < Decimal(expiry))
+        monkeypatch.setattr(evidence_feed, "datetime", Clock)
+        feed(monkeypatch, tmp_path / "feed.json", issued=instant(issued), expiry=instant(expiry))
+        if eligible:
+            assert evidence_feed.verified_feed(PREFIX, "osv_malicious", max_age=timedelta(days=1))
+        else:
+>           with pytest.raises(ValueError, match="expired or not yet effective"):
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           Failed: DID NOT RAISE ValueError
+
+..\..\..\audit\SecureFlow-V2-P2-Ninth-Independent-Audit\scripts\test_advisory_oracles.py:57: Failed
+=========================== short test summary info ===========================
+FAILED ..\..\..\audit\SecureFlow-V2-P2-Ninth-Independent-Audit\scripts\test_advisory_oracles.py::test_exact_approved_envelope_window[00.1234559-00.1234567-True]
+FAILED ..\..\..\audit\SecureFlow-V2-P2-Ninth-Independent-Audit\scripts\test_advisory_oracles.py::test_exact_approved_envelope_window[00.1234567-01.0000000-False]
+2 failed, 18 passed in 2.30s

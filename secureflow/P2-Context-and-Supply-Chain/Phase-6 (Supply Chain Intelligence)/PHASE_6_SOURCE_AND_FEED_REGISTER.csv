@@ -1,0 +1,10 @@
+input,role,interface,integrity,disposition,operational_owner
+Existing legacy curated snapshot,reviewed declarations,operator-local envelope,P2_SIGNALS_SNAPSHOT_SHA256 and role host allowlist,legacy optional; synthetic verification only,Supply Chain Data Owner
+OSV MAL upstream metadata,confirmed affected release,existing offline OSV envelope,P2_OSV_MALICIOUS_SNAPSHOT_SHA256 and OSV MAL identity,local path verified; deployment snapshot pending approval,Advisory Feed Owner
+SPDX deny policy,specific policy decision,operator-local envelope,P2_LICENSE_POLICY_SHA256 and trusted licence policy host,local path verified; customer legal approval pending,Policy and Legal Owner
+Versioned publisher policy,role and evidence trust,operator-local signal_source_policy,P2_SIGNAL_SOURCE_POLICY_SHA256,synthetic approval only,Feed Owner and Integrator
+Registry observation,exists/absence/maintainer and repository attribution,operator-local signal_observations,P2_SIGNAL_OBSERVATIONS_SHA256 and approved registry role,synthetic only; approve registry publisher terms,Feed Owner
+Reference catalogue,known releases and maintainers,operator-local signal_observations,P2_SIGNAL_OBSERVATIONS_SHA256 and approved reference role,synthetic only; approve catalogue and identity mappings,Feed Owner
+AI recommendation provenance,attested exact SBOM scope,operator-local signal_observations,P2_SIGNAL_OBSERVATIONS_SHA256 and exact owner/project/scan/digest,synthetic only; approve privacy purpose and publisher,Customer and Privacy Owners
+Maintenance notice,current release or repository status,operator-local signal_observations,P2_SIGNAL_OBSERVATIONS_SHA256 and approved maintenance role,synthetic only; verify publisher and release attribution,Feed Owner
+Reviewed assessment,confirmed/rejected/withdrawn release decision,operator-local signal_observations,P2_SIGNAL_OBSERVATIONS_SHA256 and approved review role,synthetic only; establish review authority,Product Security

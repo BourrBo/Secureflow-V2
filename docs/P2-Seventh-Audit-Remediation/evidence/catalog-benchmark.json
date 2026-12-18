@@ -1,0 +1,143 @@
+[
+  {
+    "packages": 3,
+    "advisories": 3,
+    "versions": 5003,
+    "max_rows_one_catalog": 5001,
+    "snapshot_bytes": 851968,
+    "run_ms": [
+      202.08,
+      324.98,
+      330.67
+    ],
+    "median_ms": 324.98,
+    "python_peak_bytes": 2597412,
+    "confirmed": 3,
+    "coverage_state": "partial",
+    "coverage_limits": {
+      "input_limit_reached": false,
+      "match_limit_reached": false,
+      "candidate_budget_exhausted": false,
+      "unevaluated_inputs": 0,
+      "incomplete_catalogs": {
+        "pkg:nuget/mid00": [
+          "exact"
+        ]
+      }
+    },
+    "unexpected": 0
+  },
+  {
+    "packages": 10,
+    "advisories": 10,
+    "versions": 40010,
+    "max_rows_one_catalog": 5001,
+    "snapshot_bytes": 6594560,
+    "run_ms": [
+      1802.16,
+      2131.39,
+      1944.18
+    ],
+    "median_ms": 1944.18,
+    "python_peak_bytes": 4860878,
+    "confirmed": 3,
+    "coverage_state": "partial",
+    "coverage_limits": {
+      "input_limit_reached": false,
+      "match_limit_reached": false,
+      "candidate_budget_exhausted": false,
+      "unevaluated_inputs": 0,
+      "incomplete_catalogs": {
+        "pkg:nuget/mid00": [
+          "exact"
+        ],
+        "pkg:nuget/mid01": [
+          "exact"
+        ],
+        "pkg:nuget/mid02": [
+          "exact"
+        ],
+        "pkg:nuget/mid03": [
+          "exact"
+        ],
+        "pkg:nuget/mid04": [
+          "exact"
+        ],
+        "pkg:nuget/mid05": [
+          "exact"
+        ],
+        "pkg:nuget/mid06": [
+          "exact"
+        ],
+        "pkg:nuget/mid07": [
+          "exact"
+        ]
+      }
+    },
+    "unexpected": 0
+  },
+  {
+    "packages": 14,
+    "advisories": 14,
+    "versions": 60014,
+    "max_rows_one_catalog": 5001,
+    "snapshot_bytes": 9895936,
+    "run_ms": [
+      2883.3,
+      2877.18,
+      2690.05
+    ],
+    "median_ms": 2877.18,
+    "python_peak_bytes": 4883478,
+    "confirmed": 3,
+    "coverage_state": "partial",
+    "coverage_limits": {
+      "input_limit_reached": false,
+      "match_limit_reached": false,
+      "candidate_budget_exhausted": true,
+      "unevaluated_inputs": 0,
+      "incomplete_catalogs": {
+        "pkg:nuget/mid00": [
+          "exact"
+        ],
+        "pkg:nuget/mid01": [
+          "exact"
+        ],
+        "pkg:nuget/mid02": [
+          "exact"
+        ],
+        "pkg:nuget/mid03": [
+          "exact"
+        ],
+        "pkg:nuget/mid04": [
+          "exact"
+        ],
+        "pkg:nuget/mid05": [
+          "exact"
+        ],
+        "pkg:nuget/mid06": [
+          "exact"
+        ],
+        "pkg:nuget/mid07": [
+          "exact"
+        ],
+        "pkg:nuget/mid08": [
+          "exact"
+        ],
+        "pkg:nuget/mid09": [
+          "exact"
+        ],
+        "pkg:nuget/mid10": [
+          "exact"
+        ],
+        "pkg:nuget/mid11": [
+          "exact"
+        ],
+        "pkg:nuget/zzz": [
+          "exact"
+        ]
+      }
+    },
+    "unexpected": 0
+  }
+]

@@ -1,0 +1,260 @@
+{
+  "requests": 226,
+  "expected_conflicts": 3,
+  "expected_cap_refusals": 1,
+  "unexpected": 0,
+  "stats": [
+    {
+      "nodes": 256,
+      "edges": 506,
+      "operation": "attack_path",
+      "requests": 12,
+      "median_ms": 282.07,
+      "p95_ms": 317.43,
+      "max_ms": 325.29
+    },
+    {
+      "nodes": 256,
+      "edges": 506,
+      "operation": "filtered",
+      "requests": 12,
+      "median_ms": 294.79,
+      "p95_ms": 321.21,
+      "max_ms": 333.39
+    },
+    {
+      "nodes": 256,
+      "edges": 506,
+      "operation": "first_page",
+      "requests": 12,
+      "median_ms": 279.33,
+      "p95_ms": 300.12,
+      "max_ms": 303.59
+    },
+    {
+      "nodes": 256,
+      "edges": 506,
+      "operation": "held_lock_rebuild",
+      "requests": 1,
+      "median_ms": 466.36,
+      "p95_ms": null,
+      "max_ms": 466.36
+    },
+    {
+      "nodes": 256,
+      "edges": 506,
+      "operation": "lazy_asset",
+      "requests": 12,
+      "median_ms": 282.37,
+      "p95_ms": 298.81,
+      "max_ms": 299.37
+    },
+    {
+      "nodes": 256,
+      "edges": 506,
+      "operation": "mixed_read",
+      "requests": 5,
+      "median_ms": 604.57,
+      "p95_ms": null,
+      "max_ms": 606.15
+    },
+    {
+      "nodes": 256,
+      "edges": 506,
+      "operation": "parallel_read",
+      "requests": 6,
+      "median_ms": 569.5,
+      "p95_ms": null,
+      "max_ms": 570.89
+    },
+    {
+      "nodes": 256,
+      "edges": 506,
+      "operation": "rebuild",
+      "requests": 3,
+      "median_ms": 340.78,
+      "p95_ms": null,
+      "max_ms": 372.37
+    },
+    {
+      "nodes": 256,
+      "edges": 506,
+      "operation": "table_page",
+      "requests": 12,
+      "median_ms": 289.3,
+      "p95_ms": 299.61,
+      "max_ms": 299.75
+    },
+    {
+      "nodes": 1200,
+      "edges": 2388,
+      "operation": "attack_path",
+      "requests": 12,
+      "median_ms": 323.11,
+      "p95_ms": 356.17,
+      "max_ms": 373.17
+    },
+    {
+      "nodes": 1200,
+      "edges": 2388,
+      "operation": "filtered",
+      "requests": 12,
+      "median_ms": 325.33,
+      "p95_ms": 352.94,
+      "max_ms": 362.19
+    },
+    {
+      "nodes": 1200,
+      "edges": 2388,
+      "operation": "first_page",
+      "requests": 12,
+      "median_ms": 324.39,
+      "p95_ms": 354.2,
+      "max_ms": 371.52
+    },
+    {
+      "nodes": 1200,
+      "edges": 2388,
+      "operation": "held_lock_rebuild",
+      "requests": 1,
+      "median_ms": 443.24,
+      "p95_ms": null,
+      "max_ms": 443.24
+    },
+    {
+      "nodes": 1200,
+      "edges": 2388,
+      "operation": "lazy_asset",
+      "requests": 12,
+      "median_ms": 335.42,
+      "p95_ms": 360.71,
+      "max_ms": 369.2
+    },
+    {
+      "nodes": 1200,
+      "edges": 2388,
+      "operation": "mixed_read",
+      "requests": 5,
+      "median_ms": 634.61,
+      "p95_ms": null,
+      "max_ms": 656.02
+    },
+    {
+      "nodes": 1200,
+      "edges": 2388,
+      "operation": "parallel_read",
+      "requests": 6,
+      "median_ms": 651.75,
+      "p95_ms": null,
+      "max_ms": 653.48
+    },
+    {
+      "nodes": 1200,
+      "edges": 2388,
+      "operation": "rebuild",
+      "requests": 3,
+      "median_ms": 667.77,
+      "p95_ms": null,
+      "max_ms": 670.3
+    },
+    {
+      "nodes": 1200,
+      "edges": 2388,
+      "operation": "table_page",
+      "requests": 12,
+      "median_ms": 330.49,
+      "p95_ms": 346.49,
+      "max_ms": 356.9
+    },
+    {
+      "nodes": 2500,
+      "edges": 7471,
+      "operation": "attack_path",
+      "requests": 12,
+      "median_ms": 458.67,
+      "p95_ms": 570.1,
+      "max_ms": 673.86
+    },
+    {
+      "nodes": 2500,
+      "edges": 7471,
+      "operation": "filtered",
+      "requests": 12,
+      "median_ms": 528.19,
+      "p95_ms": 609.45,
+      "max_ms": 632.26
+    },
+    {
+      "nodes": 2500,
+      "edges": 7471,
+      "operation": "first_page",
+      "requests": 12,
+      "median_ms": 431.14,
+      "p95_ms": 538.91,
+      "max_ms": 596.36
+    },
+    {
+      "nodes": 2500,
+      "edges": 7471,
+      "operation": "held_lock_rebuild",
+      "requests": 1,
+      "median_ms": 469.25,
+      "p95_ms": null,
+      "max_ms": 469.25
+    },
+    {
+      "nodes": 2500,
+      "edges": 7471,
+      "operation": "lazy_asset",
+      "requests": 12,
+      "median_ms": 433.5,
+      "p95_ms": 540.97,
+      "max_ms": 602.5
+    },
+    {
+      "nodes": 2500,
+      "edges": 7471,
+      "operation": "mixed_read",
+      "requests": 5,
+      "median_ms": 1036.39,
+      "p95_ms": null,
+      "max_ms": 1037.79
+    },
+    {
+      "nodes": 2500,
+      "edges": 7471,
+      "operation": "parallel_read",
+      "requests": 6,
+      "median_ms": 1282.8,
+      "p95_ms": null,
+      "max_ms": 1284.04
+    },
+    {
+      "nodes": 2500,
+      "edges": 7471,
+      "operation": "rebuild",
+      "requests": 3,
+      "median_ms": 1340.66,
+      "p95_ms": null,
+      "max_ms": 1360.41
+    },
+    {
+      "nodes": 2500,
+      "edges": 7471,
+      "operation": "table_page",
+      "requests": 12,
+      "median_ms": 499.21,
+      "p95_ms": 665.21,
+      "max_ms": 752.89
+    },
+    {
+      "nodes": 2501,
+      "edges": 2500,
+      "operation": "node_limit_rejection",
+      "requests": 1,
+      "median_ms": 381.28,
+      "p95_ms": null,
+      "max_ms": 381.28
+    }
+  ]
+}

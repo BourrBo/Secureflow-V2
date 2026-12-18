@@ -1,0 +1,12 @@
+# Phase 2 acceptance
+
+**Independently implementable Phase 2 work is complete. Full Phase 2 acceptance remains open.**
+
+| Requirement                        | Current decision                                                                                                                                                                                                                                                                                                  |
+| ---------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| N2.1 stable, scoped asset identity | Locally verified. Canonical identities, repeatability, cross-project and owner separation, and honest limitations passed. Authoritative P4 core organization mapping remains external.                                                                                                                            |
+| N2.2 graph storage and recovery    | Locally verified. The foundational safe-forward recovery restores an exact graph copy in a migrated isolated clone, and the existing rebuild reproduces identities and relations. Scope, integrity and bounded behavior passed. Deployed DDL, role grants and representative production workload remain external. |
+| Phase 1 scope protection           | Local checks passed. The pending shared route and S06 remain owner decisions.                                                                                                                                                                                                                                     |
+| Integration status                 | Verdict F for controlled integration remains. Full roadmap acceptance remains 0/14 and production controls 0/6.                                                                                                                                                                                                   |
+
+This is a cumulative checkpoint with prior evidence, no historical migration rewrite and unchanged default flags. Phase 3 requires explicit user approval and the [entry conditions](PHASE_2_EXTERNAL_BLOCKERS.md). [Scope and recovery findings](PHASE_2_FINDINGS_RESOLUTION_MATRIX.md)

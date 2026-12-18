@@ -1,0 +1,12 @@
+{
+  "components": 4,
+  "queried_advisories": 50,
+  "skipped_range_records": 164,
+  "unmapped_trivy_records": 0,
+  "trivy_findings": 46,
+  "depsentry_findings": 50,
+  "shared": 46,
+  "depsentry_only": 4,
+  "trivy_only": 0,
+  "jaccard": 0.92
+}

@@ -1,0 +1,3 @@
+{"status":200,"coverage":"partial","sources":{"legacy_curated_record":"not_configured","approved_spdx_policy":"unavailable","osv_malicious":"partial"},"malicious":"partial","matchingFixture":false}
+Local browser smoke test failed while checking the synthetic MAL evidence.
+locator.waitFor: Timeout 30000ms exceeded.

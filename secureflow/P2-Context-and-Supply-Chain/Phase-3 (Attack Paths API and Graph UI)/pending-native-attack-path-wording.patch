@@ -1,0 +1,11 @@
+--- a/secureflow/src/routes/dashboard.attack-paths.tsx
++++ b/secureflow/src/routes/dashboard.attack-paths.tsx
+@@ -89,7 +89,7 @@
+           ) : graph.data.paths.map((path) => (
+             <Panel key={path.id}>
+               <div className="flex flex-wrap items-center gap-2">
+-                <span className="rounded border border-critical/30 bg-critical/10 px-2 py-1 font-mono text-[10px] uppercase text-critical">Potential path</span>
++                <span className="rounded border border-critical/30 bg-critical/10 px-2 py-1 font-mono text-[10px] uppercase text-critical">Potential Lead</span>
+                 <span className="font-mono text-xs text-muted-foreground">Risk {path.risk_score ?? "—"}/100</span>
+                 {path.kev_status === "listed" && <span className="rounded bg-critical/10 px-2 py-1 font-mono text-[10px] text-critical">CISA KEV</span>}
+                 <span className="ml-auto text-xs text-muted-foreground">{path.severity} · finding #{path.finding_id}</span>

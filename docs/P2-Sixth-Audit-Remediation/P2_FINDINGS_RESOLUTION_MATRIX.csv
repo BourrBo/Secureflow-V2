@@ -1,0 +1,5 @@
+id,requirement,severity,cause,remediation,v6_independent_status
+A6-01,N2.6,Medium,Local catalog flag terminated scan,Independent package coverage and global ceilings; preserve available positives,Pending seventh
+A6-02,N2.8,Medium,Malformed withdrawal/affected metadata selected before validation,Validate source and record; enforce controlling eligibility before matching,Pending seventh
+Systematic-01,N2.6,Medium,Malformed nested package shapes and unusable newer snapshots could poison reviewed catalog,Validate reviewed identity and usable selectors before replacing known evidence,Pending seventh
+Systematic-02,N2.8,Medium,Coerced times and structurally unsuitable result strings could poison other evidence,"Strict OSV times/IDs, retain other supported evidence",Pending seventh

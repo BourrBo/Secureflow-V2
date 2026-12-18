@@ -1,0 +1,21 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+_____________ test_expired_license_is_rejected_with_clear_message _____________
+
+    def test_expired_license_is_rejected_with_clear_message():
+        key, _ = _keypair()
+        st = verify_license_document(_sign(key, days=-1), key.public_key())
+>       assert not st.valid and "expired" in st.error.lower() and not st.allows("sast")
+E       AssertionError: assert (not True)
+E        +  where True = LicenseState(mode='enforce', valid=True, modules=frozenset({'sast'}), customer='Acme', license_id='t-1', expires_at='2026-12-12', error=None).valid
+
+tests\test_license.py:70: AssertionError
+============================== warnings summary ===============================
+..\..\..\..\.secureflow-v6-verification\venv\Lib\site-packages\fastapi\testclient.py:1
+  C:\secureflow-main\.secureflow-v6-verification\venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ===========================
+FAILED tests/test_license.py::test_expired_license_is_rejected_with_clear_message
+1 failed, 1 warning in 1.34s

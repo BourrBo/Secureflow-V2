@@ -1,0 +1,221 @@
+{
+  "dispositions": {
+    "labelled_affected_depsentry_only": 14,
+    "labelled_excluded_depsentry_only": 1,
+    "shared": 216,
+    "trivy_only_outside_selected_osv_advisory_set": 1090,
+    "unadjudicated_unlabelled_pair": 5
+  },
+  "full_agreement": {
+    "depsentry_only": 20,
+    "jaccard": 0.16289592760180996,
+    "shared": 216,
+    "trivy_only": 1090
+  },
+  "labelled_agreement": {
+    "depsentry_only": 15,
+    "jaccard": 0.9295774647887324,
+    "shared": 198,
+    "trivy_only": 0
+  },
+  "metrics": {
+    "all": {
+      "depsentry": {
+        "fn": 0,
+        "fp": 1,
+        "known_positive_labels": 212,
+        "labelled": 400,
+        "osv_advisory_input_coverage": 1.0,
+        "precision_assessed": 0.9953051643192489,
+        "recall_all_labelled_positives": 1.0,
+        "recall_assessed": 1.0,
+        "supported_coverage": 1.0,
+        "tn": 187,
+        "tp": 212,
+        "unknown": 0,
+        "unknown_rate": 0.0,
+        "unsupported": 0,
+        "unsupported_rate": 0.0
+      },
+      "packages": 100,
+      "trivy": {
+        "fn": 14,
+        "fp": 0,
+        "known_positive_labels": 212,
+        "labelled": 400,
+        "osv_advisory_input_coverage": 1.0,
+        "precision_assessed": 1.0,
+        "recall_all_labelled_positives": 0.9339622641509434,
+        "recall_assessed": 0.9339622641509434,
+        "supported_coverage": 1.0,
+        "tn": 188,
+        "tp": 198,
+        "unknown": 0,
+        "unknown_rate": 0.0,
+        "unsupported": 0,
+        "unsupported_rate": 0.0
+      }
+    },
+    "composer": {
+      "depsentry": {
+        "fn": 0,
+        "fp": 1,
+        "known_positive_labels": 51,
+        "labelled": 100,
+        "osv_advisory_input_coverage": 1.0,
+        "precision_assessed": 0.9807692307692307,
+        "recall_all_labelled_positives": 1.0,
+        "recall_assessed": 1.0,
+        "supported_coverage": 1.0,
+        "tn": 48,
+        "tp": 51,
+        "unknown": 0,
+        "unknown_rate": 0.0,
+        "unsupported": 0,
+        "unsupported_rate": 0.0
+      },
+      "packages": 25,
+      "trivy": {
+        "fn": 10,
+        "fp": 0,
+        "known_positive_labels": 51,
+        "labelled": 100,
+        "osv_advisory_input_coverage": 1.0,
+        "precision_assessed": 1.0,
+        "recall_all_labelled_positives": 0.803921568627451,
+        "recall_assessed": 0.803921568627451,
+        "supported_coverage": 1.0,
+        "tn": 49,
+        "tp": 41,
+        "unknown": 0,
+        "unknown_rate": 0.0,
+        "unsupported": 0,
+        "unsupported_rate": 0.0
+      }
+    },
+    "maven": {
+      "depsentry": {
+        "fn": 0,
+        "fp": 0,
+        "known_positive_labels": 53,
+        "labelled": 100,
+        "osv_advisory_input_coverage": 1.0,
+        "precision_assessed": 1.0,
+        "recall_all_labelled_positives": 1.0,
+        "recall_assessed": 1.0,
+        "supported_coverage": 1.0,
+        "tn": 47,
+        "tp": 53,
+        "unknown": 0,
+        "unknown_rate": 0.0,
+        "unsupported": 0,
+        "unsupported_rate": 0.0
+      },
+      "packages": 25,
+      "trivy": {
+        "fn": 0,
+        "fp": 0,
+        "known_positive_labels": 53,
+        "labelled": 100,
+        "osv_advisory_input_coverage": 1.0,
+        "precision_assessed": 1.0,
+        "recall_all_labelled_positives": 1.0,
+        "recall_assessed": 1.0,
+        "supported_coverage": 1.0,
+        "tn": 47,
+        "tp": 53,
+        "unknown": 0,
+        "unknown_rate": 0.0,
+        "unsupported": 0,
+        "unsupported_rate": 0.0
+      }
+    },
+    "nuget": {
+      "depsentry": {
+        "fn": 0,
+        "fp": 0,
+        "known_positive_labels": 50,
+        "labelled": 100,
+        "osv_advisory_input_coverage": 1.0,
+        "precision_assessed": 1.0,
+        "recall_all_labelled_positives": 1.0,
+        "recall_assessed": 1.0,
+        "supported_coverage": 1.0,
+        "tn": 50,
+        "tp": 50,
+        "unknown": 0,
+        "unknown_rate": 0.0,
+        "unsupported": 0,
+        "unsupported_rate": 0.0
+      },
+      "packages": 25,
+      "trivy": {
+        "fn": 0,
+        "fp": 0,
+        "known_positive_labels": 50,
+        "labelled": 100,
+        "osv_advisory_input_coverage": 1.0,
+        "precision_assessed": 1.0,
+        "recall_all_labelled_positives": 1.0,
+        "recall_assessed": 1.0,
+        "supported_coverage": 1.0,
+        "tn": 50,
+        "tp": 50,
+        "unknown": 0,
+        "unknown_rate": 0.0,
+        "unsupported": 0,
+        "unsupported_rate": 0.0
+      }
+    },
+    "rubygems": {
+      "depsentry": {
+        "fn": 0,
+        "fp": 0,
+        "known_positive_labels": 58,
+        "labelled": 100,
+        "osv_advisory_input_coverage": 1.0,
+        "precision_assessed": 1.0,
+        "recall_all_labelled_positives": 1.0,
+        "recall_assessed": 1.0,
+        "supported_coverage": 1.0,
+        "tn": 42,
+        "tp": 58,
+        "unknown": 0,
+        "unknown_rate": 0.0,
+        "unsupported": 0,
+        "unsupported_rate": 0.0
+      },
+      "packages": 25,
+      "trivy": {
+        "fn": 4,
+        "fp": 0,
+        "known_positive_labels": 58,
+        "labelled": 100,
+        "osv_advisory_input_coverage": 1.0,
+        "precision_assessed": 1.0,
+        "recall_all_labelled_positives": 0.9310344827586207,
+        "recall_assessed": 0.9310344827586207,
+        "supported_coverage": 1.0,
+        "tn": 42,
+        "tp": 54,
+        "unknown": 0,
+        "unknown_rate": 0.0,
+        "unsupported": 0,
+        "unsupported_rate": 0.0
+      }
+    }
+  },
+  "osv_records": 82,
+  "public_evaluations": 400,
+  "public_packages": 100,
+  "reproducible_bytes": true,
+  "snapshot_sha256": "9224810110212dda9db58df6d664855c31684f0aa52dca0d422423d96b414342",
+  "trivy_normalization_issues": {},
+  "trivy_raw_results": {
+    "composer": 508,
+    "gemspec": 382,
+    "jar": 267,
+    "nuget": 162
+  },
+  "unsupported_range_records_indexed": 0
+}

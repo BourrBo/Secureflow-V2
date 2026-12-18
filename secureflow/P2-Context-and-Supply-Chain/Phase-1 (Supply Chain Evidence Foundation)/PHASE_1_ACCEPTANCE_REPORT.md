@@ -1,0 +1,11 @@
+# Phase 1 acceptance
+
+**All independently implementable Phase 1 work is complete. Full Phase 1 acceptance remains open.**
+
+| Requirement                                    | Verified local scope and outstanding action                                                                                                                                                                                                                                                                             |
+| ---------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| U2.2 SBOM, VEX, provenance and disabled export | Scoped capture, independent local role regressions, draft and final authority controls, review history and lifecycle passed. Hosted and deployed role evidence is still due.                                                                                                                                            |
+| U2.3 container supply chain                    | Strict P2 digest and evidence path passed synthetic, loopback registry, pinned Trivy and PostgreSQL checks. The current shared main route still scans ordinary tags and can return 500 on malformed input. Shared wiring, live authenticated private registry and production provider/descriptor approval remain gated. |
+| N2.7 customer SBOM and interchange             | Both customer import versions, native CycloneDX 1.7, OpenVEX and CSAF validation passed. S06 authority choice and any evidence migration remain owner decisions.                                                                                                                                                        |
+
+There are no shared-file or schema edits in this checkpoint. Earlier archives and previous acceptance records are preserved. The cumulative archive is verified through separate extraction and targeted suite receipt. Phase 2 requires explicit approval and the conditions in [external blockers](PHASE_1_EXTERNAL_BLOCKERS.md).

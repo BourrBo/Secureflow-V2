@@ -1,0 +1,412 @@
+{
+  "GHSA-2rgg-r783-mrx4": {
+    "retrieved_at": "2026-12-04T13:21:10.590538+00:00",
+    "sha256": "da3440ea662a872d66ff5e82ce92c9b3edc82165b299b2051f841d3999740032",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-2rgg-r783-mrx4"
+  },
+  "GHSA-2v9w-34q6-wpqx": {
+    "retrieved_at": "2026-12-04T13:21:10.542064+00:00",
+    "sha256": "71dbfe6df5221d10adc68ce59adac78a6f89ab25ab8d9db658cafa607d5ee1a2",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-2v9w-34q6-wpqx"
+  },
+  "GHSA-345x-3rq2-jfrm": {
+    "retrieved_at": "2026-12-04T13:23:52.022142+00:00",
+    "sha256": "7c1bcfc66b4f4a3d7d7ec5004ff34b2c485505653a351d9aa00ef3b04013886e",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-345x-3rq2-jfrm"
+  },
+  "GHSA-3893-7fxc-qvff": {
+    "retrieved_at": "2026-12-04T13:21:10.603555+00:00",
+    "sha256": "c17df73e31f32059a5df0874464fd24f3c7e4e5d568d6b539833e7902bdba914",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-3893-7fxc-qvff"
+  },
+  "GHSA-3h63-w8jq-rrf2": {
+    "retrieved_at": "2026-12-04T13:21:10.696175+00:00",
+    "sha256": "cabe158245813cbb9932915708aac01fcbf7578938da0ba1ced8caa55df0821d",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-3h63-w8jq-rrf2"
+  },
+  "GHSA-3h6w-xcw3-9xjj": {
+    "retrieved_at": "2026-12-04T13:21:10.579479+00:00",
+    "sha256": "d4cf662a942098adacdf0743df88a19e527c854dc7e2957e4be70c29cd5daf69",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-3h6w-xcw3-9xjj"
+  },
+  "GHSA-46f8-hgf3-9p6m": {
+    "retrieved_at": "2026-12-04T13:21:10.565312+00:00",
+    "sha256": "37f6c9cb2f1ff58198eebc5a829ab72db19cce6128c97380fe6638f6584a3850",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-46f8-hgf3-9p6m"
+  },
+  "GHSA-47m2-wp7j-p9vc": {
+    "retrieved_at": "2026-12-04T13:21:10.561749+00:00",
+    "sha256": "3267e347fa1105ba727b76806cb14ebc78a70abea37e4ad4766b66e3a5fdad45",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-47m2-wp7j-p9vc"
+  },
+  "GHSA-4825-p4xm-pcf2": {
+    "retrieved_at": "2026-12-04T13:21:10.590599+00:00",
+    "sha256": "ecb05de187ba5177c2d178d6a8b570ecbd62cd460198db61ed53e55a9e577fa1",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-4825-p4xm-pcf2"
+  },
+  "GHSA-4fqr-96q8-xrfx": {
+    "retrieved_at": "2026-12-04T13:23:52.009590+00:00",
+    "sha256": "2b681aa75cbfe0185568a1f8f4788db1fb43f7dd43077de076ac6fd571f45d15",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-4fqr-96q8-xrfx"
+  },
+  "GHSA-4g86-54fm-h9h8": {
+    "retrieved_at": "2026-12-04T13:21:10.570739+00:00",
+    "sha256": "48f62921a85ed1b7dedc9296153b82108560952c80fb73077f94943392a8374c",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-4g86-54fm-h9h8"
+  },
+  "GHSA-4qpf-57w4-m3wc": {
+    "retrieved_at": "2026-12-04T13:21:10.622503+00:00",
+    "sha256": "4c066d817a502a20127e87b4ccce21e345f9f2fd74cd638fcf6f7003dc24a575",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-4qpf-57w4-m3wc"
+  },
+  "GHSA-58mf-c3jj-277p": {
+    "retrieved_at": "2026-12-04T13:21:10.556933+00:00",
+    "sha256": "4a6021664db8bd5e0c9ff29c7b47e0656ae412cedf81ba5985bc889fc819450b",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-58mf-c3jj-277p"
+  },
+  "GHSA-5hrj-7fc3-cmx9": {
+    "retrieved_at": "2026-12-04T13:23:52.042439+00:00",
+    "sha256": "cc1fe0379899d8a15869911fb73084c712161542fa303d1c0b2456d893b63876",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-5hrj-7fc3-cmx9"
+  },
+  "GHSA-5jff-8h8q-r5qx": {
+    "retrieved_at": "2026-12-04T13:21:10.622433+00:00",
+    "sha256": "a5ca0f90564e7a36213bc62376c1a27d5ced851baecacfc24b69ff5f588c3b80",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-5jff-8h8q-r5qx"
+  },
+  "GHSA-5qm2-87xf-x3ff": {
+    "retrieved_at": "2026-12-04T13:21:10.553217+00:00",
+    "sha256": "b1e0dabf60ae8110441a1262f4b6d82e2d8527f5af3b26f18d85054239c2897d",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-5qm2-87xf-x3ff"
+  },
+  "GHSA-6527-9fp8-r4x6": {
+    "retrieved_at": "2026-12-04T13:21:10.600217+00:00",
+    "sha256": "bb3fa1ea66fcf3d11fa92d3d917ed8d5deeb514a406b047f1d08e9022634e5ca",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-6527-9fp8-r4x6"
+  },
+  "GHSA-67wp-ghc2-fw2g": {
+    "retrieved_at": "2026-12-04T13:21:11.150258+00:00",
+    "sha256": "acdc5d964634fc4e070ba7d076938cfcef3b1edc92f7fcf3043d9f5a84facc7f",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-67wp-ghc2-fw2g"
+  },
+  "GHSA-6j52-38f8-qhxr": {
+    "retrieved_at": "2026-12-04T13:21:11.017257+00:00",
+    "sha256": "20ca0acfed15e2c30b04c50991a4716bdb62fdadba428a717debdb697af48f03",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-6j52-38f8-qhxr"
+  },
+  "GHSA-6v25-8wq6-xq4j": {
+    "retrieved_at": "2026-12-04T13:23:52.030820+00:00",
+    "sha256": "fcad4f6a53a729206ac8b04016920f93e4078bd464bc44cf8bcd7d9d9f839dd9",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-6v25-8wq6-xq4j"
+  },
+  "GHSA-6vhm-j9h7-f9gh": {
+    "retrieved_at": "2026-12-04T13:21:11.046105+00:00",
+    "sha256": "6a1967752f7fe6c0d05a4fd2689ccb0bab245ad534355eed984a67a53895361f",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-6vhm-j9h7-f9gh"
+  },
+  "GHSA-73v3-wf97-vpgj": {
+    "retrieved_at": "2026-12-04T13:23:52.106606+00:00",
+    "sha256": "dbd727cda334063ec9eacf5958bd267445ea733cb2bbfcc41560830a2cadf7ae",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-73v3-wf97-vpgj"
+  },
+  "GHSA-7952-gx68-cjqr": {
+    "retrieved_at": "2026-12-04T13:21:11.089424+00:00",
+    "sha256": "a21ffb79c75ef7d906493b45fb296992acb8be60f46da8ff78ed453855893de0",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-7952-gx68-cjqr"
+  },
+  "GHSA-7c6x-34q5-4g2j": {
+    "retrieved_at": "2026-12-04T13:21:10.997179+00:00",
+    "sha256": "edb9a9e450643ce9d927a035a54e24d89b50fcdfa8b10404a4d478225abe5b0f",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-7c6x-34q5-4g2j"
+  },
+  "GHSA-7fgc-3h6c-698r": {
+    "retrieved_at": "2026-12-04T13:21:11.106119+00:00",
+    "sha256": "ef210bde47adac4584d6bea2ef200ddbf4e5f919879bd3f4e858ba6d0c872b35",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-7fgc-3h6c-698r"
+  },
+  "GHSA-7qh7-rghh-698h": {
+    "retrieved_at": "2026-12-04T13:21:11.055840+00:00",
+    "sha256": "d8ad0ed1ee69091e03644d24665f4efb56c70901d0b102b513ba6687ab959fe9",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-7qh7-rghh-698h"
+  },
+  "GHSA-8f57-m8wj-x65w": {
+    "retrieved_at": "2026-12-04T13:21:11.162000+00:00",
+    "sha256": "ede77665ce8e1d1f4b29506aa46911793c9526749dcb6b9626175c90b73d3c95",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-8f57-m8wj-x65w"
+  },
+  "GHSA-8jw7-8qw5-gqr3": {
+    "retrieved_at": "2026-12-04T13:21:11.074488+00:00",
+    "sha256": "eb4d4c2b80ea37f66ad788c2c789cfdc05fd184e653dc18bb39ec7f75bd3dec9",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-8jw7-8qw5-gqr3"
+  },
+  "GHSA-8vfg-2r28-hvhj": {
+    "retrieved_at": "2026-12-04T13:21:11.054083+00:00",
+    "sha256": "78cf35d204446ff153cd51495dd7f00b68d8c8d6a869b80c3fba78d1227d89a3",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-8vfg-2r28-hvhj"
+  },
+  "GHSA-92r3-p8c2-3fpx": {
+    "retrieved_at": "2026-12-04T13:21:11.074523+00:00",
+    "sha256": "4d35ef672ca0337648d0fd4a07425f3b966e8da33f2b8424574cc34cb23e6d08",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-92r3-p8c2-3fpx"
+  },
+  "GHSA-9657-8vc2-7g2p": {
+    "retrieved_at": "2026-12-04T13:21:11.106206+00:00",
+    "sha256": "d39cfc4cea7aee334c022f35de995ce66a151e4447fc987ed7b7e44b6981d005",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-9657-8vc2-7g2p"
+  },
+  "GHSA-9mvp-w4rr-5c6x": {
+    "retrieved_at": "2026-12-04T13:21:11.177903+00:00",
+    "sha256": "44cd7aacde60892ab6c40bb858fd24069008b90669c786844cd7bab25ef274b6",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-9mvp-w4rr-5c6x"
+  },
+  "GHSA-c25c-x5r7-2v5m": {
+    "retrieved_at": "2026-12-04T13:21:11.104857+00:00",
+    "sha256": "dcf03ed29284b2e4e216e486f963198f3d60efd3720e536d807da1584fc366a6",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-c25c-x5r7-2v5m"
+  },
+  "GHSA-c5q4-97jw-jggh": {
+    "retrieved_at": "2026-12-04T13:21:11.248222+00:00",
+    "sha256": "89eb29dbcf6040965c8cb5e805084f190ebcc9b5516421b095564fad85e16ea3",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-c5q4-97jw-jggh"
+  },
+  "GHSA-c6q7-wqw2-h65w": {
+    "retrieved_at": "2026-12-04T13:23:52.082643+00:00",
+    "sha256": "7c254c107abaf1a4ed9e122afc37c8d0ac512c481325ee5b439fd51d9aedda9c",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-c6q7-wqw2-h65w"
+  },
+  "GHSA-c6rp-p8xm-4q9f": {
+    "retrieved_at": "2026-12-04T13:21:11.484883+00:00",
+    "sha256": "87146f1c061598417114d3f450dcb34f9b912c1746fddfc9f0ce78dbfb22b50c",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-c6rp-p8xm-4q9f"
+  },
+  "GHSA-ccrj-gw8r-854m": {
+    "retrieved_at": "2026-12-04T13:21:11.485849+00:00",
+    "sha256": "1f01de61e0c815b923a3f0ea268e5ea6570030bc8ef222b8fe862f7263f8d10c",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-ccrj-gw8r-854m"
+  },
+  "GHSA-cjpr-jw2g-fw99": {
+    "retrieved_at": "2026-12-04T13:21:11.501428+00:00",
+    "sha256": "822df3c383e8552ce330670c0b4ba74e5aace89f7c3b6aca519ea4236e2c45fd",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-cjpr-jw2g-fw99"
+  },
+  "GHSA-crwc-vw2r-qr6m": {
+    "retrieved_at": "2026-12-04T13:21:11.528595+00:00",
+    "sha256": "d9fe01f8db31937b31fabdac11a54995f9117b78b878793349d4ff3a73c1d242",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-crwc-vw2r-qr6m"
+  },
+  "GHSA-cvx8-9ff6-54xq": {
+    "retrieved_at": "2026-12-04T13:21:11.539601+00:00",
+    "sha256": "d5d5568095781a78632ce776ea71db41cb48b77ed20c0c84e6b23ef6646396ec",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-cvx8-9ff6-54xq"
+  },
+  "GHSA-cwmp-x65r-27fv": {
+    "retrieved_at": "2026-12-04T13:21:11.564791+00:00",
+    "sha256": "ed2c3239adad965873c595b5e5192a5ff17bb59f1342f0f78295da156f4c04e2",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-cwmp-x65r-27fv"
+  },
+  "GHSA-f5p5-6xmx-p252": {
+    "retrieved_at": "2026-12-04T13:21:11.528642+00:00",
+    "sha256": "aeb88fe368870512fe77726d22a8d35ee9a27e36a3d9c66deca19f0a6f698af0",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-f5p5-6xmx-p252"
+  },
+  "GHSA-f7vh-h5g3-7jrh": {
+    "retrieved_at": "2026-12-04T13:21:11.589598+00:00",
+    "sha256": "31d5bb1d019fc7527207881e55fabdaca88a46b39e66cd7709b4cfd27cb26da1",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-f7vh-h5g3-7jrh"
+  },
+  "GHSA-g9x9-q7qj-6mv5": {
+    "retrieved_at": "2026-12-04T13:21:11.703097+00:00",
+    "sha256": "ebd718f13177bc759961e9cb9385b081107e021cc403787803e90c5d9e9814bd",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-g9x9-q7qj-6mv5"
+  },
+  "GHSA-ghc9-756g-vrcv": {
+    "retrieved_at": "2026-12-04T13:23:52.099391+00:00",
+    "sha256": "c0b3d25d0898b114a48aba6e648b52fc186440777a91436901c699c82d07a791",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-ghc9-756g-vrcv"
+  },
+  "GHSA-gq53-v8w2-gjhj": {
+    "retrieved_at": "2026-12-04T13:21:11.698348+00:00",
+    "sha256": "4b3bf35e8b9ab88ff945d9f6c3e3dba1ff16abe62dfb7f04b65533ddd648651e",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-gq53-v8w2-gjhj"
+  },
+  "GHSA-gwq9-9ffj-mvrv": {
+    "retrieved_at": "2026-12-04T13:21:11.616255+00:00",
+    "sha256": "cc41a4638527609246db861b9964ec4e5c4a26c8545d03f6f7071bcf6e3dbbbc",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-gwq9-9ffj-mvrv"
+  },
+  "GHSA-h599-m3w5-9m7x": {
+    "retrieved_at": "2026-12-04T13:21:11.696854+00:00",
+    "sha256": "f0b058c54f7be6c6dcc4ed6841d5d2827013f4a876a09abc1b24857a57654ed4",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-h599-m3w5-9m7x"
+  },
+  "GHSA-h5m9-42h9-vcq6": {
+    "retrieved_at": "2026-12-04T13:21:11.656492+00:00",
+    "sha256": "f7fca995948c5b845c65b0ad9847b50266c47bf64865caa64712fcb25a11d21d",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-h5m9-42h9-vcq6"
+  },
+  "GHSA-h746-qpxh-ph7g": {
+    "retrieved_at": "2026-12-04T13:21:11.722889+00:00",
+    "sha256": "910429fe97582c4e187783eaf80138327986558093ec8db543387925c4aa923f",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-h746-qpxh-ph7g"
+  },
+  "GHSA-h7wh-q2qr-458c": {
+    "retrieved_at": "2026-12-04T13:23:52.082718+00:00",
+    "sha256": "d0d2d2da7768c294063d29d3c2cb96c8f41d695870e77874764a2aab5bd0d198",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-h7wh-q2qr-458c"
+  },
+  "GHSA-h9h9-2rmf-rvhp": {
+    "retrieved_at": "2026-12-04T13:21:11.722839+00:00",
+    "sha256": "3967f19cd8cc019050fb0e0a8a84339d618f959a4f700de600a9fa9282485066",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-h9h9-2rmf-rvhp"
+  },
+  "GHSA-hq9r-72jq-2pxp": {
+    "retrieved_at": "2026-12-04T13:21:11.963008+00:00",
+    "sha256": "6066cdc6fa2f45ebe0b2f91fa4a0e7dfef6252063775f31cdf9cc4c5a3dfacb5",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-hq9r-72jq-2pxp"
+  },
+  "GHSA-hqp2-7rr8-hf26": {
+    "retrieved_at": "2026-12-04T13:21:12.041199+00:00",
+    "sha256": "a475ecc17e8b0f7d38097c8b05911363eba13e6b249784abc1ccc2858b51e5c9",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-hqp2-7rr8-hf26"
+  },
+  "GHSA-j97h-3f8r-mrjr": {
+    "retrieved_at": "2026-12-04T13:21:11.954781+00:00",
+    "sha256": "cf247bb44af4e97c828248e92d0755abbc65a4cb5214e8948b6794e89143a679",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-j97h-3f8r-mrjr"
+  },
+  "GHSA-jc42-994r-vvwp": {
+    "retrieved_at": "2026-12-04T13:21:12.000057+00:00",
+    "sha256": "801803769b4d10accc9332e4db81ec51f4ed7f425ce234c69c201b2f33122c6f",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-jc42-994r-vvwp"
+  },
+  "GHSA-jjq7-m736-w977": {
+    "retrieved_at": "2026-12-04T13:21:11.982069+00:00",
+    "sha256": "4a2e0eff93af1600bc06b654dc296115e7de07e8b06f8a9c0dfb286865cb8a72",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-jjq7-m736-w977"
+  },
+  "GHSA-m27g-v28p-f9fx": {
+    "retrieved_at": "2026-12-04T13:21:12.024355+00:00",
+    "sha256": "3b67d8eae9bbbbddf1cbc9a517175934acd00ef7a6ff20fffd453dc98f304871",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-m27g-v28p-f9fx"
+  },
+  "GHSA-mqwm-5m85-gmcv": {
+    "retrieved_at": "2026-12-04T13:21:12.082374+00:00",
+    "sha256": "a369e85ee07f6e563b1123eabbb390121b73ef6617310601ec37e6e5afc86bb1",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-mqwm-5m85-gmcv"
+  },
+  "GHSA-mvxr-6m87-mv2q": {
+    "retrieved_at": "2026-12-04T13:23:52.030873+00:00",
+    "sha256": "2326ff4c5f99b53c9bfa993d5b1e2a96f1c57b696c39ad5dd5ad4c89860932cf",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-mvxr-6m87-mv2q"
+  },
+  "GHSA-p3jp-9v83-76w9": {
+    "retrieved_at": "2026-12-04T13:21:12.601184+00:00",
+    "sha256": "ea89fca2037371b474b129918f4607ae763687a2d7d54cf1d0b361c1fae61fd6",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-p3jp-9v83-76w9"
+  },
+  "GHSA-p83c-4wj9-p6w9": {
+    "retrieved_at": "2026-12-04T13:21:12.147725+00:00",
+    "sha256": "ad511840b8aab609cc57ddb21c2b139ef897856a03ac313b64e61b7626bd483a",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-p83c-4wj9-p6w9"
+  },
+  "GHSA-pmw7-2mfv-4592": {
+    "retrieved_at": "2026-12-04T13:21:12.173435+00:00",
+    "sha256": "64623c99695565d9ed90c43cc30f42cb1acba506c7639597ec7846c4dd8375bd",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-pmw7-2mfv-4592"
+  },
+  "GHSA-prhx-9q2h-ph2x": {
+    "retrieved_at": "2026-12-04T13:21:12.306108+00:00",
+    "sha256": "b26c1bd1c5cb1a3e8d73a3276ca1e246bba5f509de6f052d9fbd7002cc8eb2e5",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-prhx-9q2h-ph2x"
+  },
+  "GHSA-q6jf-24jf-m3cg": {
+    "retrieved_at": "2026-12-04T13:21:12.206734+00:00",
+    "sha256": "24f76dc0011157fc2661f188e112e4c17204ab5cb23573823d0d56666a1f9d66",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-q6jf-24jf-m3cg"
+  },
+  "GHSA-q8jq-xrf4-v5j8": {
+    "retrieved_at": "2026-12-04T13:21:12.278734+00:00",
+    "sha256": "d7a323ec664801f981c7e8cecb029eb908ea9a773cf67f406872a9efa0fed051",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-q8jq-xrf4-v5j8"
+  },
+  "GHSA-r9jg-fmfx-2gv6": {
+    "retrieved_at": "2026-12-04T13:21:12.243400+00:00",
+    "sha256": "c1f7158c5ea2739dd5db0af6f592303aab6d71233b10665de6c5798a584b63ab",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-r9jg-fmfx-2gv6"
+  },
+  "GHSA-rfq9-vxwf-vmg8": {
+    "retrieved_at": "2026-12-04T13:21:12.428797+00:00",
+    "sha256": "2bcb8047556af4fa52338b528ecc352c60425632fca7ca2fa9510b7c250f7efb",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-rfq9-vxwf-vmg8"
+  },
+  "GHSA-rj59-9f77-mvg5": {
+    "retrieved_at": "2026-12-04T13:21:12.481106+00:00",
+    "sha256": "14b24267b3a4081426173be2b9d87edf18943c153b37f71d4d8d6ef296e5ba01",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-rj59-9f77-mvg5"
+  },
+  "GHSA-rr8v-fxxf-c986": {
+    "retrieved_at": "2026-12-04T13:21:12.578951+00:00",
+    "sha256": "c60f8305a7fe867e64b46e262bd1300e2115bd7ba8b955620dc2aa7fd81307b8",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-rr8v-fxxf-c986"
+  },
+  "GHSA-rxjv-24xq-76wc": {
+    "retrieved_at": "2026-12-04T13:23:52.068791+00:00",
+    "sha256": "b410da6767b7a5fc09e3d899eb04bcbb87aac5a8025ca35add116fd9fbe9281e",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-rxjv-24xq-76wc"
+  },
+  "GHSA-v2g6-7r9j-v6px": {
+    "retrieved_at": "2026-12-04T13:21:12.505703+00:00",
+    "sha256": "33aa13bef2cb3302b6470749aee0cc8569b1aa9db44f495edb39bdcbf35b25ec",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-v2g6-7r9j-v6px"
+  },
+  "GHSA-v7c9-gjc9-fv7g": {
+    "retrieved_at": "2026-12-04T13:21:12.483093+00:00",
+    "sha256": "776e6af1f9adfd9f141af441cd81e8aa34f7d7ce912c46494e37dc5ccae130e4",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-v7c9-gjc9-fv7g"
+  },
+  "GHSA-v995-44v6-5fqm": {
+    "retrieved_at": "2026-12-04T13:21:12.492056+00:00",
+    "sha256": "539dce206e84a5467252ec66c5c1b76ab0c9443a226e022a19ec45f30c22947c",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-v995-44v6-5fqm"
+  },
+  "GHSA-vp2j-gqfm-r3cf": {
+    "retrieved_at": "2026-12-04T13:23:52.067526+00:00",
+    "sha256": "3f5903184d4cf4afae5e9e532fb8225a6bf4e9388d61d6809276e55ee62fe13f",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-vp2j-gqfm-r3cf"
+  },
+  "GHSA-w3w6-9m25-g88p": {
+    "retrieved_at": "2026-12-04T13:21:12.634292+00:00",
+    "sha256": "1da2711a200d63b402deded2c59f9fd2d8b94e53728b256559713daf4f33cb6a",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-w3w6-9m25-g88p"
+  },
+  "GHSA-w5x6-r6v9-m8mg": {
+    "retrieved_at": "2026-12-04T13:21:12.569202+00:00",
+    "sha256": "bea41c1993ace500ba068a4965abc55b950f7780cd6a974047de2988569b73d8",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-w5x6-r6v9-m8mg"
+  },
+  "GHSA-wg5q-m2ww-f3c9": {
+    "retrieved_at": "2026-12-04T13:21:12.657256+00:00",
+    "sha256": "d1b437a5028a35c6ec45561f1cc304019bbc494095f472a0be2fba8ea4d21632",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-wg5q-m2ww-f3c9"
+  },
+  "GHSA-x5pg-547h-6r2p": {
+    "retrieved_at": "2026-12-04T13:21:12.634024+00:00",
+    "sha256": "51d85ae0de1418c50eedf41c9a0b83b7012be5d499cfc349d0da7f7d41dd5a3e",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-x5pg-547h-6r2p"
+  },
+  "GHSA-x6w4-f264-3vvr": {
+    "retrieved_at": "2026-12-04T13:21:12.682599+00:00",
+    "sha256": "7d0ad01756a55c86e5ab6dbea203495471d8ba3d13e0fc74d84ba334fc881075",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-x6w4-f264-3vvr"
+  },
+  "GHSA-xp2r-69xx-wgx3": {
+    "retrieved_at": "2026-12-04T13:21:12.709786+00:00",
+    "sha256": "631854ae0a1b678b36d5edaac71c2690eb34a9967e8b6032d852ab875a8641a0",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-xp2r-69xx-wgx3"
+  },
+  "GHSA-xqw3-x93m-887x": {
+    "retrieved_at": "2026-12-04T13:21:12.833077+00:00",
+    "sha256": "612b9709cc882e38871372cf65b2eec875c9a0aa1a72f7200ca2e1ce086c3a18",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-xqw3-x93m-887x"
+  }
+}

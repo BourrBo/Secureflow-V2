@@ -1,0 +1,7 @@
+supabase_pg_meta_sf-p2-remediation-v2
+supabase_rest_sf-p2-remediation-v2
+supabase_inbucket_sf-p2-remediation-v2
+supabase_auth_sf-p2-remediation-v2
+supabase_kong_sf-p2-remediation-v2
+supabase_analytics_sf-p2-remediation-v2
+supabase_db_sf-p2-remediation-v2

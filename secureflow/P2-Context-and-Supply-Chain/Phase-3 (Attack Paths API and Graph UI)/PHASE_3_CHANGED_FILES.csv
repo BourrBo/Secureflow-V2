@@ -1,0 +1,77 @@
+path,change,phase_2_sha256,phase_3_sha256
+backend/p2/phase03/asset_filters.py,modified,9b16505b16c925263a92ba6e49208863d2bf925897b837f652fb905a8f9cba48,ece1c5e8f42255273890a1ef1941bb9fb2e13279158c5ac1937bdd717eafcfea
+backend/p2/phase03/context.py,modified,528bdbcc4cd89baecb49089ac761a2bcca0f84ce80b9073e21d750356d612a56,1323afdc823dd83d852badb95e55ba3faa46ec3bc6b14e8b997eaacd466a7403
+backend/p2/phase03/paths.py,modified,3e148b2f7720d0bea13b4dcdb6471e54871ca3a0c9678b2eb3e310a15fbb073c,a1241d203f7a7080ed72946cb915eda37a091903abbbb9359ea1af9565d7b47c
+backend/p2/phase03/references.py,added,,956b1aa35c6a398aff23c9ccaf0c7a1c08d91bea2ad0185e1001cd421c9cd92f
+backend/p2/phase03/routes.py,modified,208fd045d17a5aa06e271c5e4fefc459da6dfc3be85f7727f0697e0decfd8dc4,db400941e519f38387b7fa70ec0350c7e89a6624c502ad455ea3c89e53933589
+backend/p2/phase03/validation_source.py,modified,10651877dad84d4fbced094d24724ac86cf880209214f9ded8f36c366d6eb146,9990bb56c4a426fb5e59baf526fb3a3f0c2c7784e1357e7ebe5bcd153c7b9bcb
+secureflow/P2-Context-and-Supply-Chain/P2_INTEGRATION_MANIFEST.md,modified,f97c5633fe0a9cee70867d6ac43553e5a3a69ea4334c5fae5c43b21524eb5085,9e37df2ffe307e27a1f7e00eed6a23919e690e8c30320ec8a7d6919c708445c4
+secureflow/P2-Context-and-Supply-Chain/P2_PROGRESS.md,modified,8f133d6166364d72ebfd99954fbfaa630b897552018f0fb15cb01025ef57cf92,ce89d7e670836c3bc84f34b1d072461f33c25e9e4d6b86e20e89993b8f8e9b39
+secureflow/P2-Context-and-Supply-Chain/Phase-0 (Ground Truth and Safety Net)/PHASE_0_MASTER_FINDINGS_REGISTER.csv,modified,31f712ab6c4197817d888bf87681f13fc4e64d534a9d0807a8dd043820369ffc,7397e621dc46f0d1b5aac037e303e122c81742316fe2e868ea4c2be4deb70fcd
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/ContextGraph.tsx,modified,43d9c43b915bc1e4e897e5c27a46f497c182a19fbe0832d14ee2bb5deff34f3c,aa7a06a09ef2b7352da121881f568ac2c10f50e105e2953ec9037390a912c744
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_ACCEPTANCE_REPORT.md,added,,1c341737aa76e2dabaaf962a2e9b761e012d425cf20c675e90d94426b6c2e662
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_BASELINE_AUDIT.md,added,,ec5adc3a7fc688d1140b1c7614881c5db7787cb9b0ba786fd4927b0f822ac1c6
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_CHANGED_FILES.csv,added,,self-reference excluded
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_EVIDENCE/after-browser-disabled-native-no-entry.png,added,,decc1e12a2195531748f53982ba3490d2933b7d4f5f0b561f4b9503e15e5d5cc
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_EVIDENCE/after-browser-disabled-native-potential.png,added,,5ac444c510b2491bd91164ba03fe5cfdb389ea9bb051ba3fdd058d487548ae6c
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_EVIDENCE/after-browser-disabled.log,added,,53be40c8afe967b11f8a69cf69a9c787921f5dc284b4e7814c3da5a79d779a78
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_EVIDENCE/after-browser-disabled.png,added,,abff01da7ada22e48328b21d5ea7f81100e51fb1de7ba15667a03320fbc6c7f4
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_EVIDENCE/after-browser-enabled-native-potential.png,added,,7b7e67dbc49c990a3003ca464f61c26b20ab9e23e1602f6b6bf749a036e203ad
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_EVIDENCE/after-browser-enabled-partial.png,added,,cb19406225d9f4c4db31960d7a238ffe765a4cca5120d078d3d07a309a08e186
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_EVIDENCE/after-browser-enabled-table.png,added,,3e0f8f0a52e060f0475fb6fa16c0d469e9fcf2990cd34174e8befb253c830567
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_EVIDENCE/after-browser-enabled.log,added,,0bf7463d1dc96ceed4f36180ec29188f33d35185355a91d60dac770a51df5627
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_EVIDENCE/after-browser-enabled.png,added,,40a7a44a60ccd7443d9b178d9ea64cc0589a3ac2c26c540f7bb2573483feb86e
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_EVIDENCE/after-browser-exits.log,added,,60042f82e2ce41008fcd96677d8d74a506646097c702bb02582bb4a2dbed2996
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_EVIDENCE/after-combined.log,added,,c325ac7d3fea365d5dd823ff7be4e6d1257cec28ee91555d125521d9316ad086
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_EVIDENCE/archives-after.csv,added,,33d270719f4a3e4c0bec1dffe29bf795ad2602720db1f0696a7a128a1097a1c3
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_EVIDENCE/archives-before.csv,added,,33d270719f4a3e4c0bec1dffe29bf795ad2602720db1f0696a7a128a1097a1c3
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_EVIDENCE/baseline-inventory.json,added,,04eeec0a03d5c3a4e21c9fb76782daecb3a91582f7a01431e9a12b82a05e8612
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_EVIDENCE/baseline-reproduction.log,added,,d2957b658d7200759bf75d161f08af02d5219459768e308c4c657cb4952015c1
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_EVIDENCE/before-browser-disabled.log,added,,1ef1a6e69153eafd8855e739552889ed799b7ec9614d559c11da1ab0fdde65fb
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_EVIDENCE/before-browser-disabled.png,added,,ffeac67ad143c39d247a46d41d6f5299cbd5b2d6afa0d088cd885d0830eed1ee
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_EVIDENCE/before-browser-enabled.log,added,,dbe08b138d3dc2d3ea82c44e69d8e5e3176c3007940bdf80d0140eb32d59ddbd
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_EVIDENCE/before-browser-enabled.png,added,,a5251ba1bfdf0a8ef21f31554791ab308e2be54638e9fdc626cd3d7261091787
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_EVIDENCE/before-browser-exits.log,added,,60042f82e2ce41008fcd96677d8d74a506646097c702bb02582bb4a2dbed2996
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_EVIDENCE/before-combined.log,added,,d53eab91b5ffc826ca1b58f62139b6b10445aef0247df3ff1952943e1a2daa41
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_EVIDENCE/disposable-stack-identity.log,added,,65fba3a48d89451f0dc4ade618bd58cc41aff28715bc683daa7b29ccfa6982b2
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_EVIDENCE/frontend-builds.exit,added,,42e582fc33ede083e047b7256e1454092697074d94c72a3bb14cf1ae09fe2283
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_EVIDENCE/frontend-lint.log,added,,cb5e418e0df5313b0958a5f02d1b1970f5013daacdc3a0fa72497160efcc1041
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_EVIDENCE/frontend-quality.exit,added,,ebedd407ecab17ae9e1003e96fa69c623fbc971b9e4556c47e276a0130912d8d
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_EVIDENCE/frontend-types.exit,added,,13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_EVIDENCE/migrations-forward.log,added,,5a24b92bdc61a78d057386bbc05832318a195816a9f0afcd8c350623ecfbdb4a
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_EVIDENCE/native-source-comparison.log,added,,cca2921d0e892c961501153bdc82f1cfe0722f0212a1e713772db039bf64626c
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_EVIDENCE/phase2-recovery-replay.exit,added,,13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_EVIDENCE/phase2-recovery-replay.log,added,,979da9c7b4485f1da3f18ecff8d11a3bf95a650187e22c72f73845985fd1fe3d
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_EVIDENCE/phase3-workload.json,added,,14588ad99d446cada3c6b0ca0fc01797431ac094863a5e76e72685a1ce9f46f6
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_EVIDENCE/prepack-targeted.exit,added,,13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_EVIDENCE/prepack-targeted.log,added,,8156bc1da036fc278dc34adf990a29809e61845c4eb916b3fb1ea2bcf0706dd1
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_EVIDENCE/prettier-docs.log,added,,67e30e19ba97e03994e8c719501ad514a2bc20c29eda099234c2ecd60f169c66
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_EVIDENCE/prettier-graph.log,added,,f20510a9da4717c51c4cffee6d0dd88d6c9a723d0a83711d01216f5b48961283
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_EVIDENCE/proposed-changes.txt,added,,84a8ae63c87a73ae8753fdb31cef65fbcf7c21d7ebe989500afb079fb596e4f1
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_EVIDENCE/reconciliation.json,added,,47bf558396bffb8cb24439bf588013f21c5b6c07a8d7f9823773fb5389c9cb9d
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_EVIDENCE/recovery-fixture-stopped.log,added,,5582831c46ea9b3f8f378709b47df915afbc8d6055fe379b89e71e58eb17edd2
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_EVIDENCE/ruff-format.log,added,,a0e7ca5970c905ac0e198523545c46b5b203c6156b24335387b37a8f22aec16c
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_EVIDENCE/ruff.log,added,,163ab7734e8fee14a0b91424a5674c2039e0fe7fdda92cd3a46d2c5d96a14a9a
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_EVIDENCE/services-after.log,added,,11fb767f240efc9956fba58a973149e730f4b40488c02554abf74e55696171a0
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_EVIDENCE/services-before.log,added,,46ab753b5d9256ccbe6cf86c26ff339d25d0ffb652d07c676d95f1cfde0d6592
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_EVIDENCE_LADDER_VERIFICATION.md,added,,cce0a6f938554b40b5f19a8c00fc601d741b766ab3c15347473475cb2998d9a1
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_EVIDENCE_PANEL_VERIFICATION.md,added,,b0576b719f09281132c6cc86d5f063a286ac4c6513268cc00b16f01d943a1501
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_EXTERNAL_BLOCKERS.md,added,,8a8fd955a53b29feb94f966cb84991873824bd547132bb693b2551c9863c9ca4
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_FILTER_VERIFICATION.md,added,,2e3f89ec9492f516d0e4874dee53d73dfcb0f332eb29bc878c69319c301f0a1c
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_FINDINGS_RESOLUTION_MATRIX.md,added,,ec9104cd3e19dfb3e737883eebf0460cb459002602f9568894704c656b412609
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_GRAPH_API_VERIFICATION.md,added,,bccbb62c1a18a879fcb97dd2c3b4649b7e61a2ebc42bd108bf6d36216b216bf4
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_LAZY_EXPANSION_VERIFICATION.md,added,,6be1bb610f5cd2d246d03f69688624f7521a0befd12265abb465fd0ac16500be
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_ORIGINAL_VIEW_REGRESSION_REPORT.md,added,,2863962e098399d2b357569e78369e219cd4faec4445c7d7789823b8ef468646
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_PATH_INTEGRITY_REPORT.md,added,,cda69221251a3fdcfa604a8b0db30b49eb7ce7566beaafeaa0bf94d80cfcc421
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_PERFORMANCE_AND_LIMITS.md,added,,b3e23ce6a5d746a94e7e9bd54ac962b5d1c28b0776aa51af04fccb16620a78e2
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_REGRESSION_RESULTS.md,added,,6fcc288530911ad9602cb6f76a0a4cb2047b7dfc3d5f195ec98b258b9a83f195
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_RISK_AND_KEV_INTEGRATION.md,added,,6bd21cd71ce709990800eeeda8eca7ac9733843374d2aa1282bec22452cbe950
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_ROLLBACK_GUIDE.md,added,,602494f49a76f825f384d395ae07e532db0030ae845fa85b85876addb4759f74
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_SECURITY_REGRESSION_REPORT.md,added,,0e70e12e9d8781eff72c091a9488adcdb3ea573eef621a730ff3def188441478
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_SHARED_FILE_OWNERSHIP.md,added,,e1326352150bae25d7c336f2fd84c8e3aed1c9312bba15063e754ec50187fbfe
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_TENANT_ISOLATION_REPORT.md,added,,910b4965e65d457193dfb5809bedc3fe9c90598aef54bcc786235d5a66063ee1
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/PHASE_3_UI_AND_TABLE_FALLBACK_REPORT.md,added,,0390c9974f9cdd9b510d5302dda193b2b147d9175608343882568d793777209a
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/browser_phase3_checks.mjs,added,,c664ce9e0b0f38f254612bfb8f29931be8ac23f3d750b598193f681628ed1934
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/pending-native-attack-path-wording.patch,added,,7f5cabe7811dde241f5aa42261e72fdcd79c6790969901831ec162afe4199857
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/test_phase3_bounded_workload.py,added,,7dd28972ecc2199ac6db45db6bd1bc11240bfcf7d4374b15a961970316c107ee
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/test_phase3_graph_contract.py,added,,7f60d3db3c372eaceae19aac2ad2c30d2506907eee0cd79389258309f00dd7cc

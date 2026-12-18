@@ -1,0 +1,45 @@
+{
+  "before": {
+    "passed": 477,
+    "failure": 3,
+    "skipped": 2
+  },
+  "after": {
+    "passed": 490,
+    "failure": 3,
+    "skipped": 2
+  },
+  "retained_outcomes": 482,
+  "original_cases": 180,
+  "original_p2_cases": 152,
+  "phase0_current": 30,
+  "phase1_current": 49,
+  "phase2_current": 17,
+  "phase3_current": 18,
+  "phase4_current": 90,
+  "phase5_current": 30,
+  "p2_current": 266,
+  "new_passing_phase5_cases": [
+    "Phase-5 (Depsentry SCA Engine)/test_phase5_coverage.py::test_invalid_advisory_rows_cannot_match_or_claim_a_negative[entry0-1-0]",
+    "Phase-5 (Depsentry SCA Engine)/test_phase5_coverage.py::test_invalid_advisory_rows_cannot_match_or_claim_a_negative[entry1-4-0]",
+    "Phase-5 (Depsentry SCA Engine)/test_phase5_coverage.py::test_invalid_advisory_rows_cannot_match_or_claim_a_negative[entry2-1-0]",
+    "Phase-5 (Depsentry SCA Engine)/test_phase5_coverage.py::test_invalid_advisory_rows_cannot_match_or_claim_a_negative[entry3-1-0]",
+    "Phase-5 (Depsentry SCA Engine)/test_phase5_coverage.py::test_invalid_advisory_rows_cannot_match_or_claim_a_negative[entry4-0-1]",
+    "Phase-5 (Depsentry SCA Engine)/test_phase5_coverage.py::test_invalid_advisory_rows_cannot_match_or_claim_a_negative[entry5-0-1]",
+    "Phase-5 (Depsentry SCA Engine)/test_phase5_coverage.py::test_known_package_and_absent_packagedata_remain_distinct[Maven-fixture:one-pkg:maven/fixture/one]",
+    "Phase-5 (Depsentry SCA Engine)/test_phase5_coverage.py::test_known_package_and_absent_packagedata_remain_distinct[NuGet-Fixture.One-pkg:nuget/Fixture.One]",
+    "Phase-5 (Depsentry SCA Engine)/test_phase5_coverage.py::test_known_package_and_absent_packagedata_remain_distinct[Packagist-fixture/one-pkg:composer/fixture/one]",
+    "Phase-5 (Depsentry SCA Engine)/test_phase5_coverage.py::test_known_package_and_absent_packagedata_remain_distinct[RubyGems-fixture-one-pkg:gem/fixture-one]",
+    "Phase-5 (Depsentry SCA Engine)/test_phase5_coverage.py::test_legacy_coverage_uses_exact_package_prefix_without_near_name_matches",
+    "Phase-5 (Depsentry SCA Engine)/test_phase5_coverage.py::test_snapshot_rebuild_requires_approval_of_examined_bytes",
+    "Phase-5 (Depsentry SCA Engine)/test_phase5_coverage.py::test_withdrawn_records_and_cross_ecosystem_names_do_not_establish_coverage"
+  ],
+  "inherited_outcomes": {
+    "tests/test_binary_limits.py::TestIsolationLimits::test_child_gets_the_scaled_cap": "failure",
+    "tests/test_binary_limits.py::TestIsolationLimits::test_real_child_is_actually_memory_capped": "skipped",
+    "tests/test_binary_limits.py::test_large_apk_end_to_end": "skipped",
+    "tests/test_binary_scanners.py::TestUploadIntake::test_valid_apk_and_exe_saved_with_server_chosen_name": "failure",
+    "tests/test_code_context.py::test_symlink_escaping_scan_root_is_refused": "failure"
+  },
+  "maven_reference_cases_passing": 10
+}

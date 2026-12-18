@@ -1,0 +1,50 @@
+# SecureFlow -- CUSTOMER PACKAGE compose file.
+#
+#   docker load -i secureflow-backend.tar
+#   docker load -i secureflow-frontend.tar
+#   (fill backend/.env.docker and secureflow/.env.docker from the .example files)
+#   (put the license.json you were given next to this file)
+#   docker compose -f docker-compose.package.yml up -d
+#
+# Open http://localhost:3000   (API: http://localhost:8000/health)
+
+services:
+  backend:
+    image: secureflow-backend:protected
+    ports:
+      - "8000:8000"
+    env_file:
+      - ./backend/.env.docker
+    environment:
+      - PORT=8000
+    volumes:
+      # The signed license. Read-only; editing it invalidates the signature.
+      - ./license.json:/app/license.json:ro
+      - trivy-cache:/home/appuser/.cache/trivy
+      - scan-data:/app/tmp_scans
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+    restart: unless-stopped
+
+  frontend:
+    image: secureflow-frontend:latest
+    ports:
+      - "3000:3000"
+    env_file:
+      - ./secureflow/.env.docker
+    environment:
+      # Browser-side URL of the backend. If users open the app from another
+      # machine, set SECUREFLOW_API_URL=http://<server-ip>:8000 before `up`.
+      - VITE_API_URL=${SECUREFLOW_API_URL:-http://localhost:8000}
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  trivy-cache:
+  scan-data:

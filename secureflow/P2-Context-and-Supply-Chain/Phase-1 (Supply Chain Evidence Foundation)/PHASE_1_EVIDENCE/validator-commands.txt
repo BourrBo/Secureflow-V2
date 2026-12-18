@@ -1,0 +1,66 @@
+Fresh preferred validation command: python validate-formats.py <reviewed local CSAF schema JSON> <verified vexctl 0.4.4 executable> <scratch outputs>. The harness validates CSAF with jsonschema.validators.validator_for, then runs vexctl merge for all four local OpenVEX documents and reparses with the P2 importer. Native synthetic output is validated separately using validator_for on the official CycloneDX 1.7 schema. Both harness listings follow.
+"""Exercise the package's evidence format functions with synthetic products."""
+import hashlib
+import json
+import subprocess
+import sys
+from datetime import UTC, datetime
+from pathlib import Path
+
+from jsonschema import FormatChecker
+from jsonschema.validators import validator_for
+
+csaf_schema, vexctl, scratch = map(Path, sys.argv[1:])
+from p2.phase01.evidence import VexReview, csaf_vex, import_cyclonedx, openvex
+from p2.phase01.openvex_import import parse_openvex
+
+print("CSAF schema SHA-256 " + hashlib.sha256(csaf_schema.read_bytes()).hexdigest())
+print("vexctl SHA-256 " + hashlib.sha256(vexctl.read_bytes()).hexdigest())
+schema = json.loads(csaf_schema.read_bytes())
+validator = validator_for(schema)(schema, format_checker=FormatChecker())
+print("CSAF validator", type(validator).__name__)
+product = "pkg:npm/audit-package@1.0.0"
+scratch.mkdir(exist_ok=True)
+for version in ("1.5", "1.6"):
+    source = {"bomFormat": "CycloneDX", "specVersion": version, "version": 1,
+              "components": [{"type": "library", "name": "audit-package", "purl": product}]}
+    imported = import_cyclonedx(json.dumps(source).encode())
+    assert imported.bom == source
+    print(f"PASS strict CycloneDX {version} round-trip")
+
+for index, status in enumerate(("affected", "not_affected", "fixed", "under_investigation"), 1):
+    review = VexReview(product=product, vulnerability=f"CVE-2099-{index:04d}",
+                       status=status, rationale="Synthetic audit fixture.")
+    doc_id = f"urn:uuid:00000000-0000-4000-8000-{index:012d}"
+    when = datetime(2026, 12, 3, tzinfo=UTC)
+    csaf = csaf_vex(doc_id, "Synthetic Audit Publisher", "https://publisher.audit.example", when, review)
+    validator.validate(csaf)
+    exported = json.dumps(openvex(doc_id, "Synthetic Audit Author", when, 1, review)).encode()
+    path = scratch / f"{status}.openvex.json"
+    path.write_bytes(exported)
+    merged = subprocess.run([str(vexctl), "merge", str(path)], check=True, capture_output=True, timeout=15)
+    assert json.loads(merged.stdout)["statements"][0]["status"] == status
+    parse_openvex(exported, {product})
+    print(f"PASS CSAF schema and OpenVEX/vexctl round-trip for {status}")
+
+import hashlib, json, sys
+from pathlib import Path
+from jsonschema.validators import validator_for
+from referencing import Registry, Resource
+from services.sbom_service import build_cyclonedx_sbom, trivy_report_digest
+schema_path=Path(sys.argv[1])
+schema=json.loads(schema_path.read_bytes())
+assert schema["$id"]=="http://cyclonedx.org/schema/bom-1.7.schema.json"
+report={"Results":[{"Target":"package-lock.json","Type":"npm","Packages":[
+    {"ID":"root","Name":"example","Version":"1.0.0","DependsOn":["dep"],
+     "Identifier":{"PURL":"pkg:npm/example@1.0.0"}},
+    {"ID":"dep","Name":"example-dep","Version":"2.0.0","Identifier":{"PURL":"pkg:npm/example-dep@2.0.0"}}
+]}]}
+doc=build_cyclonedx_sbom(report,"Synthetic fixture",17,"sca",scan_id=21)
+assert doc["specVersion"]=="1.7"
+registry=Registry().with_resource(schema["$id"],Resource.from_contents(schema))
+validator_for(schema)(schema,registry=registry).validate(doc)
+assert len(doc["components"])==2 and doc["dependencies"]
+assert any(x["value"]==trivy_report_digest(report) for x in doc["metadata"]["properties"])
+print("CycloneDX 1.7 schema SHA-256",hashlib.sha256(schema_path.read_bytes()).hexdigest())
+print("PASS native CycloneDX 1.7 public schema, dependency references and shared input digest")

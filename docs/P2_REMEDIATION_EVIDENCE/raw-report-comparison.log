@@ -1,0 +1,3 @@
+Top-level keys: ['ArtifactID', 'ArtifactName', 'ArtifactType', 'CreatedAt', 'Metadata', 'ReportID', 'Results', 'SchemaVersion', 'Trivy']
+Different top-level fields: ['CreatedAt', 'ReportID']
+Result inventories and findings identical: True

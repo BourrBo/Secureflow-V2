@@ -1,0 +1,4 @@
+# Required by the existing PDF export regression tests.
+pymupdf==2.2
+pytest
+ruff

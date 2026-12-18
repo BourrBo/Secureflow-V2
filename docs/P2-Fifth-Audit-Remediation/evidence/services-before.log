@@ -1,0 +1,26 @@
+6e6c2b7ce668 supabase_studio_secureflow-p2-closure 0.0.0.0:54423->3000/tcp, [::]:54423->3000/tcp
+847e2a2ace32 supabase_pg_meta_secureflow-p2-closure 8080/tcp
+e1af710e8416 supabase_storage_secureflow-p2-closure 5000/tcp
+3e5e2fd21437 supabase_rest_secureflow-p2-closure 3000/tcp
+234d75b9853f supabase_realtime_secureflow-p2-closure 4000/tcp
+d6453630ebc9 supabase_inbucket_secureflow-p2-closure 1025/tcp, 1110/tcp, 0.0.0.0:54424->8025/tcp, [::]:54424->8025/tcp
+15bedf9b7675 supabase_auth_secureflow-p2-closure 9999/tcp
+c1a20a8a3175 supabase_kong_secureflow-p2-closure 8001/tcp, 8088/tcp, 8443-8444/tcp, 0.0.0.0:54421->8000/tcp, [::]:54421->8000/tcp
+2470b144eaa7 supabase_db_secureflow-p2-closure 0.0.0.0:54422->5432/tcp, [::]:54422->5432/tcp
+83655e373ffd supabase_studio_secureflow-p2-local 127.0.0.1:54323->3000/tcp
+40cc5f369220 supabase_pg_meta_secureflow-p2-local 8080/tcp
+4c624e80f9d1 supabase_storage_secureflow-p2-local 5000/tcp
+611c03fc9572 supabase_rest_secureflow-p2-local 3000/tcp
+5145733a2879 supabase_realtime_secureflow-p2-local 4000/tcp
+522611b08fa4 supabase_inbucket_secureflow-p2-local 1025/tcp, 1110/tcp, 127.0.0.1:54324->8025/tcp
+0b8212930aab supabase_auth_secureflow-p2-local 9999/tcp
+a2639188605a supabase_kong_secureflow-p2-local 8001/tcp, 8088/tcp, 8443-8444/tcp, 127.0.0.1:54321->8000/tcp
+fbfaefa8dcf9 supabase_db_secureflow-p2-local 127.0.0.1:54322->5432/tcp
+4475b91c4bcd dlp-p2-platform-postgres-test 127.0.0.1:55434->5432/tcp
+65756997cc6d dlp-p03-postgres 127.0.0.1:55432->5432/tcp
+5173/ 000 exit=7
+8000/health 000 exit=7
+54321/auth/v1/health 200 exit=0
+54323/ 200 exit=0
+54421/auth/v1/health 200 exit=0
+54423/ 200 exit=0

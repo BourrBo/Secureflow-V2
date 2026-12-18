@@ -1,0 +1,5 @@
+# Semantic revision equivalence
+
+Revisions are compared within the same authorized provenance and advisory ID. Package selectors use scoped coordinates. Version lists and duplicate parsed intervals are sets. MAL merges compatible parsed intervals within each package/version scheme before comparing revisions. Depsentry preserves distinct stored range observations and its per-catalog admission semantics. Only parsed selectors are used for order-insensitive equality. Range event streams pass the existing OSV boundary validator and retain the meaning of their event actions and release ordering. Unknown metadata carries gaps. Free text, aliases and unrelated metadata do not establish ownership or confirmation.
+
+An eligible controlling withdrawal outranks active evidence at the same controlling revision. A true active tie fails a Depsentry rebuild or produces a conflicting record and partial signal scope. Rejected newer MAL revisions leave earlier eligible provenance intact. Duplicate policy applies within one approved source. Multi-publisher operational precedence remains owner-gated.

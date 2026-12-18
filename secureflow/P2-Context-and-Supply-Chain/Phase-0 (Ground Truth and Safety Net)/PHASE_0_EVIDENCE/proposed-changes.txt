@@ -1,0 +1,8 @@
+Phase 0 change plan, December 4, 2026
+Recovery point: recovery-before.zip alongside this file. Compare baseline-comparison.csv before applying changes.
+Confirmed P2-owned Python format paths: planned-format-paths.txt (26, equal AST).
+Functional scope: only Phase 0 characterization and contract checks. No production behavior change.
+Phase 0 test_characterization.py, test_contracts.py, contracts/p2-v1.ts, fixtures/scanner-canaries.json, fixtures/graph-node-v1.json, requirements-quality.txt.
+P2_PROGRESS.md and P2_INTEGRATION_MANIFEST.md: append current traceability; retain previous text.
+Phase 0: add all 15 requested PHASE_0_* documents, including proposed/actual file register, and selected scrubbed PHASE_0_EVIDENCE receipts.
+Shared tooling and any phase after 0: findings and proposals only. No files removed.

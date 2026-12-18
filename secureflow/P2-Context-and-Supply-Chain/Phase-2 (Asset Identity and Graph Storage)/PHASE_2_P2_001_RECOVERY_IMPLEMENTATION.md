@@ -1,0 +1,9 @@
+# P2-001 safe-forward recovery
+
+**Implementation.** [restore_empty_graph.sql](recovery/restore_empty_graph.sql) restores a trusted graph-only PostgreSQL data dump into empty graph tables on an explicitly named isolated `p2_graph_recovery_*` clone. The [rehearsal harness](recovery/rehearse_graph_recovery.py) creates and seeds the approved synthetic source and clone, replays schema and verifies the result.
+
+The historical 001 creates `graph_snapshots`, `graph_nodes`, `graph_edges`, three lookup indexes and owner-read RLS grants/policies. It creates no graph function or trigger. Snapshot FKs require the exact Phase 1 SBOM scope, nodes reference their snapshot, and edges reference both scoped nodes. The 002 increment attaches restrictive live-scope policies to these three tables and two Phase 1 tables. 003 expands the node kind check. Phase 1 additions own native scope protection, holds and publication.
+
+Recovery keeps the applied migration order. Apply the complete historical forward chain on a clean compatible clone, retain the same parent identities and native/P2 evidence, and import only the three graph data sections in dependency order. The procedure verifies the destination name and migrated RLS and client grants, requires application-root support, locks the graph tables and refuses a populated target. It restores inside one transaction with normal FK and trigger checks, then compares counts to the operator's backup receipt. Failure rolls back the entire copy.
+
+Dropping foundational graph tables or sweeping the P2 schema would omit history and risk affecting dependent live-scope and Phase 1 protection. The safe-forward procedure keeps the source intact. If recovery cannot be shown compatible, retain the backup and ask the database owner to plan an exact clone and cutover. [Operator runbook](PHASE_2_ROLLBACK_AND_RECOVERY_GUIDE.md)

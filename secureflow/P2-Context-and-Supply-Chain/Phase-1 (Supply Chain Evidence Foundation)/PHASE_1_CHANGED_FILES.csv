@@ -1,0 +1,52 @@
+path,change,before_sha256,after_sha256
+backend/p2/phase01/capture.py,MODIFIED,3a1cd7476d5ecfc2691a23e1f5fdd3eae90d26d0780221dc364aac224d5e94a6,4e5e73560f59813aed8f4dcb58b128aa43472559b62a74a782fc94e83fa72341
+backend/p2/phase01/container_evidence.py,ADDED,,5779d5fbc10d98ad580a1ee8a454c9930950960c51a98645c1256e876d7556d4
+backend/p2/phase01/evidence.py,MODIFIED,87568db3a7e3a7821ccc0c8d71f64d5ba7ce51f956f4fba5f4b84b85fcd4c6b2,7d2453c3f869360960ce9e1f9f20c0de3c57f902e907a9cb7144678ae0acc0c0
+secureflow/P2-Context-and-Supply-Chain/P2_INTEGRATION_MANIFEST.md,MODIFIED,d06b9bb8c7bcdb8cf04ec150346130e772eda1032ff79e3f24dbe7666bdf1061,e36d0277ab4cf3b589ddbf51712556682a3e23b31ae05085935dc5c9cd7d2d1f
+secureflow/P2-Context-and-Supply-Chain/P2_PROGRESS.md,MODIFIED,bf4a0d3e7f60dd15737173df099bceb3b7282e4b413618af82ee18cf5e23772e,7c6576d7975734d558337a03fcb3e114a44f165f27145981bd319c0adf80df8c
+secureflow/P2-Context-and-Supply-Chain/Phase-0 (Ground Truth and Safety Net)/PHASE_0_MASTER_FINDINGS_REGISTER.csv,MODIFIED,546bb25d75042c650c3c0c17c3cb1a1b04e6c8e9fcc0600dd3d8ab6024696b22,da77992a923e9f83a068e6c939476c302ffc00707b27b6b7bb6fba7124c1bcc6
+secureflow/P2-Context-and-Supply-Chain/Phase-1 (Supply Chain Evidence Foundation)/PHASE_1_ACCEPTANCE_REPORT.md,ADDED,,76f29611616cda340f9267afa361dee99bae9f50a6437406df5cce21b29949f2
+secureflow/P2-Context-and-Supply-Chain/Phase-1 (Supply Chain Evidence Foundation)/PHASE_1_BASELINE_AUDIT.md,ADDED,,ddd8050d86e27fe5868b8607d0937ba1c5d3845c8583b7f47d3d1baad172e243
+secureflow/P2-Context-and-Supply-Chain/Phase-1 (Supply Chain Evidence Foundation)/PHASE_1_CHANGED_FILES.csv,ADDED,,self-reference excluded
+secureflow/P2-Context-and-Supply-Chain/Phase-1 (Supply Chain Evidence Foundation)/PHASE_1_CONTAINER_DIGEST_IMPLEMENTATION.md,ADDED,,c2a021cabd3a3ce8a36e4315f509bd1568397948b75cfd969c034509fe1dd5ed
+secureflow/P2-Context-and-Supply-Chain/Phase-1 (Supply Chain Evidence Foundation)/PHASE_1_DIGEST_VALIDATION_REPORT.md,ADDED,,4ef506a79e4b336c8321aad9be2738c8d63cc668325cb72f12b70015f8cfe7f6
+secureflow/P2-Context-and-Supply-Chain/Phase-1 (Supply Chain Evidence Foundation)/PHASE_1_EVIDENCE/archives-after.csv,ADDED,,73d8703f8c571e56feb8617b0a24058fb83da0b4ea0a56e439237809237745f6
+secureflow/P2-Context-and-Supply-Chain/Phase-1 (Supply Chain Evidence Foundation)/PHASE_1_EVIDENCE/archives-before.csv,ADDED,,73d8703f8c571e56feb8617b0a24058fb83da0b4ea0a56e439237809237745f6
+secureflow/P2-Context-and-Supply-Chain/Phase-1 (Supply Chain Evidence Foundation)/PHASE_1_EVIDENCE/authorization-catalog.log,ADDED,,e1e75e1eddddb3b03a0dd2aba3467600f56c3ddcaf8562f2747d1e7277735e33
+secureflow/P2-Context-and-Supply-Chain/Phase-1 (Supply Chain Evidence Foundation)/PHASE_1_EVIDENCE/baseline-reproduction.log,ADDED,,ec48708af704d7161a19f52d5c32225c6f21a7b81e80d6be1d817ddd325241c8
+secureflow/P2-Context-and-Supply-Chain/Phase-1 (Supply Chain Evidence Foundation)/PHASE_1_EVIDENCE/before-combined.log,ADDED,,b3e67c7885ddffdddfe6cf8d9a731c5747b84141534cb96339517067ae464031
+secureflow/P2-Context-and-Supply-Chain/Phase-1 (Supply Chain Evidence Foundation)/PHASE_1_EVIDENCE/browser-disabled.log,ADDED,,1ef1a6e69153eafd8855e739552889ed799b7ec9614d559c11da1ab0fdde65fb
+secureflow/P2-Context-and-Supply-Chain/Phase-1 (Supply Chain Evidence Foundation)/PHASE_1_EVIDENCE/browser-enabled.log,ADDED,,dbe08b138d3dc2d3ea82c44e69d8e5e3176c3007940bdf80d0140eb32d59ddbd
+secureflow/P2-Context-and-Supply-Chain/Phase-1 (Supply Chain Evidence Foundation)/PHASE_1_EVIDENCE/browser-exits.log,ADDED,,2e8a4e057f3a3f191d3bedf5666d3289c74bd19d457ad1a57686bf57f9609bea
+secureflow/P2-Context-and-Supply-Chain/Phase-1 (Supply Chain Evidence Foundation)/PHASE_1_EVIDENCE/final-combined.log,ADDED,,69c5c8d6130ec6c47a1482e3149aebcf30a787e45e87e13d5a7e7cc230425b87
+secureflow/P2-Context-and-Supply-Chain/Phase-1 (Supply Chain Evidence Foundation)/PHASE_1_EVIDENCE/frontend-lint.log,ADDED,,c0ba3016a702a6e777a3565a937419165a4c54dc6828501b75598c6063dd7755
+secureflow/P2-Context-and-Supply-Chain/Phase-1 (Supply Chain Evidence Foundation)/PHASE_1_EVIDENCE/frontend.exit,ADDED,,660cc146fb1ddd58d463959a330bff43461eef9c1ecaf7a1abe37b1fb5464f39
+secureflow/P2-Context-and-Supply-Chain/Phase-1 (Supply Chain Evidence Foundation)/PHASE_1_EVIDENCE/live-registry-final.log,ADDED,,46b539fea2b27321ced3cb9078a6ddc6eec92e344b4e93539c70d2123f325cfc
+secureflow/P2-Context-and-Supply-Chain/Phase-1 (Supply Chain Evidence Foundation)/PHASE_1_EVIDENCE/migration-native-drill.log,ADDED,,ff0e559d090fdbb2b779568a45a1137dae676401b641246917c0e0920902042f
+secureflow/P2-Context-and-Supply-Chain/Phase-1 (Supply Chain Evidence Foundation)/PHASE_1_EVIDENCE/migrations-forward.log,ADDED,,5a24b92bdc61a78d057386bbc05832318a195816a9f0afcd8c350623ecfbdb4a
+secureflow/P2-Context-and-Supply-Chain/Phase-1 (Supply Chain Evidence Foundation)/PHASE_1_EVIDENCE/pending-shared-route.patch,ADDED,,5490da4e3bc5a50cb7e556742435d51dced9efe4332e6d5c38d6edb570f0ce05
+secureflow/P2-Context-and-Supply-Chain/Phase-1 (Supply Chain Evidence Foundation)/PHASE_1_EVIDENCE/prettier-phase1.log,ADDED,,f20510a9da4717c51c4cffee6d0dd88d6c9a723d0a83711d01216f5b48961283
+secureflow/P2-Context-and-Supply-Chain/Phase-1 (Supply Chain Evidence Foundation)/PHASE_1_EVIDENCE/proposed-changes.txt,ADDED,,7783eeef667ac8144fa573bb2104df30e37bfcd7c20b6f43726e9c305a5f6f5d
+secureflow/P2-Context-and-Supply-Chain/Phase-1 (Supply Chain Evidence Foundation)/PHASE_1_EVIDENCE/reconciliation.json,ADDED,,360ddc63e192c364b6edabe5ec53f017b31d825ca7ab66e909ab6d677169b17e
+secureflow/P2-Context-and-Supply-Chain/Phase-1 (Supply Chain Evidence Foundation)/PHASE_1_EVIDENCE/registry-image.txt,ADDED,,816d6d6a52d5f99f1074828ba86a0ddd03b17850b1c49949ed24e4292860b46f
+secureflow/P2-Context-and-Supply-Chain/Phase-1 (Supply Chain Evidence Foundation)/PHASE_1_EVIDENCE/registry-test-plan.txt,ADDED,,8b20f9987cbc7838416ea1cd579ae736a4a5f514a2c20e02f64ac7f95cecc000
+secureflow/P2-Context-and-Supply-Chain/Phase-1 (Supply Chain Evidence Foundation)/PHASE_1_EVIDENCE/ruff-format.log,ADDED,,be817f55f8791a85b532500ba27aa39c829c3a8b15717d1374e7f6f5a0a1ff08
+secureflow/P2-Context-and-Supply-Chain/Phase-1 (Supply Chain Evidence Foundation)/PHASE_1_EVIDENCE/ruff.log,ADDED,,163ab7734e8fee14a0b91424a5674c2039e0fe7fdda92cd3a46d2c5d96a14a9a
+secureflow/P2-Context-and-Supply-Chain/Phase-1 (Supply Chain Evidence Foundation)/PHASE_1_EVIDENCE/services-after.log,ADDED,,b6acdf24e4e23bd5e81b425a591b68a06b01401f8fae611fa351389c5abfb283
+secureflow/P2-Context-and-Supply-Chain/Phase-1 (Supply Chain Evidence Foundation)/PHASE_1_EVIDENCE/services-before.log,ADDED,,b2216506652f8c6d436c0fdda168ed0d27a5441656ddcf363f2e68d2dc5e2966
+secureflow/P2-Context-and-Supply-Chain/Phase-1 (Supply Chain Evidence Foundation)/PHASE_1_EVIDENCE/trivy-version.log,ADDED,,d7ff21c46e4b3b0d01e73fcbd2c0c74c62da5c6ae6b0747dc186f02f1357ffb2
+secureflow/P2-Context-and-Supply-Chain/Phase-1 (Supply Chain Evidence Foundation)/PHASE_1_EVIDENCE/validator-commands.txt,ADDED,,b97a02741bf178b90a8266bf6bb6c89a33ab1a8b249f7e7b893480c44df65c8b
+secureflow/P2-Context-and-Supply-Chain/Phase-1 (Supply Chain Evidence Foundation)/PHASE_1_EVIDENCE/validator-native.log,ADDED,,fbdd7107b08eff94a04578656b1d864635ebb5aeea4ef7eaaef6d926f5520eb7
+secureflow/P2-Context-and-Supply-Chain/Phase-1 (Supply Chain Evidence Foundation)/PHASE_1_EVIDENCE/validator.log,ADDED,,e2872959a9e71f78e857cf32fbecfee0964be114e08e2d4544aa03c8c767ab91
+secureflow/P2-Context-and-Supply-Chain/Phase-1 (Supply Chain Evidence Foundation)/PHASE_1_EXTERNAL_BLOCKERS.md,ADDED,,623e8a31784f639c96ddf0541f428337d21987dd701f2eb3f00d944101b88f83
+secureflow/P2-Context-and-Supply-Chain/Phase-1 (Supply Chain Evidence Foundation)/PHASE_1_FINDINGS_RESOLUTION_MATRIX.md,ADDED,,2d89823caa4ad85c1043c635557e4295066913bd4a24d2c7cb4eb069c6149061
+secureflow/P2-Context-and-Supply-Chain/Phase-1 (Supply Chain Evidence Foundation)/PHASE_1_PUBLIC_VALIDATOR_RESULTS.md,ADDED,,cf0504d9268b35718eb3842e65c48f393946f99bffb93bf17284d42c250f3147
+secureflow/P2-Context-and-Supply-Chain/Phase-1 (Supply Chain Evidence Foundation)/PHASE_1_REGISTRY_TEST_EVIDENCE.md,ADDED,,9b477ce2ce627e31553a57b9192bb3093ab01b2ef2a0ca416c54e808273d7f79
+secureflow/P2-Context-and-Supply-Chain/Phase-1 (Supply Chain Evidence Foundation)/PHASE_1_REGRESSION_RESULTS.md,ADDED,,f3e2ee6bcde43be7485714f8851c8c91726c7526df387088f64c210de5c1d061
+secureflow/P2-Context-and-Supply-Chain/Phase-1 (Supply Chain Evidence Foundation)/PHASE_1_ROLLBACK_GUIDE.md,ADDED,,8672aa3047b39697e1d192946ea200329b0fea61143ed21d7efd61be257b99cb
+secureflow/P2-Context-and-Supply-Chain/Phase-1 (Supply Chain Evidence Foundation)/PHASE_1_S06_OWNER_DECISION_PROPOSAL.md,ADDED,,a06a90853550fd4e362e4e244b9cab6117e3f4f5c5fc0367462efb3462368a11
+secureflow/P2-Context-and-Supply-Chain/Phase-1 (Supply Chain Evidence Foundation)/PHASE_1_SBOM_VERIFICATION.md,ADDED,,33dee80cffcfafa4cbad31990b3ab4289db983d94394e459782e4c35b9e14e2f
+secureflow/P2-Context-and-Supply-Chain/Phase-1 (Supply Chain Evidence Foundation)/PHASE_1_SECURITY_REGRESSION_REPORT.md,ADDED,,c7b7e15e5ffac4c8ccf3cc2e1c5b66c83acfa0241f3944d4121db536afc1e219
+secureflow/P2-Context-and-Supply-Chain/Phase-1 (Supply Chain Evidence Foundation)/PHASE_1_SHARED_ROUTE_OWNERSHIP.md,ADDED,,05e2396bd58c98841e53455394cbaf970e87253777f15b9db4b564d09aeb692a
+secureflow/P2-Context-and-Supply-Chain/Phase-1 (Supply Chain Evidence Foundation)/PHASE_1_VEX_AND_PROVENANCE_VERIFICATION.md,ADDED,,cbb36295e7af6be3b47fd02cc97eed513038d041484eb6e68394839f6c19dd44
+secureflow/P2-Context-and-Supply-Chain/Phase-1 (Supply Chain Evidence Foundation)/test_container_evidence.py,ADDED,,1e84df0548392bf420e18fbb9d213cc55bf2b6400c60c34d0bd9d3e2b3a44591

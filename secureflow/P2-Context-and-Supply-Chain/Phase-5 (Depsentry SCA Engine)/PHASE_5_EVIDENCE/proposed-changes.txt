@@ -1,0 +1,1 @@
+P2 Phase 5 proposed scope: demonstrated comparator, index or API coverage defects only; frozen public and synthetic corpus, licensed-oracle verification, offline tests and reports; master register and P2 traceability. Preserve shared wiring, snapshot approval settings, previous pending patches and Trivy defaults.

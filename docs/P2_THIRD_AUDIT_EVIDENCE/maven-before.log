@@ -1,0 +1,2 @@
+Skipped ranges: 0
+{'matches': [], 'scanned': 1, 'unsupported': 0, 'unsupported_version_inputs': 0, 'truncated': False, 'unsupported_range_records': 0, 'coverage_state': 'supported_scope', 'limitations': ['The snapshot covers explicit affected releases and supported OSV release intervals. Unassessed coverage does not establish safety. Trivy remains the default.']}

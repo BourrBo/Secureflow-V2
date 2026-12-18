@@ -1,0 +1,2 @@
+# P2-only verification tool tested against the existing backend lint rules.
+ruff==0.17.6

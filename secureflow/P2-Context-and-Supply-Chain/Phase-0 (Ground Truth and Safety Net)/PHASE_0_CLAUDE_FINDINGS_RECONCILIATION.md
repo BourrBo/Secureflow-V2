@@ -1,0 +1,12 @@
+# Cross-audit reconciliation
+
+The [master findings register](PHASE_0_MASTER_FINDINGS_REGISTER.csv) maps **26** distinct issues from the three-page follow-up to requirements, owners, pre-change code references, evidence and acceptance criteria. The two roadmaps establish scope. The audits describe the evidence and checkout each reviewer examined.
+
+- **Confirmed implementation gaps.** The main container route does not request resolved digests for tag-only scans. Its generic handler turns malformed digest validation into HTTP 500. Foundational P2 graph recovery lacks a dedicated down file. Typosquat, slopsquat and abandonment have reviewed-input consumers and need authoritative producers. The native and P2 evidence histories remain separate, and production organization assignment remains open.
+- **Confirmed evidence or quality gaps.** Actual deployed DDL and hosted CI are unavailable. Shared Ruff is unpinned. Local full-project Prettier, ESLint and Ruff findings are reproduced. Phase 0 pins the P2 Ruff tool and handles applicable P2 executable/contract formatting. Historical evidence stays in place.
+- **Claims narrowed or disproved.** Runtime P2 reads V2 persisted score and KEV. Environment filtering has an approved runtime consumer, with live inputs still due. Non-Go scanners have passive, and where supported approved-receipt, consumers. Native Attack Paths exists and passed authenticated disabled-mode smoke. The original product screenshot comparison remains open.
+- **Verification distinction.** Depsentry has both frozen and labeled comparison evidence. Snapshot digest/age/old-index rules replayed with synthetic input. Both browser modes reran. Prior independent OpenVEX/CSAF validator and graph workload results have traceable receipts. This Phase 0 run does not supply production load, publisher or feed acceptance.
+- **P1 migration numbering.** The P1-001 and P1-006 sources and their matching deployment ledger are absent from the supplied integrated tree. Their specific rollback assertions remain unverified here and belong to P1.
+- **Acceptance terminology.** The fourth audit's 13/13 refers to v4's defined local scope. Older matrices contain separate local, partial and integration entries. This checkpoint establishes Phase 0 only and registers the newly confirmed route and recovery gaps for later review. Full roadmap acceptance remains 0/14, production controls 0/6, and no release verdict is upgraded.
+
+[Requirements traceability](../P2_INTEGRATION_MANIFEST.md) · [External owners](PHASE_0_EXTERNAL_BLOCKERS.md)

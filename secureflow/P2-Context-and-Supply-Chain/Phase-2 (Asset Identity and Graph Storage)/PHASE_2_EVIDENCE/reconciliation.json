@@ -1,0 +1,41 @@
+{
+  "before": {
+    "passed": 420,
+    "failure": 3,
+    "skipped": 2
+  },
+  "after": {
+    "passed": 432,
+    "failure": 3,
+    "skipped": 2
+  },
+  "retained_outcomes": 425,
+  "original_cases": 180,
+  "original_p2_cases": 152,
+  "phase0_current": 30,
+  "phase1_current": 49,
+  "phase2_current": 17,
+  "p2_current": 208,
+  "new_passing_phase2_cases": [
+    "Phase-2 (Asset Identity and Graph Storage)/test_phase2_graph_integrity.py::test_canonical_inputs_separate_otherwise_similar_assets[endpoint_id-left5-right5]",
+    "Phase-2 (Asset Identity and Graph Storage)/test_phase2_graph_integrity.py::test_canonical_inputs_separate_otherwise_similar_assets[endpoint_id-left6-right6]",
+    "Phase-2 (Asset Identity and Graph Storage)/test_phase2_graph_integrity.py::test_canonical_inputs_separate_otherwise_similar_assets[image_id-left4-right4]",
+    "Phase-2 (Asset Identity and Graph Storage)/test_phase2_graph_integrity.py::test_canonical_inputs_separate_otherwise_similar_assets[infrastructure_id-left7-right7]",
+    "Phase-2 (Asset Identity and Graph Storage)/test_phase2_graph_integrity.py::test_canonical_inputs_separate_otherwise_similar_assets[package_id-left0-right0]",
+    "Phase-2 (Asset Identity and Graph Storage)/test_phase2_graph_integrity.py::test_canonical_inputs_separate_otherwise_similar_assets[package_id-left1-right1]",
+    "Phase-2 (Asset Identity and Graph Storage)/test_phase2_graph_integrity.py::test_canonical_inputs_separate_otherwise_similar_assets[package_id-left8-right8]",
+    "Phase-2 (Asset Identity and Graph Storage)/test_phase2_graph_integrity.py::test_canonical_inputs_separate_otherwise_similar_assets[repository_id-left2-right2]",
+    "Phase-2 (Asset Identity and Graph Storage)/test_phase2_graph_integrity.py::test_canonical_inputs_separate_otherwise_similar_assets[repository_id-left3-right3]",
+    "Phase-2 (Asset Identity and Graph Storage)/test_phase2_graph_integrity.py::test_local_phase2_graph_rebuild_checks_scope_and_live_parent",
+    "Phase-2 (Asset Identity and Graph Storage)/test_phase2_graph_integrity.py::test_projection_bounds_and_duplicate_or_orphan_reconciliation",
+    "Phase-2 (Asset Identity and Graph Storage)/test_phase2_graph_integrity.py::test_unavailable_scanner_inventory_remains_partial"
+  ],
+  "inherited_outcomes": {
+    "tests/test_binary_limits.py::TestIsolationLimits::test_child_gets_the_scaled_cap": "failure",
+    "tests/test_binary_limits.py::TestIsolationLimits::test_real_child_is_actually_memory_capped": "skipped",
+    "tests/test_binary_limits.py::test_large_apk_end_to_end": "skipped",
+    "tests/test_binary_scanners.py::TestUploadIntake::test_valid_apk_and_exe_saved_with_server_chosen_name": "failure",
+    "tests/test_code_context.py::test_symlink_escaping_scan_root_is_refused": "failure"
+  },
+  "maven_reference_cases_passing": 10
+}

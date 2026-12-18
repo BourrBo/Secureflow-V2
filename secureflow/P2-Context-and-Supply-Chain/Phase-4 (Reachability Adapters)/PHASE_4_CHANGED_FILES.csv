@@ -1,0 +1,73 @@
+path,change,phase_3_sha256,phase_4_sha256
+backend/p2/phase04/assessment.py,modified,0cfca3495b586ab30fab078a9e58246a62f7e321531ba3bfdf2bea0175aa2b4c,35bdcacf2af594e23d5f73fed3485f3c3ef056c9672992e694df71e61ba72b06
+backend/p2/phase04/native_evidence.py,modified,41c901de8945ec16b4360ad68a42d29d213986553d174b758de8ce8925ff271b,e3455e17e103facb0d6a1c2c4c89bb337703638873f5b14dfc7a252ea8bac90a
+backend/p2/phase04/osv_artifacts.py,modified,72c297a169ac22a1b4dd3f95a5dc2ad021620d0e7ef209a2d5a35f4f53a42d46,aec512f0aacd8fe833da11ac5019ebef21d66578f121302aeefa743a85651476
+backend/p2/phase04/receipts.py,modified,a194380a17ff7cac9b04198e4902f22d4d05787ffde5f45d755f151386017005,f0af84dccceec2c0fce2df4da22b43bd19e0be29dae20f46fe6837d2cf736c83
+backend/p2/phase04/routes.py,modified,a9c9f89d673a455d4c37c066cf737c4251cb2142e8e0a6cc1b1d6ff7f25b88f4,f702e9088448c6041d07908260031f0a11302770d9ad0257af463c50f4147914
+backend/p2/phase04/store.py,modified,34bbac083168f0a6d30508f9993d1cd4c7fe4af70369cbbe8083ca48d46ddcd6,ad0edf36d907897ca74bfa2d94cca9cd094fd44b3d0515499af3978536253663
+secureflow/P2-Context-and-Supply-Chain/P2_INTEGRATION_MANIFEST.md,modified,9e37df2ffe307e27a1f7e00eed6a23919e690e8c30320ec8a7d6919c708445c4,5d9cca3c14d948aae23b7cb93d3fac301b4f9bdda56d814f09169b7c6c91ee66
+secureflow/P2-Context-and-Supply-Chain/P2_PROGRESS.md,modified,ce89d7e670836c3bc84f34b1d072461f33c25e9e4d6b86e20e89993b8f8e9b39,19bf5f7c8db6e6d31beed9e9026a0c97cff443b1e97d03f471d9c67cca46149a
+secureflow/P2-Context-and-Supply-Chain/Phase-0 (Ground Truth and Safety Net)/PHASE_0_MASTER_FINDINGS_REGISTER.csv,modified,7397e621dc46f0d1b5aac037e303e122c81742316fe2e868ea4c2be4deb70fcd,3103d688b42f42e3b4c49346cc13469e151720b64fe0a68368a90303151f173e
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/ContextGraph.tsx,modified,aa7a06a09ef2b7352da121881f568ac2c10f50e105e2953ec9037390a912c744,ae776c4bb5b77315a214a0082b4840cfa2d07353f80299f85e41a31459ca0190
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_ACCEPTANCE_REPORT.md,added,,30a6242c6042f9c1cc94174e765104aa6556f086c1da96489ffe6fbb7f8d5d73
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_API_AND_UI_VERIFICATION.md,added,,d97221ac26dcb8ba67fabc677efa0eeae267b9e506c4e6c0319d589fa308b6ad
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_BASELINE_AUDIT.md,added,,10fee58cdcabd2915e4401cfe324d0ce336bddc2e3935d9353e42553b616dc92
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_CHANGED_FILES.csv,added,,self-reference excluded
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_CONTAINER_REACHABILITY_REPORT.md,added,,08b021b20f34c6aab9e30ab449e4b10653bc298db7fc7f1ff31efb1800df2af3
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_CONTRACT_AND_SHARED_FILE_OWNERSHIP.md,added,,7990222e609775af31ee07471cd6194040f7b59ae4605567313f6fac8aeca148
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_DAST_REACHABILITY_REPORT.md,added,,081d373b92615a0d2dd7a4daa579cd7a1b96d8f8d25e8814e60c33df2ad79f8d
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_EVIDENCE/after-combined.log,added,,665c351da46faa32895ad2450d9f1ced781d2459cda0a250cc66a96318496c89
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_EVIDENCE/archives-after.csv,added,,fd1d93dac3e5aa71ec7035414db7275158fcf00e19317e5be3f85638f7303566
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_EVIDENCE/archives-before.csv,added,,fd1d93dac3e5aa71ec7035414db7275158fcf00e19317e5be3f85638f7303566
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_EVIDENCE/baseline-inventory.json,added,,71d656bd4fcc158cb499397985767519ad6e1995621d66d47716c925af46f195
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_EVIDENCE/baseline-reproduction.log,added,,5a243a22f5920e28c3718abd70401da18e958b782cd1ed87860a47b82d9ec9e3
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_EVIDENCE/before-combined.log,added,,0336a31628a0a456a5e68a89f6d47c287e3b430235e61cfec62470678ad2a590
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_EVIDENCE/browser-disabled.log,added,,1ef1a6e69153eafd8855e739552889ed799b7ec9614d559c11da1ab0fdde65fb
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_EVIDENCE/browser-disabled.png,added,,94a6a0008269ca8d4504e3fe10d6d8713ee666c162f4151123bfe26f580c0b73
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_EVIDENCE/browser-enabled-reachability.png,added,,6528671eff94f84f4957d9905378350cdfcfe7f24dcd51d3de6a75fdb0bb6056
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_EVIDENCE/browser-enabled.log,added,,f915aa5e9e024fcfc0c4c079d359a40e54296996318920c64609513805c530d9
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_EVIDENCE/browser-enabled.png,added,,6d394bae187001afac02abf904401b3b5968e45a4950961b3e06650407d6f867
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_EVIDENCE/browser-exits.log,added,,60042f82e2ce41008fcd96677d8d74a506646097c702bb02582bb4a2dbed2996
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_EVIDENCE/disposable-stack-identity.log,added,,ae7c4b671b8b09bacfba35279e43750752aef6fe4aaa81e76aca9ea25ce51d02
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_EVIDENCE/frontend-builds.exit,added,,42e582fc33ede083e047b7256e1454092697074d94c72a3bb14cf1ae09fe2283
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_EVIDENCE/frontend-lint.log,added,,99f87e2c90954ec2784ff910059764ae2a4af2a73fdef12ab6ecc30cec9f1577
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_EVIDENCE/frontend-quality.exit,added,,883692f57829c483de472e6ab11dda39387f0ef2f70c45ff630ab946e0f0f498
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_EVIDENCE/frontend-types.log,added,,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_EVIDENCE/migrations-forward.log,added,,5a24b92bdc61a78d057386bbc05832318a195816a9f0afcd8c350623ecfbdb4a
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_EVIDENCE/osv-cli-version-help.log,added,,525bf6c9bc1844343e920a22c605d2c397c61cbbdcd06a26bfe7e2be92394a7a
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_EVIDENCE/phase2-recovery-replay.exit,added,,13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_EVIDENCE/phase2-recovery-replay.log,added,,1f99215a04c807d7cae1d22cafe0ae5071bd96bd7e9fabe9c55654c4e665385d
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_EVIDENCE/phase4-targeted.exit,added,,13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_EVIDENCE/phase4-targeted.log,added,,700909bd6ccb7784338704331b116bed734865aa993ce96030b8d6fb505ff05b
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_EVIDENCE/prettier-browser.log,added,,f20510a9da4717c51c4cffee6d0dd88d6c9a723d0a83711d01216f5b48961283
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_EVIDENCE/prettier-docs.log,added,,5e1b42fbf00c1ebc2c37257786db0213adcfb8cffa87187dddbe974c7f131a1e
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_EVIDENCE/prettier-ui.log,added,,f20510a9da4717c51c4cffee6d0dd88d6c9a723d0a83711d01216f5b48961283
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_EVIDENCE/proposed-changes.txt,added,,095cd4aa298e880428e823f2032b56625946f847292848d2e701d4b5fbdf6888
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_EVIDENCE/reconciliation.json,added,,219cbc40601d25c2997a41e6f81c2f329320de4e1cac3b657b6ced673a824151
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_EVIDENCE/recovery-fixture-stopped.log,added,,ed39fc38c42859ffd1631435d954ad3a0974c817e41ed34ae55411750a6bd606
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_EVIDENCE/ruff-format.log,added,,aacb44c2ffc25a35a6fc70e78f77c50a5470a52cc3e43428e11d00077f040389
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_EVIDENCE/ruff.log,added,,163ab7734e8fee14a0b91424a5674c2039e0fe7fdda92cd3a46d2c5d96a14a9a
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_EVIDENCE/services-after.log,added,,3f4ca484f26cbd3143115e10f176bee362af31b61cd52195b7aa0340a65f4931
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_EVIDENCE/services-before.log,added,,dcad967d20b8b1330fc1e1b1585455cc8ba9aa9cee8d1f678fc938b777d6736b
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_EXTERNAL_BLOCKERS.md,added,,5814c06b893e9541b34e5c7cdd314688f51a163b0ead8a94a01c5f8226a10d13
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_FINDINGS_RESOLUTION_MATRIX.md,added,,580b44e08f117ef8a1bb1b6e64f7908ed2864510200aa696bf0ff303debc0bf4
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_GRAPH_AND_RISK_INTEGRATION.md,added,,a262dafc21cfa933e41736cf05ee9cceda10a28170bbb974059fbbc51329e50b
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_IAC_REACHABILITY_REPORT.md,added,,7216727ab8ba3f028416c10ef458ad1afd1e371ad3a43c83524276a8b1678f15
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_OSV_SCANNER_VERIFICATION.md,added,,f4b5c90959cce47abc4c2d24a2bf2aba00a466d662e70146f93e5c68b4417ec9
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_RECEIPT_SECURITY_REPORT.md,added,,4aef4fe369707cd2e9ab42474c6346a5672c2005fc12021224591e6cf1db6221
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_REGRESSION_RESULTS.md,added,,5d48d48e48c684853754b21690c9254c332c6ac04506a7d71a95c764de45d795
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_ROLLBACK_GUIDE.md,added,,9bb44c831cee538edb4d5a2710cc1381bba5256041cc7b202087f596049f813d
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_SANDBOX_INTEGRATION_BOUNDARY.md,added,,f4a0d07b35e857d813f7d9a0f78454402f2e82805f5b83598b22d3c397dc0327
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_SAST_REACHABILITY_REPORT.md,added,,8a600ec0c8c31913429dacc754a45dcbc830f4492ca2944d9a7fb810323af3be
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_SCANNER_LANGUAGE_SUPPORT_MATRIX.md,added,,b5b57ab10df1b361bb5fc5ca82bd6901972320b9be1e69544400db36c82bafa8
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_SCA_REACHABILITY_REPORT.md,added,,4e801954e64ce4539b1821504ba49fd52cf3a4bb97a4dafc7024dee8e56145a8
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_SECRETS_CONTEXT_REPORT.md,added,,e80aad12f4d4b0f48d959185ae6ec4cff2c59b193ff2c41d48468442b7c7bd86
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_SECURITY_REGRESSION_REPORT.md,added,,69eb18f437fb0fcfbd873da9762263ecc3796fb1b4db2ad9b8725963bd2f9742
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_TENANT_ISOLATION_REPORT.md,added,,98b0568f28e2a114230914e2104adbe1e2cb0fa704a4b3f30cf796a133d9c943
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/PHASE_4_TRUSTED_PRODUCER_VERIFICATION.md,added,,0b7dc8620e12ff96bf5bd664b36df47723ec905998161c714f725a4f6f3dd182
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/README.md,modified,4b34cfb47ebd09a05a18b7387b625a522d582f2a70085ae147b4f644dbcc02fa,b42373790d0de5aab931c7e6e3437116a994b5d0e1930e557abdce69e5493f7f
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/ReachabilityEvidence.tsx,added,,d5122de9634f9b288ce4ebacfd9a3fca53a8b4f473ccaa40451ab9207ab59914
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/browser_phase4_checks.mjs,added,,8527e3c5877a382c8136c4bfddb6cd5e5799e3976405c7214a9ef948aee53c69
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/pending-shared-finding-detail.patch,added,,f7c833130ad94ebcb0ecce9cd076a57e3976f3d1cad810680c8a46816fc78f0c
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/test_finding_context.py,modified,3f456d3267549afbdf332eb4106566d90043abd1a4afe8759d3695543e686f2c,c0294b11d1c8faf59ad8e418c448214d22f0e6804072b0e46767413cf56c26ba
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/test_phase4_receipt_integrity.py,added,,5039d868ee6b60d1d2d686166d66e1e75ab0d9a89a9ea6eafecd66c5b8acd9c9

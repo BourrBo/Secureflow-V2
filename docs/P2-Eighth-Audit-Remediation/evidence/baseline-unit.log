@@ -1,0 +1,170 @@
+..................................................FF.FF                  [100%]
+================================== FAILURES ===================================
+_______________ test_depsentry_tied_range_union_representation ________________
+
+tmp_path = WindowsPath('C:/secureflow-main/.secureflow-v8-verification/baseline-unit-tmp/test_depsentry_tied_range_unio0')
+
+    def test_depsentry_tied_range_union_representation(tmp_path):
+        grouped=row("UNION",selector("range-widget",ranges=[band("1.0.0","4.0.0")]))
+        divided=row("UNION",selector("range-widget",ranges=[
+            band("1.0.0","2.0.0"),band("2.0.0","4.0.0")]))
+        unrelated=row("SIBLING",selector("other-widget",["2.0.0"]))
+        expected={(f"pkg:nuget/range-widget@{n}.0.0","UNION") for n in range(1,4)}
+        expected.add(("pkg:nuget/other-widget@2.0.0","SIBLING"))
+        queries=[f"pkg:nuget/range-widget@{n}.0.0" for n in range(5)]+["pkg:nuget/other-widget@2.0.0"]
+        for pos, order in enumerate(itertools.permutations((grouped,divided,unrelated))):
+            path=tmp_path/f"{pos}.sqlite"
+>           dep.index_advisories(path,list(order))
+
+..\..\..\..\SecureFlow-V2-P2-Eighth-Independent-Audit\evidence\test_eighth.py:291: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+p2\phase05\depsentry.py:132: in index_advisories
+    skipped_ranges = _write_index(staged, records, native_ranges)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+path = WindowsPath('C:/secureflow-main/.secureflow-v8-verification/baseline-unit-tmp/test_depsentry_tied_range_unio0/tmprdisf2t6/advisories.sqlite')
+records = [Advisory(id='UNION', source='https://osv.dev/vulnerability/UNION', modified=datetime.datetime(2026, 3, 5, 12, 0, tzin...osystem': 'NuGet', 'name': 'other-widget'}, 'versions': ['2.0.0'], 'ranges': []}], withdrawn=None, superseded_by=None)]
+native_ranges = True
+
+    def _write_index(path: Path, records: list[Advisory], native_ranges: bool) -> int:
+        skipped_by_package: Counter[str] = Counter()
+        invalid_by_package: Counter[str] = Counter()
+        revisions: dict[str, list[Advisory]] = {}
+        for record in records:
+            if record.source != f"https://osv.dev/vulnerability/{record.id}":
+                raise ValueError("The advisory source must identify the indexed record")
+            revisions.setdefault(record.id, []).append(record)
+        current: dict[str, tuple[Advisory, _Selectors | None]] = {}
+        for identifier, candidates in revisions.items():
+            if len(candidates) == 1:
+                current[identifier] = candidates[0], None
+                continue
+            usable, rejected = [], []
+            for row in candidates:
+                selectors = _selectors(row, native_ranges)
+                (usable if selectors.usable(row) else rejected).append((row, selectors))
+            pool = usable or rejected
+            latest = max(row.modified for row, _ in pool)
+            contenders = [
+                (row, selectors) for row, selectors in pool if row.modified == latest
+            ]
+            selected, index = next(
+                ((row, selectors) for row, selectors in contenders if row.withdrawn),
+                contenders[0],
+            )
+            if any(
+                (row.withdrawn, row.superseded_by, selectors)
+                != (selected.withdrawn, selected.superseded_by, index)
+                for row, selectors in contenders
+                if bool(row.withdrawn) == bool(selected.withdrawn)
+            ):
+>               raise ValueError(f"Conflicting revisions for {identifier}")
+E               ValueError: Conflicting revisions for UNION
+
+p2\phase05\depsentry.py:169: ValueError
+_______________ test_depsentry_submicrosecond_revision_ordering _______________
+
+tmp_path = WindowsPath('C:/secureflow-main/.secureflow-v8-verification/baseline-unit-tmp/test_depsentry_submicrosecond_0')
+
+    def test_depsentry_submicrosecond_revision_ordering(tmp_path):
+        early=row("PRECISE",selector("clock-widget",["1.0.0"]),modified="2026-03-05T12:00:00.1234561Z")
+        late=row("PRECISE",selector("clock-widget",["2.0.0"]),modified="2026-03-05T12:00:00.1234562Z")
+        for pos, order in enumerate(((early,late),(late,early))):
+            path=tmp_path/f"{pos}.sqlite"
+>           dep.index_advisories(path,list(order))
+
+..\..\..\..\SecureFlow-V2-P2-Eighth-Independent-Audit\evidence\test_eighth.py:300: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+p2\phase05\depsentry.py:132: in index_advisories
+    skipped_ranges = _write_index(staged, records, native_ranges)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+path = WindowsPath('C:/secureflow-main/.secureflow-v8-verification/baseline-unit-tmp/test_depsentry_submicrosecond_0/tmpqwvoc6_1/advisories.sqlite')
+records = [Advisory(id='PRECISE', source='https://osv.dev/vulnerability/PRECISE', modified=datetime.datetime(2026, 3, 5, 12, 0, ...osystem': 'NuGet', 'name': 'clock-widget'}, 'versions': ['2.0.0'], 'ranges': []}], withdrawn=None, superseded_by=None)]
+native_ranges = True
+
+    def _write_index(path: Path, records: list[Advisory], native_ranges: bool) -> int:
+        skipped_by_package: Counter[str] = Counter()
+        invalid_by_package: Counter[str] = Counter()
+        revisions: dict[str, list[Advisory]] = {}
+        for record in records:
+            if record.source != f"https://osv.dev/vulnerability/{record.id}":
+                raise ValueError("The advisory source must identify the indexed record")
+            revisions.setdefault(record.id, []).append(record)
+        current: dict[str, tuple[Advisory, _Selectors | None]] = {}
+        for identifier, candidates in revisions.items():
+            if len(candidates) == 1:
+                current[identifier] = candidates[0], None
+                continue
+            usable, rejected = [], []
+            for row in candidates:
+                selectors = _selectors(row, native_ranges)
+                (usable if selectors.usable(row) else rejected).append((row, selectors))
+            pool = usable or rejected
+            latest = max(row.modified for row, _ in pool)
+            contenders = [
+                (row, selectors) for row, selectors in pool if row.modified == latest
+            ]
+            selected, index = next(
+                ((row, selectors) for row, selectors in contenders if row.withdrawn),
+                contenders[0],
+            )
+            if any(
+                (row.withdrawn, row.superseded_by, selectors)
+                != (selected.withdrawn, selected.superseded_by, index)
+                for row, selectors in contenders
+                if bool(row.withdrawn) == bool(selected.withdrawn)
+            ):
+>               raise ValueError(f"Conflicting revisions for {identifier}")
+E               ValueError: Conflicting revisions for PRECISE
+
+p2\phase05\depsentry.py:169: ValueError
+____ test_legacy_approved_nuget_request_is_case_independent[legacy.widget] ____
+
+spelling = 'legacy.widget'
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x0000023D8D1A6150>
+
+    @pytest.mark.parametrize("spelling", ["Legacy.Widget","legacy.widget"])
+    def test_legacy_approved_nuget_request_is_case_independent(spelling, monkeypatch):
+        path=Path(os.environ["EIGHTH_LEGACY_SNAPSHOT"])
+        doc=audited_document(monkeypatch,bom(component(spelling,f"pkg:nuget/{spelling}@1.2.0","1.2.0")))
+        approved(monkeypatch,path)
+        observed=dep_route.compare(1,2,doc.digest,"synthetic-subject")
+>       assert {match["advisory_id"] for match in observed["matches"]}=={"LEGACY-RANGE","LEGACY-EXACT"}
+E       AssertionError: assert set() == {'LEGACY-EXAC...LEGACY-RANGE'}
+E         
+E         Extra items in the right set:
+E         'LEGACY-RANGE'
+E         'LEGACY-EXACT'
+E         Use -v to get more diff
+
+..\..\..\..\SecureFlow-V2-P2-Eighth-Independent-Audit\evidence\test_eighth.py:311: AssertionError
+_________ test_mal_exact_nuget_versions_follow_registry_normalization _________
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x0000023D8D1C2120>
+tmp_path = WindowsPath('C:/secureflow-main/.secureflow-v8-verification/baseline-unit-tmp/test_mal_exact_nuget_versions_0')
+
+    def test_mal_exact_nuget_versions_follow_registry_normalization(monkeypatch,tmp_path):
+        target="pkg:nuget/eighth-widget@1.2.3"
+        sibling="pkg:nuget/sibling-widget@2.0.0"
+        doc=audited_document(monkeypatch,bom(component("eighth-widget",target,"1.2.3"),component("sibling-widget",sibling,"2.0.0")))
+        now=datetime.now(UTC)-timedelta(minutes=5)
+        sign_feed(monkeypatch,tmp_path/"mal.json","P2_OSV_MALICIOUS_SNAPSHOT","osv_malicious",
+                  [mal(selector("eighth-widget",["1.2.3.0"]),selector("sibling-widget",["2.0.0"]),when=now)])
+        observed=sig_route.signals(1,2,doc.digest,"synthetic-subject")
+>       assert {signal["product"] for signal in observed["signals"]}=={target,sibling}
+E       AssertionError: assert {'pkg:nuget/s...widget@2.0.0'} == {'pkg:nuget/e...widget@2.0.0'}
+E         
+E         Extra items in the right set:
+E         'pkg:nuget/eighth-widget@1.2.3'
+E         Use -v to get more diff
+
+..\..\..\..\SecureFlow-V2-P2-Eighth-Independent-Audit\evidence\test_eighth.py:323: AssertionError
+=========================== short test summary info ===========================
+FAILED ..\..\..\..\SecureFlow-V2-P2-Eighth-Independent-Audit\evidence\test_eighth.py::test_depsentry_tied_range_union_representation
+FAILED ..\..\..\..\SecureFlow-V2-P2-Eighth-Independent-Audit\evidence\test_eighth.py::test_depsentry_submicrosecond_revision_ordering
+FAILED ..\..\..\..\SecureFlow-V2-P2-Eighth-Independent-Audit\evidence\test_eighth.py::test_legacy_approved_nuget_request_is_case_independent[legacy.widget]
+FAILED ..\..\..\..\SecureFlow-V2-P2-Eighth-Independent-Audit\evidence\test_eighth.py::test_mal_exact_nuget_versions_follow_registry_normalization
+4 failed, 51 passed in 2.52s

@@ -1,0 +1,9 @@
+# Canonical advisory package identity
+
+OSV ecosystem and package name establish the supported advisory coordinate. When present, its unversioned PURL must describe that same coordinate without qualifiers or a subpath. Contradictions preserve sanitized coverage and suppress authoritative attribution to either plausible package. Depsentry can retain other valid entries. The MAL consumer keeps malformed revisions ineligible and can retain earlier independently eligible evidence.
+
+CycloneDX PURL supplies the versioned registry identity. The resolver validates namespace and registry naming rules. Qualified names, applicable group fields, an explicitly asserted CycloneDX name identity, and a name supplied alongside a separate release are checked for agreement. The existing import contract allows a bare unqualified display label beside a versioned PURL. Metadata roots and nested children are walked, and identity-free structural application wrappers count as containers. Evidence remains stored as submitted.
+
+The contract distinguishes missing PURL, missing version, invalid, unsupported and conflicting inputs. PURL-only identity is sufficient when its package and release are usable. No ecosystem is inferred from a bare component name. A declared component release can fill a missing PURL version if the package coordinate is otherwise unambiguous. Maven group IDs, npm scopes and Composer vendor namespaces remain part of identity. NuGet and Composer compare package names case-insensitively, and PyPI applies normalized name separators. Depsentry remains limited to Maven, NuGet, RubyGems and Packagist. The signal resolver also handles npm and PyPI.
+
+[OSV schema](https://ossf.github.io/osv-schema/) · [CycloneDX 1.6](https://cyclonedx.org/docs/1.6/json/) · [Package URL types](https://www.packageurl.org/docs/purl/purl-types)

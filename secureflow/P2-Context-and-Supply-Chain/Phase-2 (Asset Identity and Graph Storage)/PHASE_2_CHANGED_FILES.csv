@@ -1,0 +1,48 @@
+path,change,phase_1_sha256,phase_2_sha256
+secureflow/P2-Context-and-Supply-Chain/P2_INTEGRATION_MANIFEST.md,modified,e36d0277ab4cf3b589ddbf51712556682a3e23b31ae05085935dc5c9cd7d2d1f,f97c5633fe0a9cee70867d6ac43553e5a3a69ea4334c5fae5c43b21524eb5085
+secureflow/P2-Context-and-Supply-Chain/P2_PROGRESS.md,modified,7c6576d7975734d558337a03fcb3e114a44f165f27145981bd319c0adf80df8c,8f133d6166364d72ebfd99954fbfaa630b897552018f0fb15cb01025ef57cf92
+secureflow/P2-Context-and-Supply-Chain/Phase-0 (Ground Truth and Safety Net)/PHASE_0_MASTER_FINDINGS_REGISTER.csv,modified,da77992a923e9f83a068e6c939476c302ffc00707b27b6b7bb6fba7124c1bcc6,31f712ab6c4197817d888bf87681f13fc4e64d534a9d0807a8dd043820369ffc
+secureflow/P2-Context-and-Supply-Chain/Phase-2 (Asset Identity and Graph Storage)/PHASE_2_ACCEPTANCE_REPORT.md,added,,6c9a69a44c30114cee96fddcb738438109ce130546dc7f11931144c530ff52ca
+secureflow/P2-Context-and-Supply-Chain/Phase-2 (Asset Identity and Graph Storage)/PHASE_2_BASELINE_AUDIT.md,added,,ebb2ce2ad694e352a4f83c08c4feaba419d570f398a3a8e17afafcffa64f376e
+secureflow/P2-Context-and-Supply-Chain/Phase-2 (Asset Identity and Graph Storage)/PHASE_2_CANONICAL_ASSET_IDENTITY.md,added,,2233eae19dd34b73ec62be01ee84c3f0524396cd3716127af4ac3aad3b1b8713
+secureflow/P2-Context-and-Supply-Chain/Phase-2 (Asset Identity and Graph Storage)/PHASE_2_CHANGED_FILES.csv,added,,self-reference excluded
+secureflow/P2-Context-and-Supply-Chain/Phase-2 (Asset Identity and Graph Storage)/PHASE_2_EVIDENCE/after-combined.log,added,,b2aa01a53241a6d417ccb3ae992ac95b3b592baf7423f18697123887add1fd49
+secureflow/P2-Context-and-Supply-Chain/Phase-2 (Asset Identity and Graph Storage)/PHASE_2_EVIDENCE/archives-after.csv,added,,ed6d45bf868f65212075a904a9d0aa2dfe6720cb1445764574f9ea5459d9522c
+secureflow/P2-Context-and-Supply-Chain/Phase-2 (Asset Identity and Graph Storage)/PHASE_2_EVIDENCE/archives-before.csv,added,,ed6d45bf868f65212075a904a9d0aa2dfe6720cb1445764574f9ea5459d9522c
+secureflow/P2-Context-and-Supply-Chain/Phase-2 (Asset Identity and Graph Storage)/PHASE_2_EVIDENCE/baseline-inventory.json,added,,6d9ddf98aa81b57e498d34ceed70b85b4901d36214a8e126f880b357be154052
+secureflow/P2-Context-and-Supply-Chain/Phase-2 (Asset Identity and Graph Storage)/PHASE_2_EVIDENCE/before-combined.log,added,,67ac2a1c59284fe057563290f4847fcf58f9f17024ca0f82b8aeb40245ab94dc
+secureflow/P2-Context-and-Supply-Chain/Phase-2 (Asset Identity and Graph Storage)/PHASE_2_EVIDENCE/browser-disabled.log,added,,1ef1a6e69153eafd8855e739552889ed799b7ec9614d559c11da1ab0fdde65fb
+secureflow/P2-Context-and-Supply-Chain/Phase-2 (Asset Identity and Graph Storage)/PHASE_2_EVIDENCE/browser-enabled.log,added,,dbe08b138d3dc2d3ea82c44e69d8e5e3176c3007940bdf80d0140eb32d59ddbd
+secureflow/P2-Context-and-Supply-Chain/Phase-2 (Asset Identity and Graph Storage)/PHASE_2_EVIDENCE/browser-exits.log,added,,60042f82e2ce41008fcd96677d8d74a506646097c702bb02582bb4a2dbed2996
+secureflow/P2-Context-and-Supply-Chain/Phase-2 (Asset Identity and Graph Storage)/PHASE_2_EVIDENCE/disposable-stack-identity.log,added,,d2c5925674abbfce9c5f3105cdd5990f38b9dce354e28ab2bd91b87d10063933
+secureflow/P2-Context-and-Supply-Chain/Phase-2 (Asset Identity and Graph Storage)/PHASE_2_EVIDENCE/eslint-graph.log,added,,2a20540b7a8767a6f8b0f356f425eff81ed95226ee55680f26f0929ab8dbb620
+secureflow/P2-Context-and-Supply-Chain/Phase-2 (Asset Identity and Graph Storage)/PHASE_2_EVIDENCE/frontend-lint.log,added,,c5262a66dc0748332e3cbba06fe20d31f5654bf94e64bbb28e502c9e152acb3e
+secureflow/P2-Context-and-Supply-Chain/Phase-2 (Asset Identity and Graph Storage)/PHASE_2_EVIDENCE/frontend.exit,added,,660cc146fb1ddd58d463959a330bff43461eef9c1ecaf7a1abe37b1fb5464f39
+secureflow/P2-Context-and-Supply-Chain/Phase-2 (Asset Identity and Graph Storage)/PHASE_2_EVIDENCE/graph-recovery.log,added,,e4890f92813c69f6a49f0a717da3c4dd68c0229793929888db12a0b2d72c5aa7
+secureflow/P2-Context-and-Supply-Chain/Phase-2 (Asset Identity and Graph Storage)/PHASE_2_EVIDENCE/migrations-forward.log,added,,5a24b92bdc61a78d057386bbc05832318a195816a9f0afcd8c350623ecfbdb4a
+secureflow/P2-Context-and-Supply-Chain/Phase-2 (Asset Identity and Graph Storage)/PHASE_2_EVIDENCE/phase1-formats-replay.log,added,,b87be888967903aaa74e66011528655f0dfbef3b2ea7f8351d3b386fd01d6954
+secureflow/P2-Context-and-Supply-Chain/Phase-2 (Asset Identity and Graph Storage)/PHASE_2_EVIDENCE/prettier-phase2.log,added,,6719882005b17a567bc338e48923e3b215bd6c40789c260befc70439753b55ad
+secureflow/P2-Context-and-Supply-Chain/Phase-2 (Asset Identity and Graph Storage)/PHASE_2_EVIDENCE/proposed-changes.txt,added,,4e30e3dc391e05f0f463df635d51a3d65b16927e8c1d71d1a34f1eff8b2db6af
+secureflow/P2-Context-and-Supply-Chain/Phase-2 (Asset Identity and Graph Storage)/PHASE_2_EVIDENCE/reconciliation.json,added,,510d31fec5d2c35187f62c51e7cda9f2ca199ffdd0d95d74745ec21822a4fa8f
+secureflow/P2-Context-and-Supply-Chain/Phase-2 (Asset Identity and Graph Storage)/PHASE_2_EVIDENCE/ruff-format.log,added,,5dff8ce220292dc2b2638eb977e732f6af01115ce91e8369d4c3f477399d3b42
+secureflow/P2-Context-and-Supply-Chain/Phase-2 (Asset Identity and Graph Storage)/PHASE_2_EVIDENCE/ruff.log,added,,163ab7734e8fee14a0b91424a5674c2039e0fe7fdda92cd3a46d2c5d96a14a9a
+secureflow/P2-Context-and-Supply-Chain/Phase-2 (Asset Identity and Graph Storage)/PHASE_2_EVIDENCE/services-after.log,added,,3492d1c6a182b19e423af31a01504e544846e2e8a3dec19b26d1985b8f941fe5
+secureflow/P2-Context-and-Supply-Chain/Phase-2 (Asset Identity and Graph Storage)/PHASE_2_EVIDENCE/services-before.log,added,,3492d1c6a182b19e423af31a01504e544846e2e8a3dec19b26d1985b8f941fe5
+secureflow/P2-Context-and-Supply-Chain/Phase-2 (Asset Identity and Graph Storage)/PHASE_2_EVIDENCE/trivy-version.log,added,,d7ff21c46e4b3b0d01e73fcbd2c0c74c62da5c6ae6b0747dc186f02f1357ffb2
+secureflow/P2-Context-and-Supply-Chain/Phase-2 (Asset Identity and Graph Storage)/PHASE_2_EXTERNAL_BLOCKERS.md,added,,a409321b429f5399d91320a88a0a32184f6e45df5c57f7952158f22f25f2c44f
+secureflow/P2-Context-and-Supply-Chain/Phase-2 (Asset Identity and Graph Storage)/PHASE_2_FINDINGS_RESOLUTION_MATRIX.md,added,,c754b18bf6a0c4931fccc841ad9657b5d3418abc83016e3094b52279ea405396
+secureflow/P2-Context-and-Supply-Chain/Phase-2 (Asset Identity and Graph Storage)/PHASE_2_GRAPH_LIMITS_AND_CONCURRENCY.md,added,,a323465a669abdfa85f106115bee310ba0d31411c2fc6f607f41f7f55f8e04a7
+secureflow/P2-Context-and-Supply-Chain/Phase-2 (Asset Identity and Graph Storage)/PHASE_2_GRAPH_STORAGE_VERIFICATION.md,added,,6ecf6a3bfc43ef6ccd611b79dcef58d2018f242ef0612eb6a1432ddde35679e9
+secureflow/P2-Context-and-Supply-Chain/Phase-2 (Asset Identity and Graph Storage)/PHASE_2_MIGRATION_OWNERSHIP.md,added,,4aab95ee425e387276af3184de41b10bf5ca19da24433089a358fb1707c795dd
+secureflow/P2-Context-and-Supply-Chain/Phase-2 (Asset Identity and Graph Storage)/PHASE_2_MIGRATION_RECOVERY_EVIDENCE.md,added,,d53d8fce6a81a11b908815cd4d4f899dee8b9fe2b48569581abe9c10bd8d67cb
+secureflow/P2-Context-and-Supply-Chain/Phase-2 (Asset Identity and Graph Storage)/PHASE_2_ORGANIZATION_MAPPING_STATUS.md,added,,3b00ef878ea7f83e616669a93fef5e1610d952a12fbe9e0c4b1fcd0ad89670b2
+secureflow/P2-Context-and-Supply-Chain/Phase-2 (Asset Identity and Graph Storage)/PHASE_2_P2_001_RECOVERY_IMPLEMENTATION.md,added,,e01e7d235d3494a67789cde4f7211752c95e50c6a7ab7bcefae4612d3ef24e2f
+secureflow/P2-Context-and-Supply-Chain/Phase-2 (Asset Identity and Graph Storage)/PHASE_2_REBUILD_AND_RECONCILIATION.md,added,,14a211004504f3cf13170b84c94ea5ec8561bbf45a97a89accf3c0fb0b693a98
+secureflow/P2-Context-and-Supply-Chain/Phase-2 (Asset Identity and Graph Storage)/PHASE_2_REGRESSION_RESULTS.md,added,,cdd0d1278796a6a19f2d50dd967aa1d42cf702af0dc8849f3959fa8c7b089c05
+secureflow/P2-Context-and-Supply-Chain/Phase-2 (Asset Identity and Graph Storage)/PHASE_2_ROLLBACK_AND_RECOVERY_GUIDE.md,added,,0db78cace7b9acace824a685c24843e9fb517bdbb41c51d1c0e6ec195e5ea109
+secureflow/P2-Context-and-Supply-Chain/Phase-2 (Asset Identity and Graph Storage)/PHASE_2_SECURITY_REGRESSION_REPORT.md,added,,f8491db8954bfe13a491ef485f7c42ce561ad665db4a30f6612b748a719a83df
+secureflow/P2-Context-and-Supply-Chain/Phase-2 (Asset Identity and Graph Storage)/PHASE_2_TENANT_ISOLATION_REPORT.md,added,,7916f497115b140264ca7bfe8a9702282a29aa62197c5d333efd67366ee31134
+secureflow/P2-Context-and-Supply-Chain/Phase-2 (Asset Identity and Graph Storage)/ROLLBACK.md,modified,145a7207d231bb2d6e9a488e2a2604b85b3a95555948db68be858ef796d1d5c7,1158569b5e7b4868b1ed55b77fa6e8ad5864bceb843efc2ad46712e13af46ac7
+secureflow/P2-Context-and-Supply-Chain/Phase-2 (Asset Identity and Graph Storage)/recovery/rehearse_graph_recovery.py,added,,d79bf17487a2f7a693ba20a449700db0f2b732cd6c460e6875638d622a0bbd5a
+secureflow/P2-Context-and-Supply-Chain/Phase-2 (Asset Identity and Graph Storage)/recovery/restore_empty_graph.sql,added,,2976e0c2d1d443ceaa4551eb4140b1d5e16a4f69b2f20be491dab08a8557a88c
+secureflow/P2-Context-and-Supply-Chain/Phase-2 (Asset Identity and Graph Storage)/test_phase2_graph_integrity.py,added,,67f3503be97614d2f259a6e56db107b1ed1abe15eff9dc361b1eb116f0ff2b09

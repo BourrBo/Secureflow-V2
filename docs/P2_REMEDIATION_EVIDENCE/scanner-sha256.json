@@ -1,0 +1,12 @@
+[
+  {
+    "Algorithm": "SHA256",
+    "Hash": "22E842AA96B08787940F10A9B4FEC8A0E081BC4F467B879239BE0ED93A178A54",
+    "Path": "C:\\Users\\sujal\\AppData\\Local\\Temp\\SecureFlow-P2-remediation-v2-20261204\\trivy-cache\\db\\trivy.db"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "3F8D0A3F4306A628CCCB0704AB5F9AB6589A8FF17F89D943722D551CDF8940EF",
+    "Path": "C:\\Users\\sujal\\AppData\\Local\\Temp\\SecureFlow-V2-P2-Second-Independent-Audit-20261203-28bba9f9\\trivy\\trivy.exe"
+  }
+]

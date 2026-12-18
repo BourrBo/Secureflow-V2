@@ -1,0 +1,4 @@
+lint=1
+prettier=1
+typescript=0
+build=0

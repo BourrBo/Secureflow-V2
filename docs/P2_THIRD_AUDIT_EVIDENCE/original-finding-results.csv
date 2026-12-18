@@ -1,0 +1,20 @@
+finding,test_id,outcome
+A01,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a01_deletion_removes_physical_evidence,passed
+A01,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a01_explicit_hold_is_atomic_and_not_user_writable,passed
+A02,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a02_project_ownership_is_not_publisher_authority,passed
+A02,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_publisher_grant_expiry_revocation_rotation_and_withdrawal,passed
+A03,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a03_customer_only_topology_stays_declared,passed
+A04,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a04_missing_inventory_for_one_target_is_partial,passed
+A04,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a04_persistence_rolls_back_with_invalid_capture_state,passed
+A05,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a05_configured_path_review_reaches_scoped_http_route,passed
+A05,Phase-4 (Reachability Adapters)/test_finding_context.py::test_a05_sealed_go_observation_requires_exact_scope_and_subject,passed
+A06,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a06_withdrawn_snapshot_record_is_not_active,passed
+A06,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a06_refresh_keeps_original_snapshot_and_selects_active_revision,passed
+A07,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a07_parallel_rebuild_does_not_wait_for_the_same_project,passed
+A08,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a08_curated_snapshot_must_be_fresh_and_digest_pinned,passed
+A09,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a09_native_project_scoped_asset_is_projected_and_persisted,passed
+A09,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a09_application_root_preserves_declared_dependency,passed
+A10,Phase-7 (Hardening and Handoff)/test_route_acceptance.py::test_local_supabase_scopes_every_p2_route,passed
+A11,Phase-0 (Ground Truth and Safety Net)/test_characterization.py::test_scanner_pins_match_canary_review,passed
+A11,Phase-0 (Ground Truth and Safety Net)/test_characterization.py::test_trivy_checks_architecture_and_archive_before_unpacking,passed
+A12,Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a12_history_has_scoped_stable_pages,passed

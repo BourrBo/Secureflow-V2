@@ -1,0 +1,3321 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "bom-ref": "pkg:maven/org.bahmni.module/bahmnicore-omod@0.93.1",
+      "group": "org.bahmni.module",
+      "name": "bahmnicore-omod",
+      "purl": "pkg:maven/org.bahmni.module/bahmnicore-omod@0.93.1",
+      "type": "library",
+      "version": "0.93.1"
+    },
+    {
+      "bom-ref": "pkg:maven/org.bahmni.module/bahmnicore-omod@1.0.0",
+      "group": "org.bahmni.module",
+      "name": "bahmnicore-omod",
+      "purl": "pkg:maven/org.bahmni.module/bahmnicore-omod@1.0.0",
+      "type": "library",
+      "version": "1.0.0"
+    },
+    {
+      "bom-ref": "pkg:maven/org.bahmni.module/bahmnicore-omod@2.0.0",
+      "group": "org.bahmni.module",
+      "name": "bahmnicore-omod",
+      "purl": "pkg:maven/org.bahmni.module/bahmnicore-omod@2.0.0",
+      "type": "library",
+      "version": "2.0.0"
+    },
+    {
+      "bom-ref": "pkg:maven/org.bahmni.module/bahmnicore-omod@2.0.1",
+      "group": "org.bahmni.module",
+      "name": "bahmnicore-omod",
+      "purl": "pkg:maven/org.bahmni.module/bahmnicore-omod@2.0.1",
+      "type": "library",
+      "version": "2.0.1"
+    },
+    {
+      "bom-ref": "pkg:maven/org.http4s/http4s-ember-core_2.12@0.21.0",
+      "group": "org.http4s",
+      "name": "http4s-ember-core_2.12",
+      "purl": "pkg:maven/org.http4s/http4s-ember-core_2.12@0.21.0",
+      "type": "library",
+      "version": "0.21.0"
+    },
+    {
+      "bom-ref": "pkg:maven/org.http4s/http4s-ember-core_2.12@0.23.34",
+      "group": "org.http4s",
+      "name": "http4s-ember-core_2.12",
+      "purl": "pkg:maven/org.http4s/http4s-ember-core_2.12@0.23.34",
+      "type": "library",
+      "version": "0.23.34"
+    },
+    {
+      "bom-ref": "pkg:maven/org.http4s/http4s-ember-core_2.12@0.23.35",
+      "group": "org.http4s",
+      "name": "http4s-ember-core_2.12",
+      "purl": "pkg:maven/org.http4s/http4s-ember-core_2.12@0.23.35",
+      "type": "library",
+      "version": "0.23.35"
+    },
+    {
+      "bom-ref": "pkg:maven/org.http4s/http4s-ember-core_2.12@0.23.36",
+      "group": "org.http4s",
+      "name": "http4s-ember-core_2.12",
+      "purl": "pkg:maven/org.http4s/http4s-ember-core_2.12@0.23.36",
+      "type": "library",
+      "version": "0.23.36"
+    },
+    {
+      "bom-ref": "pkg:maven/org.http4s/http4s-client_2.12@0.15.0",
+      "group": "org.http4s",
+      "name": "http4s-client_2.12",
+      "purl": "pkg:maven/org.http4s/http4s-client_2.12@0.15.0",
+      "type": "library",
+      "version": "0.15.0"
+    },
+    {
+      "bom-ref": "pkg:maven/org.http4s/http4s-client_2.12@0.23.34",
+      "group": "org.http4s",
+      "name": "http4s-client_2.12",
+      "purl": "pkg:maven/org.http4s/http4s-client_2.12@0.23.34",
+      "type": "library",
+      "version": "0.23.34"
+    },
+    {
+      "bom-ref": "pkg:maven/org.http4s/http4s-client_2.12@0.23.35",
+      "group": "org.http4s",
+      "name": "http4s-client_2.12",
+      "purl": "pkg:maven/org.http4s/http4s-client_2.12@0.23.35",
+      "type": "library",
+      "version": "0.23.35"
+    },
+    {
+      "bom-ref": "pkg:maven/org.http4s/http4s-client_2.12@0.23.36",
+      "group": "org.http4s",
+      "name": "http4s-client_2.12",
+      "purl": "pkg:maven/org.http4s/http4s-client_2.12@0.23.36",
+      "type": "library",
+      "version": "0.23.36"
+    },
+    {
+      "bom-ref": "pkg:maven/org.http4s/http4s-core_2.12@0.15.0",
+      "group": "org.http4s",
+      "name": "http4s-core_2.12",
+      "purl": "pkg:maven/org.http4s/http4s-core_2.12@0.15.0",
+      "type": "library",
+      "version": "0.15.0"
+    },
+    {
+      "bom-ref": "pkg:maven/org.http4s/http4s-core_2.12@0.23.34",
+      "group": "org.http4s",
+      "name": "http4s-core_2.12",
+      "purl": "pkg:maven/org.http4s/http4s-core_2.12@0.23.34",
+      "type": "library",
+      "version": "0.23.34"
+    },
+    {
+      "bom-ref": "pkg:maven/org.http4s/http4s-core_2.12@0.23.35",
+      "group": "org.http4s",
+      "name": "http4s-core_2.12",
+      "purl": "pkg:maven/org.http4s/http4s-core_2.12@0.23.35",
+      "type": "library",
+      "version": "0.23.35"
+    },
+    {
+      "bom-ref": "pkg:maven/org.http4s/http4s-core_2.12@0.23.36",
+      "group": "org.http4s",
+      "name": "http4s-core_2.12",
+      "purl": "pkg:maven/org.http4s/http4s-core_2.12@0.23.36",
+      "type": "library",
+      "version": "0.23.36"
+    },
+    {
+      "bom-ref": "pkg:maven/org.jline/jline-builtins@3.2.0",
+      "group": "org.jline",
+      "name": "jline-builtins",
+      "purl": "pkg:maven/org.jline/jline-builtins@3.2.0",
+      "type": "library",
+      "version": "3.2.0"
+    },
+    {
+      "bom-ref": "pkg:maven/org.jline/jline-builtins@3.30.15",
+      "group": "org.jline",
+      "name": "jline-builtins",
+      "purl": "pkg:maven/org.jline/jline-builtins@3.30.15",
+      "type": "library",
+      "version": "3.30.15"
+    },
+    {
+      "bom-ref": "pkg:maven/org.jline/jline-builtins@3.30.17",
+      "group": "org.jline",
+      "name": "jline-builtins",
+      "purl": "pkg:maven/org.jline/jline-builtins@3.30.17",
+      "type": "library",
+      "version": "3.30.17"
+    },
+    {
+      "bom-ref": "pkg:maven/org.jline/jline-builtins@4.3.0",
+      "group": "org.jline",
+      "name": "jline-builtins",
+      "purl": "pkg:maven/org.jline/jline-builtins@4.3.0",
+      "type": "library",
+      "version": "4.3.0"
+    },
+    {
+      "bom-ref": "pkg:maven/org.gradle/gradle-core@0.8",
+      "group": "org.gradle",
+      "name": "gradle-core",
+      "purl": "pkg:maven/org.gradle/gradle-core@0.8",
+      "type": "library",
+      "version": "0.8"
+    },
+    {
+      "bom-ref": "pkg:maven/org.gradle/gradle-core@8.14.4",
+      "group": "org.gradle",
+      "name": "gradle-core",
+      "purl": "pkg:maven/org.gradle/gradle-core@8.14.4",
+      "type": "library",
+      "version": "8.14.4"
+    },
+    {
+      "bom-ref": "pkg:maven/org.gradle/gradle-core@8.14.8",
+      "group": "org.gradle",
+      "name": "gradle-core",
+      "purl": "pkg:maven/org.gradle/gradle-core@8.14.8",
+      "type": "library",
+      "version": "8.14.8"
+    },
+    {
+      "bom-ref": "pkg:maven/org.gradle/gradle-core@9.2.1",
+      "group": "org.gradle",
+      "name": "gradle-core",
+      "purl": "pkg:maven/org.gradle/gradle-core@9.2.1",
+      "type": "library",
+      "version": "9.2.1"
+    },
+    {
+      "bom-ref": "pkg:maven/io.openremote/openremote-manager@1.2.0",
+      "group": "io.openremote",
+      "name": "openremote-manager",
+      "purl": "pkg:maven/io.openremote/openremote-manager@1.2.0",
+      "type": "library",
+      "version": "1.2.0"
+    },
+    {
+      "bom-ref": "pkg:maven/io.openremote/openremote-manager@1.30.1",
+      "group": "io.openremote",
+      "name": "openremote-manager",
+      "purl": "pkg:maven/io.openremote/openremote-manager@1.30.1",
+      "type": "library",
+      "version": "1.30.1"
+    },
+    {
+      "bom-ref": "pkg:maven/io.openremote/openremote-manager@1.31.0",
+      "group": "io.openremote",
+      "name": "openremote-manager",
+      "purl": "pkg:maven/io.openremote/openremote-manager@1.31.0",
+      "type": "library",
+      "version": "1.31.0"
+    },
+    {
+      "bom-ref": "pkg:maven/io.openremote/openremote-manager@1.31.1",
+      "group": "io.openremote",
+      "name": "openremote-manager",
+      "purl": "pkg:maven/io.openremote/openremote-manager@1.31.1",
+      "type": "library",
+      "version": "1.31.1"
+    },
+    {
+      "bom-ref": "pkg:maven/org.omnifaces/omnifaces@5.1",
+      "group": "org.omnifaces",
+      "name": "omnifaces",
+      "purl": "pkg:maven/org.omnifaces/omnifaces@5.1",
+      "type": "library",
+      "version": "5.1"
+    },
+    {
+      "bom-ref": "pkg:maven/org.omnifaces/omnifaces@5.2",
+      "group": "org.omnifaces",
+      "name": "omnifaces",
+      "purl": "pkg:maven/org.omnifaces/omnifaces@5.2",
+      "type": "library",
+      "version": "5.2"
+    },
+    {
+      "bom-ref": "pkg:maven/org.omnifaces/omnifaces@5.4.2",
+      "group": "org.omnifaces",
+      "name": "omnifaces",
+      "purl": "pkg:maven/org.omnifaces/omnifaces@5.4.2",
+      "type": "library",
+      "version": "5.4.2"
+    },
+    {
+      "bom-ref": "pkg:maven/org.omnifaces/omnifaces@5.4.3",
+      "group": "org.omnifaces",
+      "name": "omnifaces",
+      "purl": "pkg:maven/org.omnifaces/omnifaces@5.4.3",
+      "type": "library",
+      "version": "5.4.3"
+    },
+    {
+      "bom-ref": "pkg:maven/org.pgpainless/pgpainless-core@0.1.0",
+      "group": "org.pgpainless",
+      "name": "pgpainless-core",
+      "purl": "pkg:maven/org.pgpainless/pgpainless-core@0.1.0",
+      "type": "library",
+      "version": "0.1.0"
+    },
+    {
+      "bom-ref": "pkg:maven/org.pgpainless/pgpainless-core@1.7.8",
+      "group": "org.pgpainless",
+      "name": "pgpainless-core",
+      "purl": "pkg:maven/org.pgpainless/pgpainless-core@1.7.8",
+      "type": "library",
+      "version": "1.7.8"
+    },
+    {
+      "bom-ref": "pkg:maven/org.pgpainless/pgpainless-core@2.0.3",
+      "group": "org.pgpainless",
+      "name": "pgpainless-core",
+      "purl": "pkg:maven/org.pgpainless/pgpainless-core@2.0.3",
+      "type": "library",
+      "version": "2.0.3"
+    },
+    {
+      "bom-ref": "pkg:maven/org.pgpainless/pgpainless-core@2.0.4",
+      "group": "org.pgpainless",
+      "name": "pgpainless-core",
+      "purl": "pkg:maven/org.pgpainless/pgpainless-core@2.0.4",
+      "type": "library",
+      "version": "2.0.4"
+    },
+    {
+      "bom-ref": "pkg:maven/com.ing.data/cassandra-jdbc-wrapper@4.4.0",
+      "group": "com.ing.data",
+      "name": "cassandra-jdbc-wrapper",
+      "purl": "pkg:maven/com.ing.data/cassandra-jdbc-wrapper@4.4.0",
+      "type": "library",
+      "version": "4.4.0"
+    },
+    {
+      "bom-ref": "pkg:maven/com.ing.data/cassandra-jdbc-wrapper@4.16.4",
+      "group": "com.ing.data",
+      "name": "cassandra-jdbc-wrapper",
+      "purl": "pkg:maven/com.ing.data/cassandra-jdbc-wrapper@4.16.4",
+      "type": "library",
+      "version": "4.16.4"
+    },
+    {
+      "bom-ref": "pkg:maven/com.ing.data/cassandra-jdbc-wrapper@4.16.7",
+      "group": "com.ing.data",
+      "name": "cassandra-jdbc-wrapper",
+      "purl": "pkg:maven/com.ing.data/cassandra-jdbc-wrapper@4.16.7",
+      "type": "library",
+      "version": "4.16.7"
+    },
+    {
+      "bom-ref": "pkg:maven/com.ing.data/cassandra-jdbc-wrapper@5.0.1",
+      "group": "com.ing.data",
+      "name": "cassandra-jdbc-wrapper",
+      "purl": "pkg:maven/com.ing.data/cassandra-jdbc-wrapper@5.0.1",
+      "type": "library",
+      "version": "5.0.1"
+    },
+    {
+      "bom-ref": "pkg:maven/software.amazon.jdbc/aws-advanced-jdbc-wrapper@3.2.0",
+      "group": "software.amazon.jdbc",
+      "name": "aws-advanced-jdbc-wrapper",
+      "purl": "pkg:maven/software.amazon.jdbc/aws-advanced-jdbc-wrapper@3.2.0",
+      "type": "library",
+      "version": "3.2.0"
+    },
+    {
+      "bom-ref": "pkg:maven/software.amazon.jdbc/aws-advanced-jdbc-wrapper@3.3.0",
+      "group": "software.amazon.jdbc",
+      "name": "aws-advanced-jdbc-wrapper",
+      "purl": "pkg:maven/software.amazon.jdbc/aws-advanced-jdbc-wrapper@3.3.0",
+      "type": "library",
+      "version": "3.3.0"
+    },
+    {
+      "bom-ref": "pkg:maven/software.amazon.jdbc/aws-advanced-jdbc-wrapper@4.0.0",
+      "group": "software.amazon.jdbc",
+      "name": "aws-advanced-jdbc-wrapper",
+      "purl": "pkg:maven/software.amazon.jdbc/aws-advanced-jdbc-wrapper@4.0.0",
+      "type": "library",
+      "version": "4.0.0"
+    },
+    {
+      "bom-ref": "pkg:maven/software.amazon.jdbc/aws-advanced-jdbc-wrapper@4.0.1",
+      "group": "software.amazon.jdbc",
+      "name": "aws-advanced-jdbc-wrapper",
+      "purl": "pkg:maven/software.amazon.jdbc/aws-advanced-jdbc-wrapper@4.0.1",
+      "type": "library",
+      "version": "4.0.1"
+    },
+    {
+      "bom-ref": "pkg:maven/com.gradleup.shadow/com.gradleup.shadow.gradle.plugin@8.3.0",
+      "group": "com.gradleup.shadow",
+      "name": "com.gradleup.shadow.gradle.plugin",
+      "purl": "pkg:maven/com.gradleup.shadow/com.gradleup.shadow.gradle.plugin@8.3.0",
+      "type": "library",
+      "version": "8.3.0"
+    },
+    {
+      "bom-ref": "pkg:maven/com.gradleup.shadow/com.gradleup.shadow.gradle.plugin@9.5.1",
+      "group": "com.gradleup.shadow",
+      "name": "com.gradleup.shadow.gradle.plugin",
+      "purl": "pkg:maven/com.gradleup.shadow/com.gradleup.shadow.gradle.plugin@9.5.1",
+      "type": "library",
+      "version": "9.5.1"
+    },
+    {
+      "bom-ref": "pkg:maven/com.gradleup.shadow/com.gradleup.shadow.gradle.plugin@9.6.0",
+      "group": "com.gradleup.shadow",
+      "name": "com.gradleup.shadow.gradle.plugin",
+      "purl": "pkg:maven/com.gradleup.shadow/com.gradleup.shadow.gradle.plugin@9.6.0",
+      "type": "library",
+      "version": "9.6.0"
+    },
+    {
+      "bom-ref": "pkg:maven/com.gradleup.shadow/com.gradleup.shadow.gradle.plugin@9.6.1",
+      "group": "com.gradleup.shadow",
+      "name": "com.gradleup.shadow.gradle.plugin",
+      "purl": "pkg:maven/com.gradleup.shadow/com.gradleup.shadow.gradle.plugin@9.6.1",
+      "type": "library",
+      "version": "9.6.1"
+    },
+    {
+      "bom-ref": "pkg:maven/org.json/json@20141113",
+      "group": "org.json",
+      "name": "json",
+      "purl": "pkg:maven/org.json/json@20141113",
+      "type": "library",
+      "version": "20141113"
+    },
+    {
+      "bom-ref": "pkg:maven/org.json/json@20150729",
+      "group": "org.json",
+      "name": "json",
+      "purl": "pkg:maven/org.json/json@20150729",
+      "type": "library",
+      "version": "20150729"
+    },
+    {
+      "bom-ref": "pkg:maven/org.json/json@20260522",
+      "group": "org.json",
+      "name": "json",
+      "purl": "pkg:maven/org.json/json@20260522",
+      "type": "library",
+      "version": "20260522"
+    },
+    {
+      "bom-ref": "pkg:maven/org.json/json@20260719",
+      "group": "org.json",
+      "name": "json",
+      "purl": "pkg:maven/org.json/json@20260719",
+      "type": "library",
+      "version": "20260719"
+    },
+    {
+      "bom-ref": "pkg:maven/org.zeroturnaround/zt-zip@1.4",
+      "group": "org.zeroturnaround",
+      "name": "zt-zip",
+      "purl": "pkg:maven/org.zeroturnaround/zt-zip@1.4",
+      "type": "library",
+      "version": "1.4"
+    },
+    {
+      "bom-ref": "pkg:maven/org.zeroturnaround/zt-zip@1.18.0",
+      "group": "org.zeroturnaround",
+      "name": "zt-zip",
+      "purl": "pkg:maven/org.zeroturnaround/zt-zip@1.18.0",
+      "type": "library",
+      "version": "1.18.0"
+    },
+    {
+      "bom-ref": "pkg:maven/org.zeroturnaround/zt-zip@1.18.1",
+      "group": "org.zeroturnaround",
+      "name": "zt-zip",
+      "purl": "pkg:maven/org.zeroturnaround/zt-zip@1.18.1",
+      "type": "library",
+      "version": "1.18.1"
+    },
+    {
+      "bom-ref": "pkg:maven/org.zeroturnaround/zt-zip@1.18.2",
+      "group": "org.zeroturnaround",
+      "name": "zt-zip",
+      "purl": "pkg:maven/org.zeroturnaround/zt-zip@1.18.2",
+      "type": "library",
+      "version": "1.18.2"
+    },
+    {
+      "bom-ref": "pkg:maven/org.eclipse.hawkbit/hawkbit-ddi-resource@0.2.0",
+      "group": "org.eclipse.hawkbit",
+      "name": "hawkbit-ddi-resource",
+      "purl": "pkg:maven/org.eclipse.hawkbit/hawkbit-ddi-resource@0.2.0",
+      "type": "library",
+      "version": "0.2.0"
+    },
+    {
+      "bom-ref": "pkg:maven/org.eclipse.hawkbit/hawkbit-ddi-resource@1.0.3",
+      "group": "org.eclipse.hawkbit",
+      "name": "hawkbit-ddi-resource",
+      "purl": "pkg:maven/org.eclipse.hawkbit/hawkbit-ddi-resource@1.0.3",
+      "type": "library",
+      "version": "1.0.3"
+    },
+    {
+      "bom-ref": "pkg:maven/org.eclipse.hawkbit/hawkbit-ddi-resource@1.0.4",
+      "group": "org.eclipse.hawkbit",
+      "name": "hawkbit-ddi-resource",
+      "purl": "pkg:maven/org.eclipse.hawkbit/hawkbit-ddi-resource@1.0.4",
+      "type": "library",
+      "version": "1.0.4"
+    },
+    {
+      "bom-ref": "pkg:maven/org.eclipse.hawkbit/hawkbit-ddi-resource@1.1.0",
+      "group": "org.eclipse.hawkbit",
+      "name": "hawkbit-ddi-resource",
+      "purl": "pkg:maven/org.eclipse.hawkbit/hawkbit-ddi-resource@1.1.0",
+      "type": "library",
+      "version": "1.1.0"
+    },
+    {
+      "bom-ref": "pkg:maven/org.keycloak/keycloak-services@5.0.0",
+      "group": "org.keycloak",
+      "name": "keycloak-services",
+      "purl": "pkg:maven/org.keycloak/keycloak-services@5.0.0",
+      "type": "library",
+      "version": "5.0.0"
+    },
+    {
+      "bom-ref": "pkg:maven/org.keycloak/keycloak-services@26.6.3",
+      "group": "org.keycloak",
+      "name": "keycloak-services",
+      "purl": "pkg:maven/org.keycloak/keycloak-services@26.6.3",
+      "type": "library",
+      "version": "26.6.3"
+    },
+    {
+      "bom-ref": "pkg:maven/org.keycloak/keycloak-services@26.6.4",
+      "group": "org.keycloak",
+      "name": "keycloak-services",
+      "purl": "pkg:maven/org.keycloak/keycloak-services@26.6.4",
+      "type": "library",
+      "version": "26.6.4"
+    },
+    {
+      "bom-ref": "pkg:maven/org.keycloak/keycloak-services@26.7.0",
+      "group": "org.keycloak",
+      "name": "keycloak-services",
+      "purl": "pkg:maven/org.keycloak/keycloak-services@26.7.0",
+      "type": "library",
+      "version": "26.7.0"
+    },
+    {
+      "bom-ref": "pkg:maven/org.mariadb.jdbc/mariadb-java-client@2.7.15",
+      "group": "org.mariadb.jdbc",
+      "name": "mariadb-java-client",
+      "purl": "pkg:maven/org.mariadb.jdbc/mariadb-java-client@2.7.15",
+      "type": "library",
+      "version": "2.7.15"
+    },
+    {
+      "bom-ref": "pkg:maven/org.mariadb.jdbc/mariadb-java-client@3.0.3",
+      "group": "org.mariadb.jdbc",
+      "name": "mariadb-java-client",
+      "purl": "pkg:maven/org.mariadb.jdbc/mariadb-java-client@3.0.3",
+      "type": "library",
+      "version": "3.0.3"
+    },
+    {
+      "bom-ref": "pkg:maven/org.mariadb.jdbc/mariadb-java-client@3.5.10",
+      "group": "org.mariadb.jdbc",
+      "name": "mariadb-java-client",
+      "purl": "pkg:maven/org.mariadb.jdbc/mariadb-java-client@3.5.10",
+      "type": "library",
+      "version": "3.5.10"
+    },
+    {
+      "bom-ref": "pkg:maven/org.mariadb.jdbc/mariadb-java-client@3.5.11",
+      "group": "org.mariadb.jdbc",
+      "name": "mariadb-java-client",
+      "purl": "pkg:maven/org.mariadb.jdbc/mariadb-java-client@3.5.11",
+      "type": "library",
+      "version": "3.5.11"
+    },
+    {
+      "bom-ref": "pkg:maven/gov.nsa.emissary/emissary@8.0.0",
+      "group": "gov.nsa.emissary",
+      "name": "emissary",
+      "purl": "pkg:maven/gov.nsa.emissary/emissary@8.0.0",
+      "type": "library",
+      "version": "8.0.0"
+    },
+    {
+      "bom-ref": "pkg:maven/gov.nsa.emissary/emissary@8.49.0",
+      "group": "gov.nsa.emissary",
+      "name": "emissary",
+      "purl": "pkg:maven/gov.nsa.emissary/emissary@8.49.0",
+      "type": "library",
+      "version": "8.49.0"
+    },
+    {
+      "bom-ref": "pkg:maven/gov.nsa.emissary/emissary@8.50.0",
+      "group": "gov.nsa.emissary",
+      "name": "emissary",
+      "purl": "pkg:maven/gov.nsa.emissary/emissary@8.50.0",
+      "type": "library",
+      "version": "8.50.0"
+    },
+    {
+      "bom-ref": "pkg:maven/gov.nsa.emissary/emissary@8.51.0",
+      "group": "gov.nsa.emissary",
+      "name": "emissary",
+      "purl": "pkg:maven/gov.nsa.emissary/emissary@8.51.0",
+      "type": "library",
+      "version": "8.51.0"
+    },
+    {
+      "bom-ref": "pkg:maven/org.keycloak/keycloak-policy-enforcer@21.1.0",
+      "group": "org.keycloak",
+      "name": "keycloak-policy-enforcer",
+      "purl": "pkg:maven/org.keycloak/keycloak-policy-enforcer@21.1.0",
+      "type": "library",
+      "version": "21.1.0"
+    },
+    {
+      "bom-ref": "pkg:maven/org.keycloak/keycloak-policy-enforcer@26.0.9",
+      "group": "org.keycloak",
+      "name": "keycloak-policy-enforcer",
+      "purl": "pkg:maven/org.keycloak/keycloak-policy-enforcer@26.0.9",
+      "type": "library",
+      "version": "26.0.9"
+    },
+    {
+      "bom-ref": "pkg:maven/org.keycloak/keycloak-policy-enforcer@26.0.10",
+      "group": "org.keycloak",
+      "name": "keycloak-policy-enforcer",
+      "purl": "pkg:maven/org.keycloak/keycloak-policy-enforcer@26.0.10",
+      "type": "library",
+      "version": "26.0.10"
+    },
+    {
+      "bom-ref": "pkg:maven/org.keycloak/keycloak-policy-enforcer@26.0.11",
+      "group": "org.keycloak",
+      "name": "keycloak-policy-enforcer",
+      "purl": "pkg:maven/org.keycloak/keycloak-policy-enforcer@26.0.11",
+      "type": "library",
+      "version": "26.0.11"
+    },
+    {
+      "bom-ref": "pkg:maven/io.opentelemetry/opentelemetry-api@0.2.0",
+      "group": "io.opentelemetry",
+      "name": "opentelemetry-api",
+      "purl": "pkg:maven/io.opentelemetry/opentelemetry-api@0.2.0",
+      "type": "library",
+      "version": "0.2.0"
+    },
+    {
+      "bom-ref": "pkg:maven/io.opentelemetry/opentelemetry-api@1.66.0",
+      "group": "io.opentelemetry",
+      "name": "opentelemetry-api",
+      "purl": "pkg:maven/io.opentelemetry/opentelemetry-api@1.66.0",
+      "type": "library",
+      "version": "1.66.0"
+    },
+    {
+      "bom-ref": "pkg:maven/io.opentelemetry/opentelemetry-api@1.67.0",
+      "group": "io.opentelemetry",
+      "name": "opentelemetry-api",
+      "purl": "pkg:maven/io.opentelemetry/opentelemetry-api@1.67.0",
+      "type": "library",
+      "version": "1.67.0"
+    },
+    {
+      "bom-ref": "pkg:maven/io.opentelemetry/opentelemetry-api@1.68.0",
+      "group": "io.opentelemetry",
+      "name": "opentelemetry-api",
+      "purl": "pkg:maven/io.opentelemetry/opentelemetry-api@1.68.0",
+      "type": "library",
+      "version": "1.68.0"
+    },
+    {
+      "bom-ref": "pkg:maven/org.xerial.snappy/snappy-java@1.0.3",
+      "group": "org.xerial.snappy",
+      "name": "snappy-java",
+      "purl": "pkg:maven/org.xerial.snappy/snappy-java@1.0.3",
+      "type": "library",
+      "version": "1.0.3"
+    },
+    {
+      "bom-ref": "pkg:maven/org.xerial.snappy/snappy-java@1.1.10.8",
+      "group": "org.xerial.snappy",
+      "name": "snappy-java",
+      "purl": "pkg:maven/org.xerial.snappy/snappy-java@1.1.10.8",
+      "type": "library",
+      "version": "1.1.10.8"
+    },
+    {
+      "bom-ref": "pkg:maven/org.xerial.snappy/snappy-java@1.1.10.9",
+      "group": "org.xerial.snappy",
+      "name": "snappy-java",
+      "purl": "pkg:maven/org.xerial.snappy/snappy-java@1.1.10.9",
+      "type": "library",
+      "version": "1.1.10.9"
+    },
+    {
+      "bom-ref": "pkg:maven/org.xerial.snappy/snappy-java@1.1.10.10",
+      "group": "org.xerial.snappy",
+      "name": "snappy-java",
+      "purl": "pkg:maven/org.xerial.snappy/snappy-java@1.1.10.10",
+      "type": "library",
+      "version": "1.1.10.10"
+    },
+    {
+      "bom-ref": "pkg:maven/ognl/ognl@2.1.4",
+      "group": "ognl",
+      "name": "ognl",
+      "purl": "pkg:maven/ognl/ognl@2.1.4",
+      "type": "library",
+      "version": "2.1.4"
+    },
+    {
+      "bom-ref": "pkg:maven/ognl/ognl@3.4.12",
+      "group": "ognl",
+      "name": "ognl",
+      "purl": "pkg:maven/ognl/ognl@3.4.12",
+      "type": "library",
+      "version": "3.4.12"
+    },
+    {
+      "bom-ref": "pkg:maven/ognl/ognl@3.4.13",
+      "group": "ognl",
+      "name": "ognl",
+      "purl": "pkg:maven/ognl/ognl@3.4.13",
+      "type": "library",
+      "version": "3.4.13"
+    },
+    {
+      "bom-ref": "pkg:maven/ognl/ognl@3.4.14",
+      "group": "ognl",
+      "name": "ognl",
+      "purl": "pkg:maven/ognl/ognl@3.4.14",
+      "type": "library",
+      "version": "3.4.14"
+    },
+    {
+      "bom-ref": "pkg:maven/org.bytedeco/javacv@0.8",
+      "group": "org.bytedeco",
+      "name": "javacv",
+      "purl": "pkg:maven/org.bytedeco/javacv@0.8",
+      "type": "library",
+      "version": "0.8"
+    },
+    {
+      "bom-ref": "pkg:maven/org.bytedeco/javacv@1.5.12",
+      "group": "org.bytedeco",
+      "name": "javacv",
+      "purl": "pkg:maven/org.bytedeco/javacv@1.5.12",
+      "type": "library",
+      "version": "1.5.12"
+    },
+    {
+      "bom-ref": "pkg:maven/org.bytedeco/javacv@1.5.13",
+      "group": "org.bytedeco",
+      "name": "javacv",
+      "purl": "pkg:maven/org.bytedeco/javacv@1.5.13",
+      "type": "library",
+      "version": "1.5.13"
+    },
+    {
+      "bom-ref": "pkg:maven/org.bytedeco/javacv@1.5.14",
+      "group": "org.bytedeco",
+      "name": "javacv",
+      "purl": "pkg:maven/org.bytedeco/javacv@1.5.14",
+      "type": "library",
+      "version": "1.5.14"
+    },
+    {
+      "bom-ref": "pkg:maven/com.github.junrar/junrar@0.7",
+      "group": "com.github.junrar",
+      "name": "junrar",
+      "purl": "pkg:maven/com.github.junrar/junrar@0.7",
+      "type": "library",
+      "version": "0.7"
+    },
+    {
+      "bom-ref": "pkg:maven/com.github.junrar/junrar@7.6.0",
+      "group": "com.github.junrar",
+      "name": "junrar",
+      "purl": "pkg:maven/com.github.junrar/junrar@7.6.0",
+      "type": "library",
+      "version": "7.6.0"
+    },
+    {
+      "bom-ref": "pkg:maven/com.github.junrar/junrar@7.6.1",
+      "group": "com.github.junrar",
+      "name": "junrar",
+      "purl": "pkg:maven/com.github.junrar/junrar@7.6.1",
+      "type": "library",
+      "version": "7.6.1"
+    },
+    {
+      "bom-ref": "pkg:maven/com.github.junrar/junrar@8.0.0",
+      "group": "com.github.junrar",
+      "name": "junrar",
+      "purl": "pkg:maven/com.github.junrar/junrar@8.0.0",
+      "type": "library",
+      "version": "8.0.0"
+    },
+    {
+      "bom-ref": "pkg:maven/com.hazelcast/hazelcast@1.5",
+      "group": "com.hazelcast",
+      "name": "hazelcast",
+      "purl": "pkg:maven/com.hazelcast/hazelcast@1.5",
+      "type": "library",
+      "version": "1.5"
+    },
+    {
+      "bom-ref": "pkg:maven/com.hazelcast/hazelcast@5.5.0",
+      "group": "com.hazelcast",
+      "name": "hazelcast",
+      "purl": "pkg:maven/com.hazelcast/hazelcast@5.5.0",
+      "type": "library",
+      "version": "5.5.0"
+    },
+    {
+      "bom-ref": "pkg:maven/com.hazelcast/hazelcast@5.6.0",
+      "group": "com.hazelcast",
+      "name": "hazelcast",
+      "purl": "pkg:maven/com.hazelcast/hazelcast@5.6.0",
+      "type": "library",
+      "version": "5.6.0"
+    },
+    {
+      "bom-ref": "pkg:maven/com.hazelcast/hazelcast@5.7.0",
+      "group": "com.hazelcast",
+      "name": "hazelcast",
+      "purl": "pkg:maven/com.hazelcast/hazelcast@5.7.0",
+      "type": "library",
+      "version": "5.7.0"
+    },
+    {
+      "bom-ref": "pkg:nuget/Refitter@0.3.0",
+      "name": "Refitter",
+      "purl": "pkg:nuget/Refitter@0.3.0",
+      "type": "library",
+      "version": "0.3.0"
+    },
+    {
+      "bom-ref": "pkg:nuget/Refitter@2.1.0",
+      "name": "Refitter",
+      "purl": "pkg:nuget/Refitter@2.1.0",
+      "type": "library",
+      "version": "2.1.0"
+    },
+    {
+      "bom-ref": "pkg:nuget/Refitter@2.1.1",
+      "name": "Refitter",
+      "purl": "pkg:nuget/Refitter@2.1.1",
+      "type": "library",
+      "version": "2.1.1"
+    },
+    {
+      "bom-ref": "pkg:nuget/Refitter@2.1.2",
+      "name": "Refitter",
+      "purl": "pkg:nuget/Refitter@2.1.2",
+      "type": "library",
+      "version": "2.1.2"
+    },
+    {
+      "bom-ref": "pkg:nuget/SharpIppNext@1.0.0",
+      "name": "SharpIppNext",
+      "purl": "pkg:nuget/SharpIppNext@1.0.0",
+      "type": "library",
+      "version": "1.0.0"
+    },
+    {
+      "bom-ref": "pkg:nuget/SharpIppNext@4.0.2",
+      "name": "SharpIppNext",
+      "purl": "pkg:nuget/SharpIppNext@4.0.2",
+      "type": "library",
+      "version": "4.0.2"
+    },
+    {
+      "bom-ref": "pkg:nuget/SharpIppNext@4.1.0",
+      "name": "SharpIppNext",
+      "purl": "pkg:nuget/SharpIppNext@4.1.0",
+      "type": "library",
+      "version": "4.1.0"
+    },
+    {
+      "bom-ref": "pkg:nuget/SharpIppNext@4.1.1",
+      "name": "SharpIppNext",
+      "purl": "pkg:nuget/SharpIppNext@4.1.1",
+      "type": "library",
+      "version": "4.1.1"
+    },
+    {
+      "bom-ref": "pkg:nuget/AutoMapper@1.1.0.118",
+      "name": "AutoMapper",
+      "purl": "pkg:nuget/AutoMapper@1.1.0.118",
+      "type": "library",
+      "version": "1.1.0.118"
+    },
+    {
+      "bom-ref": "pkg:nuget/AutoMapper@15.1.4",
+      "name": "AutoMapper",
+      "purl": "pkg:nuget/AutoMapper@15.1.4",
+      "type": "library",
+      "version": "15.1.4"
+    },
+    {
+      "bom-ref": "pkg:nuget/AutoMapper@16.2.0",
+      "name": "AutoMapper",
+      "purl": "pkg:nuget/AutoMapper@16.2.0",
+      "type": "library",
+      "version": "16.2.0"
+    },
+    {
+      "bom-ref": "pkg:nuget/AutoMapper@16.3.0",
+      "name": "AutoMapper",
+      "purl": "pkg:nuget/AutoMapper@16.3.0",
+      "type": "library",
+      "version": "16.3.0"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Dashboard.Sdk.linux-arm64@8.0.0",
+      "name": "Aspire.Dashboard.Sdk.linux-arm64",
+      "purl": "pkg:nuget/Aspire.Dashboard.Sdk.linux-arm64@8.0.0",
+      "type": "library",
+      "version": "8.0.0"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Dashboard.Sdk.linux-arm64@13.6.4",
+      "name": "Aspire.Dashboard.Sdk.linux-arm64",
+      "purl": "pkg:nuget/Aspire.Dashboard.Sdk.linux-arm64@13.6.4",
+      "type": "library",
+      "version": "13.6.4"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Dashboard.Sdk.linux-arm64@13.6.5",
+      "name": "Aspire.Dashboard.Sdk.linux-arm64",
+      "purl": "pkg:nuget/Aspire.Dashboard.Sdk.linux-arm64@13.6.5",
+      "type": "library",
+      "version": "13.6.5"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Dashboard.Sdk.linux-arm64@17.0.0",
+      "name": "Aspire.Dashboard.Sdk.linux-arm64",
+      "purl": "pkg:nuget/Aspire.Dashboard.Sdk.linux-arm64@17.0.0",
+      "type": "library",
+      "version": "17.0.0"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Dashboard.Sdk.linux-musl-x64@9.4.0",
+      "name": "Aspire.Dashboard.Sdk.linux-musl-x64",
+      "purl": "pkg:nuget/Aspire.Dashboard.Sdk.linux-musl-x64@9.4.0",
+      "type": "library",
+      "version": "9.4.0"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Dashboard.Sdk.linux-musl-x64@13.6.4",
+      "name": "Aspire.Dashboard.Sdk.linux-musl-x64",
+      "purl": "pkg:nuget/Aspire.Dashboard.Sdk.linux-musl-x64@13.6.4",
+      "type": "library",
+      "version": "13.6.4"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Dashboard.Sdk.linux-musl-x64@13.6.5",
+      "name": "Aspire.Dashboard.Sdk.linux-musl-x64",
+      "purl": "pkg:nuget/Aspire.Dashboard.Sdk.linux-musl-x64@13.6.5",
+      "type": "library",
+      "version": "13.6.5"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Dashboard.Sdk.linux-musl-x64@17.0.0",
+      "name": "Aspire.Dashboard.Sdk.linux-musl-x64",
+      "purl": "pkg:nuget/Aspire.Dashboard.Sdk.linux-musl-x64@17.0.0",
+      "type": "library",
+      "version": "17.0.0"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Dashboard.Sdk.linux-x64@8.0.0",
+      "name": "Aspire.Dashboard.Sdk.linux-x64",
+      "purl": "pkg:nuget/Aspire.Dashboard.Sdk.linux-x64@8.0.0",
+      "type": "library",
+      "version": "8.0.0"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Dashboard.Sdk.linux-x64@13.6.4",
+      "name": "Aspire.Dashboard.Sdk.linux-x64",
+      "purl": "pkg:nuget/Aspire.Dashboard.Sdk.linux-x64@13.6.4",
+      "type": "library",
+      "version": "13.6.4"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Dashboard.Sdk.linux-x64@13.6.5",
+      "name": "Aspire.Dashboard.Sdk.linux-x64",
+      "purl": "pkg:nuget/Aspire.Dashboard.Sdk.linux-x64@13.6.5",
+      "type": "library",
+      "version": "13.6.5"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Dashboard.Sdk.linux-x64@17.0.0",
+      "name": "Aspire.Dashboard.Sdk.linux-x64",
+      "purl": "pkg:nuget/Aspire.Dashboard.Sdk.linux-x64@17.0.0",
+      "type": "library",
+      "version": "17.0.0"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Dashboard.Sdk.osx-arm64@8.0.0",
+      "name": "Aspire.Dashboard.Sdk.osx-arm64",
+      "purl": "pkg:nuget/Aspire.Dashboard.Sdk.osx-arm64@8.0.0",
+      "type": "library",
+      "version": "8.0.0"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Dashboard.Sdk.osx-arm64@13.6.4",
+      "name": "Aspire.Dashboard.Sdk.osx-arm64",
+      "purl": "pkg:nuget/Aspire.Dashboard.Sdk.osx-arm64@13.6.4",
+      "type": "library",
+      "version": "13.6.4"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Dashboard.Sdk.osx-arm64@13.6.5",
+      "name": "Aspire.Dashboard.Sdk.osx-arm64",
+      "purl": "pkg:nuget/Aspire.Dashboard.Sdk.osx-arm64@13.6.5",
+      "type": "library",
+      "version": "13.6.5"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Dashboard.Sdk.osx-arm64@17.0.0",
+      "name": "Aspire.Dashboard.Sdk.osx-arm64",
+      "purl": "pkg:nuget/Aspire.Dashboard.Sdk.osx-arm64@17.0.0",
+      "type": "library",
+      "version": "17.0.0"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Dashboard.Sdk.osx-x64@8.0.0",
+      "name": "Aspire.Dashboard.Sdk.osx-x64",
+      "purl": "pkg:nuget/Aspire.Dashboard.Sdk.osx-x64@8.0.0",
+      "type": "library",
+      "version": "8.0.0"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Dashboard.Sdk.osx-x64@13.6.4",
+      "name": "Aspire.Dashboard.Sdk.osx-x64",
+      "purl": "pkg:nuget/Aspire.Dashboard.Sdk.osx-x64@13.6.4",
+      "type": "library",
+      "version": "13.6.4"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Dashboard.Sdk.osx-x64@13.6.5",
+      "name": "Aspire.Dashboard.Sdk.osx-x64",
+      "purl": "pkg:nuget/Aspire.Dashboard.Sdk.osx-x64@13.6.5",
+      "type": "library",
+      "version": "13.6.5"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Dashboard.Sdk.osx-x64@17.0.0",
+      "name": "Aspire.Dashboard.Sdk.osx-x64",
+      "purl": "pkg:nuget/Aspire.Dashboard.Sdk.osx-x64@17.0.0",
+      "type": "library",
+      "version": "17.0.0"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Dashboard.Sdk.win-arm64@8.0.0",
+      "name": "Aspire.Dashboard.Sdk.win-arm64",
+      "purl": "pkg:nuget/Aspire.Dashboard.Sdk.win-arm64@8.0.0",
+      "type": "library",
+      "version": "8.0.0"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Dashboard.Sdk.win-arm64@13.6.4",
+      "name": "Aspire.Dashboard.Sdk.win-arm64",
+      "purl": "pkg:nuget/Aspire.Dashboard.Sdk.win-arm64@13.6.4",
+      "type": "library",
+      "version": "13.6.4"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Dashboard.Sdk.win-arm64@13.6.5",
+      "name": "Aspire.Dashboard.Sdk.win-arm64",
+      "purl": "pkg:nuget/Aspire.Dashboard.Sdk.win-arm64@13.6.5",
+      "type": "library",
+      "version": "13.6.5"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Dashboard.Sdk.win-arm64@17.0.0",
+      "name": "Aspire.Dashboard.Sdk.win-arm64",
+      "purl": "pkg:nuget/Aspire.Dashboard.Sdk.win-arm64@17.0.0",
+      "type": "library",
+      "version": "17.0.0"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Dashboard.Sdk.win-x64@8.0.0",
+      "name": "Aspire.Dashboard.Sdk.win-x64",
+      "purl": "pkg:nuget/Aspire.Dashboard.Sdk.win-x64@8.0.0",
+      "type": "library",
+      "version": "8.0.0"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Dashboard.Sdk.win-x64@13.6.4",
+      "name": "Aspire.Dashboard.Sdk.win-x64",
+      "purl": "pkg:nuget/Aspire.Dashboard.Sdk.win-x64@13.6.4",
+      "type": "library",
+      "version": "13.6.4"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Dashboard.Sdk.win-x64@13.6.5",
+      "name": "Aspire.Dashboard.Sdk.win-x64",
+      "purl": "pkg:nuget/Aspire.Dashboard.Sdk.win-x64@13.6.5",
+      "type": "library",
+      "version": "13.6.5"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Dashboard.Sdk.win-x64@17.0.0",
+      "name": "Aspire.Dashboard.Sdk.win-x64",
+      "purl": "pkg:nuget/Aspire.Dashboard.Sdk.win-x64@17.0.0",
+      "type": "library",
+      "version": "17.0.0"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Cli@13.1.3",
+      "name": "Aspire.Cli",
+      "purl": "pkg:nuget/Aspire.Cli@13.1.3",
+      "type": "library",
+      "version": "13.1.3"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Cli@13.2.0",
+      "name": "Aspire.Cli",
+      "purl": "pkg:nuget/Aspire.Cli@13.2.0",
+      "type": "library",
+      "version": "13.2.0"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Cli@13.6.4",
+      "name": "Aspire.Cli",
+      "purl": "pkg:nuget/Aspire.Cli@13.6.4",
+      "type": "library",
+      "version": "13.6.4"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Cli@13.6.5",
+      "name": "Aspire.Cli",
+      "purl": "pkg:nuget/Aspire.Cli@13.6.5",
+      "type": "library",
+      "version": "13.6.5"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Cli.linux-arm64@13.3.0",
+      "name": "Aspire.Cli.linux-arm64",
+      "purl": "pkg:nuget/Aspire.Cli.linux-arm64@13.3.0",
+      "type": "library",
+      "version": "13.3.0"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Cli.linux-arm64@13.6.4",
+      "name": "Aspire.Cli.linux-arm64",
+      "purl": "pkg:nuget/Aspire.Cli.linux-arm64@13.6.4",
+      "type": "library",
+      "version": "13.6.4"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Cli.linux-arm64@13.6.5",
+      "name": "Aspire.Cli.linux-arm64",
+      "purl": "pkg:nuget/Aspire.Cli.linux-arm64@13.6.5",
+      "type": "library",
+      "version": "13.6.5"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Cli.linux-arm64@17.0.0",
+      "name": "Aspire.Cli.linux-arm64",
+      "purl": "pkg:nuget/Aspire.Cli.linux-arm64@17.0.0",
+      "type": "library",
+      "version": "17.0.0"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Cli.linux-musl-x64@13.3.0",
+      "name": "Aspire.Cli.linux-musl-x64",
+      "purl": "pkg:nuget/Aspire.Cli.linux-musl-x64@13.3.0",
+      "type": "library",
+      "version": "13.3.0"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Cli.linux-musl-x64@13.6.4",
+      "name": "Aspire.Cli.linux-musl-x64",
+      "purl": "pkg:nuget/Aspire.Cli.linux-musl-x64@13.6.4",
+      "type": "library",
+      "version": "13.6.4"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Cli.linux-musl-x64@13.6.5",
+      "name": "Aspire.Cli.linux-musl-x64",
+      "purl": "pkg:nuget/Aspire.Cli.linux-musl-x64@13.6.5",
+      "type": "library",
+      "version": "13.6.5"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Cli.linux-musl-x64@17.0.0",
+      "name": "Aspire.Cli.linux-musl-x64",
+      "purl": "pkg:nuget/Aspire.Cli.linux-musl-x64@17.0.0",
+      "type": "library",
+      "version": "17.0.0"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Cli.linux-x64@13.3.0",
+      "name": "Aspire.Cli.linux-x64",
+      "purl": "pkg:nuget/Aspire.Cli.linux-x64@13.3.0",
+      "type": "library",
+      "version": "13.3.0"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Cli.linux-x64@13.6.4",
+      "name": "Aspire.Cli.linux-x64",
+      "purl": "pkg:nuget/Aspire.Cli.linux-x64@13.6.4",
+      "type": "library",
+      "version": "13.6.4"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Cli.linux-x64@13.6.5",
+      "name": "Aspire.Cli.linux-x64",
+      "purl": "pkg:nuget/Aspire.Cli.linux-x64@13.6.5",
+      "type": "library",
+      "version": "13.6.5"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Cli.linux-x64@17.0.0",
+      "name": "Aspire.Cli.linux-x64",
+      "purl": "pkg:nuget/Aspire.Cli.linux-x64@17.0.0",
+      "type": "library",
+      "version": "17.0.0"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Cli.osx-arm64@13.3.0",
+      "name": "Aspire.Cli.osx-arm64",
+      "purl": "pkg:nuget/Aspire.Cli.osx-arm64@13.3.0",
+      "type": "library",
+      "version": "13.3.0"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Cli.osx-arm64@13.6.4",
+      "name": "Aspire.Cli.osx-arm64",
+      "purl": "pkg:nuget/Aspire.Cli.osx-arm64@13.6.4",
+      "type": "library",
+      "version": "13.6.4"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Cli.osx-arm64@13.6.5",
+      "name": "Aspire.Cli.osx-arm64",
+      "purl": "pkg:nuget/Aspire.Cli.osx-arm64@13.6.5",
+      "type": "library",
+      "version": "13.6.5"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Cli.osx-arm64@17.0.0",
+      "name": "Aspire.Cli.osx-arm64",
+      "purl": "pkg:nuget/Aspire.Cli.osx-arm64@17.0.0",
+      "type": "library",
+      "version": "17.0.0"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Cli.osx-x64@13.3.0",
+      "name": "Aspire.Cli.osx-x64",
+      "purl": "pkg:nuget/Aspire.Cli.osx-x64@13.3.0",
+      "type": "library",
+      "version": "13.3.0"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Cli.osx-x64@13.6.4",
+      "name": "Aspire.Cli.osx-x64",
+      "purl": "pkg:nuget/Aspire.Cli.osx-x64@13.6.4",
+      "type": "library",
+      "version": "13.6.4"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Cli.osx-x64@13.6.5",
+      "name": "Aspire.Cli.osx-x64",
+      "purl": "pkg:nuget/Aspire.Cli.osx-x64@13.6.5",
+      "type": "library",
+      "version": "13.6.5"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Cli.osx-x64@17.0.0",
+      "name": "Aspire.Cli.osx-x64",
+      "purl": "pkg:nuget/Aspire.Cli.osx-x64@17.0.0",
+      "type": "library",
+      "version": "17.0.0"
+    },
+    {
+      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.App.Runtime.win-arm64@7.0.20",
+      "name": "Microsoft.AspNetCore.App.Runtime.win-arm64",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.App.Runtime.win-arm64@7.0.20",
+      "type": "library",
+      "version": "7.0.20"
+    },
+    {
+      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.App.Runtime.win-arm64@8.0.0",
+      "name": "Microsoft.AspNetCore.App.Runtime.win-arm64",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.App.Runtime.win-arm64@8.0.0",
+      "type": "library",
+      "version": "8.0.0"
+    },
+    {
+      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.App.Runtime.win-arm64@10.0.14",
+      "name": "Microsoft.AspNetCore.App.Runtime.win-arm64",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.App.Runtime.win-arm64@10.0.14",
+      "type": "library",
+      "version": "10.0.14"
+    },
+    {
+      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.App.Runtime.win-arm64@10.0.15",
+      "name": "Microsoft.AspNetCore.App.Runtime.win-arm64",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.App.Runtime.win-arm64@10.0.15",
+      "type": "library",
+      "version": "10.0.15"
+    },
+    {
+      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.App.Runtime.win-x64@7.0.20",
+      "name": "Microsoft.AspNetCore.App.Runtime.win-x64",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.App.Runtime.win-x64@7.0.20",
+      "type": "library",
+      "version": "7.0.20"
+    },
+    {
+      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.App.Runtime.win-x64@8.0.0",
+      "name": "Microsoft.AspNetCore.App.Runtime.win-x64",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.App.Runtime.win-x64@8.0.0",
+      "type": "library",
+      "version": "8.0.0"
+    },
+    {
+      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.App.Runtime.win-x64@10.0.14",
+      "name": "Microsoft.AspNetCore.App.Runtime.win-x64",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.App.Runtime.win-x64@10.0.14",
+      "type": "library",
+      "version": "10.0.14"
+    },
+    {
+      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.App.Runtime.win-x64@10.0.15",
+      "name": "Microsoft.AspNetCore.App.Runtime.win-x64",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.App.Runtime.win-x64@10.0.15",
+      "type": "library",
+      "version": "10.0.15"
+    },
+    {
+      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.App.Runtime.win-x86@7.0.20",
+      "name": "Microsoft.AspNetCore.App.Runtime.win-x86",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.App.Runtime.win-x86@7.0.20",
+      "type": "library",
+      "version": "7.0.20"
+    },
+    {
+      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.App.Runtime.win-x86@8.0.0",
+      "name": "Microsoft.AspNetCore.App.Runtime.win-x86",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.App.Runtime.win-x86@8.0.0",
+      "type": "library",
+      "version": "8.0.0"
+    },
+    {
+      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.App.Runtime.win-x86@10.0.14",
+      "name": "Microsoft.AspNetCore.App.Runtime.win-x86",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.App.Runtime.win-x86@10.0.14",
+      "type": "library",
+      "version": "10.0.14"
+    },
+    {
+      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.App.Runtime.win-x86@10.0.15",
+      "name": "Microsoft.AspNetCore.App.Runtime.win-x86",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.App.Runtime.win-x86@10.0.15",
+      "type": "library",
+      "version": "10.0.15"
+    },
+    {
+      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.Server.HttpSys@2.3.9",
+      "name": "Microsoft.AspNetCore.Server.HttpSys",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.Server.HttpSys@2.3.9",
+      "type": "library",
+      "version": "2.3.9"
+    },
+    {
+      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.Server.HttpSys@2.3.10",
+      "name": "Microsoft.AspNetCore.Server.HttpSys",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.Server.HttpSys@2.3.10",
+      "type": "library",
+      "version": "2.3.10"
+    },
+    {
+      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.Server.HttpSys@2.3.13",
+      "name": "Microsoft.AspNetCore.Server.HttpSys",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.Server.HttpSys@2.3.13",
+      "type": "library",
+      "version": "2.3.13"
+    },
+    {
+      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.Server.HttpSys@2.3.14",
+      "name": "Microsoft.AspNetCore.Server.HttpSys",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.Server.HttpSys@2.3.14",
+      "type": "library",
+      "version": "2.3.14"
+    },
+    {
+      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.Http.Connections@1.1.0",
+      "name": "Microsoft.AspNetCore.Http.Connections",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.Http.Connections@1.1.0",
+      "type": "library",
+      "version": "1.1.0"
+    },
+    {
+      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.Http.Connections@1.2.0",
+      "name": "Microsoft.AspNetCore.Http.Connections",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.Http.Connections@1.2.0",
+      "type": "library",
+      "version": "1.2.0"
+    },
+    {
+      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.Http.Connections@1.2.13",
+      "name": "Microsoft.AspNetCore.Http.Connections",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.Http.Connections@1.2.13",
+      "type": "library",
+      "version": "1.2.13"
+    },
+    {
+      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.Http.Connections@1.2.14",
+      "name": "Microsoft.AspNetCore.Http.Connections",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.Http.Connections@1.2.14",
+      "type": "library",
+      "version": "1.2.14"
+    },
+    {
+      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.WebUtilities@2.2.0",
+      "name": "Microsoft.AspNetCore.WebUtilities",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.WebUtilities@2.2.0",
+      "type": "library",
+      "version": "2.2.0"
+    },
+    {
+      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.WebUtilities@2.3.0",
+      "name": "Microsoft.AspNetCore.WebUtilities",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.WebUtilities@2.3.0",
+      "type": "library",
+      "version": "2.3.0"
+    },
+    {
+      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.WebUtilities@2.3.13",
+      "name": "Microsoft.AspNetCore.WebUtilities",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.WebUtilities@2.3.13",
+      "type": "library",
+      "version": "2.3.13"
+    },
+    {
+      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.WebUtilities@2.3.14",
+      "name": "Microsoft.AspNetCore.WebUtilities",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.WebUtilities@2.3.14",
+      "type": "library",
+      "version": "2.3.14"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Hosting@8.0.0",
+      "name": "Aspire.Hosting",
+      "purl": "pkg:nuget/Aspire.Hosting@8.0.0",
+      "type": "library",
+      "version": "8.0.0"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Hosting@13.6.4",
+      "name": "Aspire.Hosting",
+      "purl": "pkg:nuget/Aspire.Hosting@13.6.4",
+      "type": "library",
+      "version": "13.6.4"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Hosting@13.6.5",
+      "name": "Aspire.Hosting",
+      "purl": "pkg:nuget/Aspire.Hosting@13.6.5",
+      "type": "library",
+      "version": "13.6.5"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Hosting@17.0.0",
+      "name": "Aspire.Hosting",
+      "purl": "pkg:nuget/Aspire.Hosting@17.0.0",
+      "type": "library",
+      "version": "17.0.0"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Hosting.AppHost@8.0.0",
+      "name": "Aspire.Hosting.AppHost",
+      "purl": "pkg:nuget/Aspire.Hosting.AppHost@8.0.0",
+      "type": "library",
+      "version": "8.0.0"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Hosting.AppHost@13.6.4",
+      "name": "Aspire.Hosting.AppHost",
+      "purl": "pkg:nuget/Aspire.Hosting.AppHost@13.6.4",
+      "type": "library",
+      "version": "13.6.4"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Hosting.AppHost@13.6.5",
+      "name": "Aspire.Hosting.AppHost",
+      "purl": "pkg:nuget/Aspire.Hosting.AppHost@13.6.5",
+      "type": "library",
+      "version": "13.6.5"
+    },
+    {
+      "bom-ref": "pkg:nuget/Aspire.Hosting.AppHost@17.0.0",
+      "name": "Aspire.Hosting.AppHost",
+      "purl": "pkg:nuget/Aspire.Hosting.AppHost@17.0.0",
+      "type": "library",
+      "version": "17.0.0"
+    },
+    {
+      "bom-ref": "pkg:nuget/Microsoft.NETCore.App.Runtime.Mono.LLVM.linux-arm64@7.0.20",
+      "name": "Microsoft.NETCore.App.Runtime.Mono.LLVM.linux-arm64",
+      "purl": "pkg:nuget/Microsoft.NETCore.App.Runtime.Mono.LLVM.linux-arm64@7.0.20",
+      "type": "library",
+      "version": "7.0.20"
+    },
+    {
+      "bom-ref": "pkg:nuget/Microsoft.NETCore.App.Runtime.Mono.LLVM.linux-arm64@8.0.0",
+      "name": "Microsoft.NETCore.App.Runtime.Mono.LLVM.linux-arm64",
+      "purl": "pkg:nuget/Microsoft.NETCore.App.Runtime.Mono.LLVM.linux-arm64@8.0.0",
+      "type": "library",
+      "version": "8.0.0"
+    },
+    {
+      "bom-ref": "pkg:nuget/Microsoft.NETCore.App.Runtime.Mono.LLVM.linux-arm64@8.0.32",
+      "name": "Microsoft.NETCore.App.Runtime.Mono.LLVM.linux-arm64",
+      "purl": "pkg:nuget/Microsoft.NETCore.App.Runtime.Mono.LLVM.linux-arm64@8.0.32",
+      "type": "library",
+      "version": "8.0.32"
+    },
+    {
+      "bom-ref": "pkg:nuget/Microsoft.NETCore.App.Runtime.Mono.LLVM.linux-arm64@8.0.33",
+      "name": "Microsoft.NETCore.App.Runtime.Mono.LLVM.linux-arm64",
+      "purl": "pkg:nuget/Microsoft.NETCore.App.Runtime.Mono.LLVM.linux-arm64@8.0.33",
+      "type": "library",
+      "version": "8.0.33"
+    },
+    {
+      "bom-ref": "pkg:gem/rack@2.2.26",
+      "name": "rack",
+      "purl": "pkg:gem/rack@2.2.26",
+      "type": "library",
+      "version": "2.2.26"
+    },
+    {
+      "bom-ref": "pkg:gem/rack@3.0.0",
+      "name": "rack",
+      "purl": "pkg:gem/rack@3.0.0",
+      "type": "library",
+      "version": "3.0.0"
+    },
+    {
+      "bom-ref": "pkg:gem/rack@3.2.8",
+      "name": "rack",
+      "purl": "pkg:gem/rack@3.2.8",
+      "type": "library",
+      "version": "3.2.8"
+    },
+    {
+      "bom-ref": "pkg:gem/rack@3.2.9",
+      "name": "rack",
+      "purl": "pkg:gem/rack@3.2.9",
+      "type": "library",
+      "version": "3.2.9"
+    },
+    {
+      "bom-ref": "pkg:gem/addressable@2.3.8",
+      "name": "addressable",
+      "purl": "pkg:gem/addressable@2.3.8",
+      "type": "library",
+      "version": "2.3.8"
+    },
+    {
+      "bom-ref": "pkg:gem/addressable@2.4.0",
+      "name": "addressable",
+      "purl": "pkg:gem/addressable@2.4.0",
+      "type": "library",
+      "version": "2.4.0"
+    },
+    {
+      "bom-ref": "pkg:gem/addressable@2.9.2",
+      "name": "addressable",
+      "purl": "pkg:gem/addressable@2.9.2",
+      "type": "library",
+      "version": "2.9.2"
+    },
+    {
+      "bom-ref": "pkg:gem/addressable@2.10.0",
+      "name": "addressable",
+      "purl": "pkg:gem/addressable@2.10.0",
+      "type": "library",
+      "version": "2.10.0"
+    },
+    {
+      "bom-ref": "pkg:gem/json@2.17.1.2",
+      "name": "json",
+      "purl": "pkg:gem/json@2.17.1.2",
+      "type": "library",
+      "version": "2.17.1.2"
+    },
+    {
+      "bom-ref": "pkg:gem/json@2.18.0",
+      "name": "json",
+      "purl": "pkg:gem/json@2.18.0",
+      "type": "library",
+      "version": "2.18.0"
+    },
+    {
+      "bom-ref": "pkg:gem/json@2.19.2",
+      "name": "json",
+      "purl": "pkg:gem/json@2.19.2",
+      "type": "library",
+      "version": "2.19.2"
+    },
+    {
+      "bom-ref": "pkg:gem/json@2.19.3",
+      "name": "json",
+      "purl": "pkg:gem/json@2.19.3",
+      "type": "library",
+      "version": "2.19.3"
+    },
+    {
+      "bom-ref": "pkg:gem/websocket-driver@0.1.0",
+      "name": "websocket-driver",
+      "purl": "pkg:gem/websocket-driver@0.1.0",
+      "type": "library",
+      "version": "0.1.0"
+    },
+    {
+      "bom-ref": "pkg:gem/websocket-driver@0.9.0",
+      "name": "websocket-driver",
+      "purl": "pkg:gem/websocket-driver@0.9.0",
+      "type": "library",
+      "version": "0.9.0"
+    },
+    {
+      "bom-ref": "pkg:gem/websocket-driver@0.9.1",
+      "name": "websocket-driver",
+      "purl": "pkg:gem/websocket-driver@0.9.1",
+      "type": "library",
+      "version": "0.9.1"
+    },
+    {
+      "bom-ref": "pkg:gem/websocket-driver@0.9.2",
+      "name": "websocket-driver",
+      "purl": "pkg:gem/websocket-driver@0.9.2",
+      "type": "library",
+      "version": "0.9.2"
+    },
+    {
+      "bom-ref": "pkg:gem/permessage_deflate@0.1.0",
+      "name": "permessage_deflate",
+      "purl": "pkg:gem/permessage_deflate@0.1.0",
+      "type": "library",
+      "version": "0.1.0"
+    },
+    {
+      "bom-ref": "pkg:gem/permessage_deflate@0.1.3",
+      "name": "permessage_deflate",
+      "purl": "pkg:gem/permessage_deflate@0.1.3",
+      "type": "library",
+      "version": "0.1.3"
+    },
+    {
+      "bom-ref": "pkg:gem/permessage_deflate@0.1.4",
+      "name": "permessage_deflate",
+      "purl": "pkg:gem/permessage_deflate@0.1.4",
+      "type": "library",
+      "version": "0.1.4"
+    },
+    {
+      "bom-ref": "pkg:gem/permessage_deflate@0.2.0",
+      "name": "permessage_deflate",
+      "purl": "pkg:gem/permessage_deflate@0.2.0",
+      "type": "library",
+      "version": "0.2.0"
+    },
+    {
+      "bom-ref": "pkg:gem/websocket-extensions@0.1.0",
+      "name": "websocket-extensions",
+      "purl": "pkg:gem/websocket-extensions@0.1.0",
+      "type": "library",
+      "version": "0.1.0"
+    },
+    {
+      "bom-ref": "pkg:gem/websocket-extensions@0.1.5",
+      "name": "websocket-extensions",
+      "purl": "pkg:gem/websocket-extensions@0.1.5",
+      "type": "library",
+      "version": "0.1.5"
+    },
+    {
+      "bom-ref": "pkg:gem/websocket-extensions@0.2.0",
+      "name": "websocket-extensions",
+      "purl": "pkg:gem/websocket-extensions@0.2.0",
+      "type": "library",
+      "version": "0.2.0"
+    },
+    {
+      "bom-ref": "pkg:gem/websocket-extensions@0.3.0",
+      "name": "websocket-extensions",
+      "purl": "pkg:gem/websocket-extensions@0.3.0",
+      "type": "library",
+      "version": "0.3.0"
+    },
+    {
+      "bom-ref": "pkg:gem/secp256k1-native@0.15.0",
+      "name": "secp256k1-native",
+      "purl": "pkg:gem/secp256k1-native@0.15.0",
+      "type": "library",
+      "version": "0.15.0"
+    },
+    {
+      "bom-ref": "pkg:gem/secp256k1-native@0.16.0",
+      "name": "secp256k1-native",
+      "purl": "pkg:gem/secp256k1-native@0.16.0",
+      "type": "library",
+      "version": "0.16.0"
+    },
+    {
+      "bom-ref": "pkg:gem/secp256k1-native@0.17.0",
+      "name": "secp256k1-native",
+      "purl": "pkg:gem/secp256k1-native@0.17.0",
+      "type": "library",
+      "version": "0.17.0"
+    },
+    {
+      "bom-ref": "pkg:gem/secp256k1-native@0.18.0",
+      "name": "secp256k1-native",
+      "purl": "pkg:gem/secp256k1-native@0.18.0",
+      "type": "library",
+      "version": "0.18.0"
+    },
+    {
+      "bom-ref": "pkg:gem/doorkeeper@0.1.0",
+      "name": "doorkeeper",
+      "purl": "pkg:gem/doorkeeper@0.1.0",
+      "type": "library",
+      "version": "0.1.0"
+    },
+    {
+      "bom-ref": "pkg:gem/doorkeeper@5.9.0",
+      "name": "doorkeeper",
+      "purl": "pkg:gem/doorkeeper@5.9.0",
+      "type": "library",
+      "version": "5.9.0"
+    },
+    {
+      "bom-ref": "pkg:gem/doorkeeper@5.9.1",
+      "name": "doorkeeper",
+      "purl": "pkg:gem/doorkeeper@5.9.1",
+      "type": "library",
+      "version": "5.9.1"
+    },
+    {
+      "bom-ref": "pkg:gem/doorkeeper@5.9.2",
+      "name": "doorkeeper",
+      "purl": "pkg:gem/doorkeeper@5.9.2",
+      "type": "library",
+      "version": "5.9.2"
+    },
+    {
+      "bom-ref": "pkg:gem/mustache@0.1.0",
+      "name": "mustache",
+      "purl": "pkg:gem/mustache@0.1.0",
+      "type": "library",
+      "version": "0.1.0"
+    },
+    {
+      "bom-ref": "pkg:gem/mustache@1.1.1",
+      "name": "mustache",
+      "purl": "pkg:gem/mustache@1.1.1",
+      "type": "library",
+      "version": "1.1.1"
+    },
+    {
+      "bom-ref": "pkg:gem/mustache@1.1.2",
+      "name": "mustache",
+      "purl": "pkg:gem/mustache@1.1.2",
+      "type": "library",
+      "version": "1.1.2"
+    },
+    {
+      "bom-ref": "pkg:gem/mustache@1.1.3",
+      "name": "mustache",
+      "purl": "pkg:gem/mustache@1.1.3",
+      "type": "library",
+      "version": "1.1.3"
+    },
+    {
+      "bom-ref": "pkg:gem/sqlite3@0.0.0",
+      "name": "sqlite3",
+      "purl": "pkg:gem/sqlite3@0.0.0",
+      "type": "library",
+      "version": "0.0.0"
+    },
+    {
+      "bom-ref": "pkg:gem/sqlite3@2.10.0",
+      "name": "sqlite3",
+      "purl": "pkg:gem/sqlite3@2.10.0",
+      "type": "library",
+      "version": "2.10.0"
+    },
+    {
+      "bom-ref": "pkg:gem/sqlite3@2.10.1",
+      "name": "sqlite3",
+      "purl": "pkg:gem/sqlite3@2.10.1",
+      "type": "library",
+      "version": "2.10.1"
+    },
+    {
+      "bom-ref": "pkg:gem/sqlite3@2.10.2",
+      "name": "sqlite3",
+      "purl": "pkg:gem/sqlite3@2.10.2",
+      "type": "library",
+      "version": "2.10.2"
+    },
+    {
+      "bom-ref": "pkg:gem/rails-html-sanitizer@1.0.0",
+      "name": "rails-html-sanitizer",
+      "purl": "pkg:gem/rails-html-sanitizer@1.0.0",
+      "type": "library",
+      "version": "1.0.0"
+    },
+    {
+      "bom-ref": "pkg:gem/rails-html-sanitizer@1.7.0",
+      "name": "rails-html-sanitizer",
+      "purl": "pkg:gem/rails-html-sanitizer@1.7.0",
+      "type": "library",
+      "version": "1.7.0"
+    },
+    {
+      "bom-ref": "pkg:gem/rails-html-sanitizer@1.7.1",
+      "name": "rails-html-sanitizer",
+      "purl": "pkg:gem/rails-html-sanitizer@1.7.1",
+      "type": "library",
+      "version": "1.7.1"
+    },
+    {
+      "bom-ref": "pkg:gem/rails-html-sanitizer@1.7.2",
+      "name": "rails-html-sanitizer",
+      "purl": "pkg:gem/rails-html-sanitizer@1.7.2",
+      "type": "library",
+      "version": "1.7.2"
+    },
+    {
+      "bom-ref": "pkg:gem/msgpack@0.0.1",
+      "name": "msgpack",
+      "purl": "pkg:gem/msgpack@0.0.1",
+      "type": "library",
+      "version": "0.0.1"
+    },
+    {
+      "bom-ref": "pkg:gem/msgpack@1.8.5",
+      "name": "msgpack",
+      "purl": "pkg:gem/msgpack@1.8.5",
+      "type": "library",
+      "version": "1.8.5"
+    },
+    {
+      "bom-ref": "pkg:gem/msgpack@1.8.6",
+      "name": "msgpack",
+      "purl": "pkg:gem/msgpack@1.8.6",
+      "type": "library",
+      "version": "1.8.6"
+    },
+    {
+      "bom-ref": "pkg:gem/msgpack@1.8.7",
+      "name": "msgpack",
+      "purl": "pkg:gem/msgpack@1.8.7",
+      "type": "library",
+      "version": "1.8.7"
+    },
+    {
+      "bom-ref": "pkg:gem/loofah@0.2.0",
+      "name": "loofah",
+      "purl": "pkg:gem/loofah@0.2.0",
+      "type": "library",
+      "version": "0.2.0"
+    },
+    {
+      "bom-ref": "pkg:gem/loofah@2.25.1",
+      "name": "loofah",
+      "purl": "pkg:gem/loofah@2.25.1",
+      "type": "library",
+      "version": "2.25.1"
+    },
+    {
+      "bom-ref": "pkg:gem/loofah@2.25.2",
+      "name": "loofah",
+      "purl": "pkg:gem/loofah@2.25.2",
+      "type": "library",
+      "version": "2.25.2"
+    },
+    {
+      "bom-ref": "pkg:gem/loofah@2.25.3",
+      "name": "loofah",
+      "purl": "pkg:gem/loofah@2.25.3",
+      "type": "library",
+      "version": "2.25.3"
+    },
+    {
+      "bom-ref": "pkg:gem/actionpack@0.9.0",
+      "name": "actionpack",
+      "purl": "pkg:gem/actionpack@0.9.0",
+      "type": "library",
+      "version": "0.9.0"
+    },
+    {
+      "bom-ref": "pkg:gem/actionpack@8.0.5.2",
+      "name": "actionpack",
+      "purl": "pkg:gem/actionpack@8.0.5.2",
+      "type": "library",
+      "version": "8.0.5.2"
+    },
+    {
+      "bom-ref": "pkg:gem/actionpack@8.1.4",
+      "name": "actionpack",
+      "purl": "pkg:gem/actionpack@8.1.4",
+      "type": "library",
+      "version": "8.1.4"
+    },
+    {
+      "bom-ref": "pkg:gem/actionpack@8.1.4.1",
+      "name": "actionpack",
+      "purl": "pkg:gem/actionpack@8.1.4.1",
+      "type": "library",
+      "version": "8.1.4.1"
+    },
+    {
+      "bom-ref": "pkg:gem/nokogiri@1.0.0",
+      "name": "nokogiri",
+      "purl": "pkg:gem/nokogiri@1.0.0",
+      "type": "library",
+      "version": "1.0.0"
+    },
+    {
+      "bom-ref": "pkg:gem/nokogiri@1.19.4",
+      "name": "nokogiri",
+      "purl": "pkg:gem/nokogiri@1.19.4",
+      "type": "library",
+      "version": "1.19.4"
+    },
+    {
+      "bom-ref": "pkg:gem/nokogiri@1.19.5",
+      "name": "nokogiri",
+      "purl": "pkg:gem/nokogiri@1.19.5",
+      "type": "library",
+      "version": "1.19.5"
+    },
+    {
+      "bom-ref": "pkg:gem/nokogiri@1.19.6",
+      "name": "nokogiri",
+      "purl": "pkg:gem/nokogiri@1.19.6",
+      "type": "library",
+      "version": "1.19.6"
+    },
+    {
+      "bom-ref": "pkg:gem/omniauth@0.0.1",
+      "name": "omniauth",
+      "purl": "pkg:gem/omniauth@0.0.1",
+      "type": "library",
+      "version": "0.0.1"
+    },
+    {
+      "bom-ref": "pkg:gem/omniauth@2.1.4",
+      "name": "omniauth",
+      "purl": "pkg:gem/omniauth@2.1.4",
+      "type": "library",
+      "version": "2.1.4"
+    },
+    {
+      "bom-ref": "pkg:gem/omniauth@2.2.0",
+      "name": "omniauth",
+      "purl": "pkg:gem/omniauth@2.2.0",
+      "type": "library",
+      "version": "2.2.0"
+    },
+    {
+      "bom-ref": "pkg:gem/omniauth@2.3.0",
+      "name": "omniauth",
+      "purl": "pkg:gem/omniauth@2.3.0",
+      "type": "library",
+      "version": "2.3.0"
+    },
+    {
+      "bom-ref": "pkg:gem/shopify_app@22.0.1",
+      "name": "shopify_app",
+      "purl": "pkg:gem/shopify_app@22.0.1",
+      "type": "library",
+      "version": "22.0.1"
+    },
+    {
+      "bom-ref": "pkg:gem/shopify_app@22.1.0",
+      "name": "shopify_app",
+      "purl": "pkg:gem/shopify_app@22.1.0",
+      "type": "library",
+      "version": "22.1.0"
+    },
+    {
+      "bom-ref": "pkg:gem/shopify_app@23.0.2",
+      "name": "shopify_app",
+      "purl": "pkg:gem/shopify_app@23.0.2",
+      "type": "library",
+      "version": "23.0.2"
+    },
+    {
+      "bom-ref": "pkg:gem/shopify_app@23.0.3",
+      "name": "shopify_app",
+      "purl": "pkg:gem/shopify_app@23.0.3",
+      "type": "library",
+      "version": "23.0.3"
+    },
+    {
+      "bom-ref": "pkg:gem/crass@0.0.1",
+      "name": "crass",
+      "purl": "pkg:gem/crass@0.0.1",
+      "type": "library",
+      "version": "0.0.1"
+    },
+    {
+      "bom-ref": "pkg:gem/crass@1.0.6",
+      "name": "crass",
+      "purl": "pkg:gem/crass@1.0.6",
+      "type": "library",
+      "version": "1.0.6"
+    },
+    {
+      "bom-ref": "pkg:gem/crass@1.0.7",
+      "name": "crass",
+      "purl": "pkg:gem/crass@1.0.7",
+      "type": "library",
+      "version": "1.0.7"
+    },
+    {
+      "bom-ref": "pkg:gem/crass@1.0.8",
+      "name": "crass",
+      "purl": "pkg:gem/crass@1.0.8",
+      "type": "library",
+      "version": "1.0.8"
+    },
+    {
+      "bom-ref": "pkg:gem/mechanize@0.1.0",
+      "name": "mechanize",
+      "purl": "pkg:gem/mechanize@0.1.0",
+      "type": "library",
+      "version": "0.1.0"
+    },
+    {
+      "bom-ref": "pkg:gem/mechanize@2.14.0",
+      "name": "mechanize",
+      "purl": "pkg:gem/mechanize@2.14.0",
+      "type": "library",
+      "version": "2.14.0"
+    },
+    {
+      "bom-ref": "pkg:gem/mechanize@2.14.1",
+      "name": "mechanize",
+      "purl": "pkg:gem/mechanize@2.14.1",
+      "type": "library",
+      "version": "2.14.1"
+    },
+    {
+      "bom-ref": "pkg:gem/mechanize@2.14.2",
+      "name": "mechanize",
+      "purl": "pkg:gem/mechanize@2.14.2",
+      "type": "library",
+      "version": "2.14.2"
+    },
+    {
+      "bom-ref": "pkg:gem/openc3@5.0.11",
+      "name": "openc3",
+      "purl": "pkg:gem/openc3@5.0.11",
+      "type": "library",
+      "version": "5.0.11"
+    },
+    {
+      "bom-ref": "pkg:gem/openc3@5.1.0",
+      "name": "openc3",
+      "purl": "pkg:gem/openc3@5.1.0",
+      "type": "library",
+      "version": "5.1.0"
+    },
+    {
+      "bom-ref": "pkg:gem/openc3@7.2.1",
+      "name": "openc3",
+      "purl": "pkg:gem/openc3@7.2.1",
+      "type": "library",
+      "version": "7.2.1"
+    },
+    {
+      "bom-ref": "pkg:gem/openc3@7.3.0",
+      "name": "openc3",
+      "purl": "pkg:gem/openc3@7.3.0",
+      "type": "library",
+      "version": "7.3.0"
+    },
+    {
+      "bom-ref": "pkg:gem/spree_api@5.3.6",
+      "name": "spree_api",
+      "purl": "pkg:gem/spree_api@5.3.6",
+      "type": "library",
+      "version": "5.3.6"
+    },
+    {
+      "bom-ref": "pkg:gem/spree_api@5.4.0",
+      "name": "spree_api",
+      "purl": "pkg:gem/spree_api@5.4.0",
+      "type": "library",
+      "version": "5.4.0"
+    },
+    {
+      "bom-ref": "pkg:gem/spree_api@5.5.3",
+      "name": "spree_api",
+      "purl": "pkg:gem/spree_api@5.5.3",
+      "type": "library",
+      "version": "5.5.3"
+    },
+    {
+      "bom-ref": "pkg:gem/spree_api@5.5.4",
+      "name": "spree_api",
+      "purl": "pkg:gem/spree_api@5.5.4",
+      "type": "library",
+      "version": "5.5.4"
+    },
+    {
+      "bom-ref": "pkg:gem/mpxj@7.2.1",
+      "name": "mpxj",
+      "purl": "pkg:gem/mpxj@7.2.1",
+      "type": "library",
+      "version": "7.2.1"
+    },
+    {
+      "bom-ref": "pkg:gem/mpxj@7.3.0",
+      "name": "mpxj",
+      "purl": "pkg:gem/mpxj@7.3.0",
+      "type": "library",
+      "version": "7.3.0"
+    },
+    {
+      "bom-ref": "pkg:gem/mpxj@16.4.1",
+      "name": "mpxj",
+      "purl": "pkg:gem/mpxj@16.4.1",
+      "type": "library",
+      "version": "16.4.1"
+    },
+    {
+      "bom-ref": "pkg:gem/mpxj@16.5.0",
+      "name": "mpxj",
+      "purl": "pkg:gem/mpxj@16.5.0",
+      "type": "library",
+      "version": "16.5.0"
+    },
+    {
+      "bom-ref": "pkg:gem/decidim-elections@0.22.0",
+      "name": "decidim-elections",
+      "purl": "pkg:gem/decidim-elections@0.22.0",
+      "type": "library",
+      "version": "0.22.0"
+    },
+    {
+      "bom-ref": "pkg:gem/decidim-elections@0.31.9",
+      "name": "decidim-elections",
+      "purl": "pkg:gem/decidim-elections@0.31.9",
+      "type": "library",
+      "version": "0.31.9"
+    },
+    {
+      "bom-ref": "pkg:gem/decidim-elections@0.32.0",
+      "name": "decidim-elections",
+      "purl": "pkg:gem/decidim-elections@0.32.0",
+      "type": "library",
+      "version": "0.32.0"
+    },
+    {
+      "bom-ref": "pkg:gem/decidim-elections@0.32.1",
+      "name": "decidim-elections",
+      "purl": "pkg:gem/decidim-elections@0.32.1",
+      "type": "library",
+      "version": "0.32.1"
+    },
+    {
+      "bom-ref": "pkg:gem/rubyzip@0.5.7",
+      "name": "rubyzip",
+      "purl": "pkg:gem/rubyzip@0.5.7",
+      "type": "library",
+      "version": "0.5.7"
+    },
+    {
+      "bom-ref": "pkg:gem/rubyzip@3.3.1",
+      "name": "rubyzip",
+      "purl": "pkg:gem/rubyzip@3.3.1",
+      "type": "library",
+      "version": "3.3.1"
+    },
+    {
+      "bom-ref": "pkg:gem/rubyzip@3.4.0",
+      "name": "rubyzip",
+      "purl": "pkg:gem/rubyzip@3.4.0",
+      "type": "library",
+      "version": "3.4.0"
+    },
+    {
+      "bom-ref": "pkg:gem/rubyzip@3.4.1",
+      "name": "rubyzip",
+      "purl": "pkg:gem/rubyzip@3.4.1",
+      "type": "library",
+      "version": "3.4.1"
+    },
+    {
+      "bom-ref": "pkg:gem/mail@1.0.0",
+      "name": "mail",
+      "purl": "pkg:gem/mail@1.0.0",
+      "type": "library",
+      "version": "1.0.0"
+    },
+    {
+      "bom-ref": "pkg:gem/mail@2.8.1",
+      "name": "mail",
+      "purl": "pkg:gem/mail@2.8.1",
+      "type": "library",
+      "version": "2.8.1"
+    },
+    {
+      "bom-ref": "pkg:gem/mail@2.9.0",
+      "name": "mail",
+      "purl": "pkg:gem/mail@2.9.0",
+      "type": "library",
+      "version": "2.9.0"
+    },
+    {
+      "bom-ref": "pkg:gem/mail@2.9.1",
+      "name": "mail",
+      "purl": "pkg:gem/mail@2.9.1",
+      "type": "library",
+      "version": "2.9.1"
+    },
+    {
+      "bom-ref": "pkg:composer/laravel/framework@v4.0.0",
+      "name": "laravel/framework",
+      "purl": "pkg:composer/laravel/framework@v4.0.0",
+      "type": "library",
+      "version": "v4.0.0"
+    },
+    {
+      "bom-ref": "pkg:composer/laravel/framework@v12.74.0",
+      "name": "laravel/framework",
+      "purl": "pkg:composer/laravel/framework@v12.74.0",
+      "type": "library",
+      "version": "v12.74.0"
+    },
+    {
+      "bom-ref": "pkg:composer/laravel/framework@v12.75.0",
+      "name": "laravel/framework",
+      "purl": "pkg:composer/laravel/framework@v12.75.0",
+      "type": "library",
+      "version": "v12.75.0"
+    },
+    {
+      "bom-ref": "pkg:composer/laravel/framework@v13.44.0",
+      "name": "laravel/framework",
+      "purl": "pkg:composer/laravel/framework@v13.44.0",
+      "type": "library",
+      "version": "v13.44.0"
+    },
+    {
+      "bom-ref": "pkg:composer/silverstripe/assets@1.0.0",
+      "name": "silverstripe/assets",
+      "purl": "pkg:composer/silverstripe/assets@1.0.0",
+      "type": "library",
+      "version": "1.0.0"
+    },
+    {
+      "bom-ref": "pkg:composer/silverstripe/assets@3.2.2",
+      "name": "silverstripe/assets",
+      "purl": "pkg:composer/silverstripe/assets@3.2.2",
+      "type": "library",
+      "version": "3.2.2"
+    },
+    {
+      "bom-ref": "pkg:composer/silverstripe/assets@3.2.3",
+      "name": "silverstripe/assets",
+      "purl": "pkg:composer/silverstripe/assets@3.2.3",
+      "type": "library",
+      "version": "3.2.3"
+    },
+    {
+      "bom-ref": "pkg:composer/silverstripe/assets@3.2.4",
+      "name": "silverstripe/assets",
+      "purl": "pkg:composer/silverstripe/assets@3.2.4",
+      "type": "library",
+      "version": "3.2.4"
+    },
+    {
+      "bom-ref": "pkg:composer/silverstripe/userforms@0.5.1",
+      "name": "silverstripe/userforms",
+      "purl": "pkg:composer/silverstripe/userforms@0.5.1",
+      "type": "library",
+      "version": "0.5.1"
+    },
+    {
+      "bom-ref": "pkg:composer/silverstripe/userforms@7.1.2",
+      "name": "silverstripe/userforms",
+      "purl": "pkg:composer/silverstripe/userforms@7.1.2",
+      "type": "library",
+      "version": "7.1.2"
+    },
+    {
+      "bom-ref": "pkg:composer/silverstripe/userforms@7.1.3",
+      "name": "silverstripe/userforms",
+      "purl": "pkg:composer/silverstripe/userforms@7.1.3",
+      "type": "library",
+      "version": "7.1.3"
+    },
+    {
+      "bom-ref": "pkg:composer/silverstripe/userforms@7.1.4",
+      "name": "silverstripe/userforms",
+      "purl": "pkg:composer/silverstripe/userforms@7.1.4",
+      "type": "library",
+      "version": "7.1.4"
+    },
+    {
+      "bom-ref": "pkg:composer/typo3/cms-backend@v9.5.31",
+      "name": "typo3/cms-backend",
+      "purl": "pkg:composer/typo3/cms-backend@v9.5.31",
+      "type": "library",
+      "version": "v9.5.31"
+    },
+    {
+      "bom-ref": "pkg:composer/typo3/cms-backend@v10.0.0",
+      "name": "typo3/cms-backend",
+      "purl": "pkg:composer/typo3/cms-backend@v10.0.0",
+      "type": "library",
+      "version": "v10.0.0"
+    },
+    {
+      "bom-ref": "pkg:composer/typo3/cms-backend@v14.3.6",
+      "name": "typo3/cms-backend",
+      "purl": "pkg:composer/typo3/cms-backend@v14.3.6",
+      "type": "library",
+      "version": "v14.3.6"
+    },
+    {
+      "bom-ref": "pkg:composer/typo3/cms-backend@v14.3.7",
+      "name": "typo3/cms-backend",
+      "purl": "pkg:composer/typo3/cms-backend@v14.3.7",
+      "type": "library",
+      "version": "v14.3.7"
+    },
+    {
+      "bom-ref": "pkg:composer/tastyigniter/ti-ext-payregister@v2.7.3",
+      "name": "tastyigniter/ti-ext-payregister",
+      "purl": "pkg:composer/tastyigniter/ti-ext-payregister@v2.7.3",
+      "type": "library",
+      "version": "v2.7.3"
+    },
+    {
+      "bom-ref": "pkg:composer/tastyigniter/ti-ext-payregister@v4.0.0",
+      "name": "tastyigniter/ti-ext-payregister",
+      "purl": "pkg:composer/tastyigniter/ti-ext-payregister@v4.0.0",
+      "type": "library",
+      "version": "v4.0.0"
+    },
+    {
+      "bom-ref": "pkg:composer/tastyigniter/ti-ext-payregister@v4.3.0",
+      "name": "tastyigniter/ti-ext-payregister",
+      "purl": "pkg:composer/tastyigniter/ti-ext-payregister@v4.3.0",
+      "type": "library",
+      "version": "v4.3.0"
+    },
+    {
+      "bom-ref": "pkg:composer/tastyigniter/ti-ext-payregister@v4.3.1",
+      "name": "tastyigniter/ti-ext-payregister",
+      "purl": "pkg:composer/tastyigniter/ti-ext-payregister@v4.3.1",
+      "type": "library",
+      "version": "v4.3.1"
+    },
+    {
+      "bom-ref": "pkg:composer/typo3/cms-lowlevel@v14.1.1",
+      "name": "typo3/cms-lowlevel",
+      "purl": "pkg:composer/typo3/cms-lowlevel@v14.1.1",
+      "type": "library",
+      "version": "v14.1.1"
+    },
+    {
+      "bom-ref": "pkg:composer/typo3/cms-lowlevel@v14.2.0",
+      "name": "typo3/cms-lowlevel",
+      "purl": "pkg:composer/typo3/cms-lowlevel@v14.2.0",
+      "type": "library",
+      "version": "v14.2.0"
+    },
+    {
+      "bom-ref": "pkg:composer/typo3/cms-lowlevel@v14.3.6",
+      "name": "typo3/cms-lowlevel",
+      "purl": "pkg:composer/typo3/cms-lowlevel@v14.3.6",
+      "type": "library",
+      "version": "v14.3.6"
+    },
+    {
+      "bom-ref": "pkg:composer/typo3/cms-lowlevel@v14.3.7",
+      "name": "typo3/cms-lowlevel",
+      "purl": "pkg:composer/typo3/cms-lowlevel@v14.3.7",
+      "type": "library",
+      "version": "v14.3.7"
+    },
+    {
+      "bom-ref": "pkg:composer/symfony/config@2.0.4",
+      "name": "symfony/config",
+      "purl": "pkg:composer/symfony/config@2.0.4",
+      "type": "library",
+      "version": "2.0.4"
+    },
+    {
+      "bom-ref": "pkg:composer/symfony/config@v5.4.56",
+      "name": "symfony/config",
+      "purl": "pkg:composer/symfony/config@v5.4.56",
+      "type": "library",
+      "version": "v5.4.56"
+    },
+    {
+      "bom-ref": "pkg:composer/symfony/config@v6.4.50",
+      "name": "symfony/config",
+      "purl": "pkg:composer/symfony/config@v6.4.50",
+      "type": "library",
+      "version": "v6.4.50"
+    },
+    {
+      "bom-ref": "pkg:composer/symfony/config@v8.1.10",
+      "name": "symfony/config",
+      "purl": "pkg:composer/symfony/config@v8.1.10",
+      "type": "library",
+      "version": "v8.1.10"
+    },
+    {
+      "bom-ref": "pkg:composer/symfony/symfony@2.0.4",
+      "name": "symfony/symfony",
+      "purl": "pkg:composer/symfony/symfony@2.0.4",
+      "type": "library",
+      "version": "2.0.4"
+    },
+    {
+      "bom-ref": "pkg:composer/symfony/symfony@v5.4.56",
+      "name": "symfony/symfony",
+      "purl": "pkg:composer/symfony/symfony@v5.4.56",
+      "type": "library",
+      "version": "v5.4.56"
+    },
+    {
+      "bom-ref": "pkg:composer/symfony/symfony@v5.4.58",
+      "name": "symfony/symfony",
+      "purl": "pkg:composer/symfony/symfony@v5.4.58",
+      "type": "library",
+      "version": "v5.4.58"
+    },
+    {
+      "bom-ref": "pkg:composer/symfony/symfony@v8.1.10",
+      "name": "symfony/symfony",
+      "purl": "pkg:composer/symfony/symfony@v8.1.10",
+      "type": "library",
+      "version": "v8.1.10"
+    },
+    {
+      "bom-ref": "pkg:composer/symfony/security-http@v2.4.0",
+      "name": "symfony/security-http",
+      "purl": "pkg:composer/symfony/security-http@v2.4.0",
+      "type": "library",
+      "version": "v2.4.0"
+    },
+    {
+      "bom-ref": "pkg:composer/symfony/security-http@v5.4.56",
+      "name": "symfony/security-http",
+      "purl": "pkg:composer/symfony/security-http@v5.4.56",
+      "type": "library",
+      "version": "v5.4.56"
+    },
+    {
+      "bom-ref": "pkg:composer/symfony/security-http@v5.4.57",
+      "name": "symfony/security-http",
+      "purl": "pkg:composer/symfony/security-http@v5.4.57",
+      "type": "library",
+      "version": "v5.4.57"
+    },
+    {
+      "bom-ref": "pkg:composer/symfony/security-http@v8.1.10",
+      "name": "symfony/security-http",
+      "purl": "pkg:composer/symfony/security-http@v8.1.10",
+      "type": "library",
+      "version": "v8.1.10"
+    },
+    {
+      "bom-ref": "pkg:composer/symfony/html-sanitizer@v6.1.0",
+      "name": "symfony/html-sanitizer",
+      "purl": "pkg:composer/symfony/html-sanitizer@v6.1.0",
+      "type": "library",
+      "version": "v6.1.0"
+    },
+    {
+      "bom-ref": "pkg:composer/symfony/html-sanitizer@v6.4.50",
+      "name": "symfony/html-sanitizer",
+      "purl": "pkg:composer/symfony/html-sanitizer@v6.4.50",
+      "type": "library",
+      "version": "v6.4.50"
+    },
+    {
+      "bom-ref": "pkg:composer/symfony/html-sanitizer@v6.4.52",
+      "name": "symfony/html-sanitizer",
+      "purl": "pkg:composer/symfony/html-sanitizer@v6.4.52",
+      "type": "library",
+      "version": "v6.4.52"
+    },
+    {
+      "bom-ref": "pkg:composer/symfony/html-sanitizer@v8.1.10",
+      "name": "symfony/html-sanitizer",
+      "purl": "pkg:composer/symfony/html-sanitizer@v8.1.10",
+      "type": "library",
+      "version": "v8.1.10"
+    },
+    {
+      "bom-ref": "pkg:composer/symfony/validator@2.0.4",
+      "name": "symfony/validator",
+      "purl": "pkg:composer/symfony/validator@2.0.4",
+      "type": "library",
+      "version": "2.0.4"
+    },
+    {
+      "bom-ref": "pkg:composer/symfony/validator@v5.4.56",
+      "name": "symfony/validator",
+      "purl": "pkg:composer/symfony/validator@v5.4.56",
+      "type": "library",
+      "version": "v5.4.56"
+    },
+    {
+      "bom-ref": "pkg:composer/symfony/validator@v5.4.57",
+      "name": "symfony/validator",
+      "purl": "pkg:composer/symfony/validator@v5.4.57",
+      "type": "library",
+      "version": "v5.4.57"
+    },
+    {
+      "bom-ref": "pkg:composer/symfony/validator@v8.1.10",
+      "name": "symfony/validator",
+      "purl": "pkg:composer/symfony/validator@v8.1.10",
+      "type": "library",
+      "version": "v8.1.10"
+    },
+    {
+      "bom-ref": "pkg:composer/symfony/http-client@v4.3.0",
+      "name": "symfony/http-client",
+      "purl": "pkg:composer/symfony/http-client@v4.3.0",
+      "type": "library",
+      "version": "v4.3.0"
+    },
+    {
+      "bom-ref": "pkg:composer/symfony/http-client@v5.4.56",
+      "name": "symfony/http-client",
+      "purl": "pkg:composer/symfony/http-client@v5.4.56",
+      "type": "library",
+      "version": "v5.4.56"
+    },
+    {
+      "bom-ref": "pkg:composer/symfony/http-client@v5.4.57",
+      "name": "symfony/http-client",
+      "purl": "pkg:composer/symfony/http-client@v5.4.57",
+      "type": "library",
+      "version": "v5.4.57"
+    },
+    {
+      "bom-ref": "pkg:composer/symfony/http-client@v8.1.10",
+      "name": "symfony/http-client",
+      "purl": "pkg:composer/symfony/http-client@v8.1.10",
+      "type": "library",
+      "version": "v8.1.10"
+    },
+    {
+      "bom-ref": "pkg:composer/symfony/serializer@2.0.4",
+      "name": "symfony/serializer",
+      "purl": "pkg:composer/symfony/serializer@2.0.4",
+      "type": "library",
+      "version": "2.0.4"
+    },
+    {
+      "bom-ref": "pkg:composer/symfony/serializer@v5.4.56",
+      "name": "symfony/serializer",
+      "purl": "pkg:composer/symfony/serializer@v5.4.56",
+      "type": "library",
+      "version": "v5.4.56"
+    },
+    {
+      "bom-ref": "pkg:composer/symfony/serializer@v6.4.8",
+      "name": "symfony/serializer",
+      "purl": "pkg:composer/symfony/serializer@v6.4.8",
+      "type": "library",
+      "version": "v6.4.8"
+    },
+    {
+      "bom-ref": "pkg:composer/symfony/serializer@v8.1.10",
+      "name": "symfony/serializer",
+      "purl": "pkg:composer/symfony/serializer@v8.1.10",
+      "type": "library",
+      "version": "v8.1.10"
+    },
+    {
+      "bom-ref": "pkg:composer/symfony/http-kernel@2.0.4",
+      "name": "symfony/http-kernel",
+      "purl": "pkg:composer/symfony/http-kernel@2.0.4",
+      "type": "library",
+      "version": "2.0.4"
+    },
+    {
+      "bom-ref": "pkg:composer/symfony/http-kernel@v5.4.56",
+      "name": "symfony/http-kernel",
+      "purl": "pkg:composer/symfony/http-kernel@v5.4.56",
+      "type": "library",
+      "version": "v5.4.56"
+    },
+    {
+      "bom-ref": "pkg:composer/symfony/http-kernel@v5.4.58",
+      "name": "symfony/http-kernel",
+      "purl": "pkg:composer/symfony/http-kernel@v5.4.58",
+      "type": "library",
+      "version": "v5.4.58"
+    },
+    {
+      "bom-ref": "pkg:composer/symfony/http-kernel@v8.1.10",
+      "name": "symfony/http-kernel",
+      "purl": "pkg:composer/symfony/http-kernel@v8.1.10",
+      "type": "library",
+      "version": "v8.1.10"
+    },
+    {
+      "bom-ref": "pkg:composer/symfony/routing@2.0.4",
+      "name": "symfony/routing",
+      "purl": "pkg:composer/symfony/routing@2.0.4",
+      "type": "library",
+      "version": "2.0.4"
+    },
+    {
+      "bom-ref": "pkg:composer/symfony/routing@v5.4.56",
+      "name": "symfony/routing",
+      "purl": "pkg:composer/symfony/routing@v5.4.56",
+      "type": "library",
+      "version": "v5.4.56"
+    },
+    {
+      "bom-ref": "pkg:composer/symfony/routing@v5.4.57",
+      "name": "symfony/routing",
+      "purl": "pkg:composer/symfony/routing@v5.4.57",
+      "type": "library",
+      "version": "v5.4.57"
+    },
+    {
+      "bom-ref": "pkg:composer/symfony/routing@v8.1.10",
+      "name": "symfony/routing",
+      "purl": "pkg:composer/symfony/routing@v8.1.10",
+      "type": "library",
+      "version": "v8.1.10"
+    },
+    {
+      "bom-ref": "pkg:composer/tastyigniter/core@v4.0.0",
+      "name": "tastyigniter/core",
+      "purl": "pkg:composer/tastyigniter/core@v4.0.0",
+      "type": "library",
+      "version": "v4.0.0"
+    },
+    {
+      "bom-ref": "pkg:composer/tastyigniter/core@v4.4.3",
+      "name": "tastyigniter/core",
+      "purl": "pkg:composer/tastyigniter/core@v4.4.3",
+      "type": "library",
+      "version": "v4.4.3"
+    },
+    {
+      "bom-ref": "pkg:composer/tastyigniter/core@v4.4.4",
+      "name": "tastyigniter/core",
+      "purl": "pkg:composer/tastyigniter/core@v4.4.4",
+      "type": "library",
+      "version": "v4.4.4"
+    },
+    {
+      "bom-ref": "pkg:composer/tastyigniter/core@v4.4.5",
+      "name": "tastyigniter/core",
+      "purl": "pkg:composer/tastyigniter/core@v4.4.5",
+      "type": "library",
+      "version": "v4.4.5"
+    },
+    {
+      "bom-ref": "pkg:composer/tastyigniter/ti-ext-user@v1.9.2",
+      "name": "tastyigniter/ti-ext-user",
+      "purl": "pkg:composer/tastyigniter/ti-ext-user@v1.9.2",
+      "type": "library",
+      "version": "v1.9.2"
+    },
+    {
+      "bom-ref": "pkg:composer/tastyigniter/ti-ext-user@v4.1.4",
+      "name": "tastyigniter/ti-ext-user",
+      "purl": "pkg:composer/tastyigniter/ti-ext-user@v4.1.4",
+      "type": "library",
+      "version": "v4.1.4"
+    },
+    {
+      "bom-ref": "pkg:composer/tastyigniter/ti-ext-user@v4.2.0",
+      "name": "tastyigniter/ti-ext-user",
+      "purl": "pkg:composer/tastyigniter/ti-ext-user@v4.2.0",
+      "type": "library",
+      "version": "v4.2.0"
+    },
+    {
+      "bom-ref": "pkg:composer/tastyigniter/ti-ext-user@v4.2.1",
+      "name": "tastyigniter/ti-ext-user",
+      "purl": "pkg:composer/tastyigniter/ti-ext-user@v4.2.1",
+      "type": "library",
+      "version": "v4.2.1"
+    },
+    {
+      "bom-ref": "pkg:composer/tastyigniter/ti-theme-orange@v2.13.1",
+      "name": "tastyigniter/ti-theme-orange",
+      "purl": "pkg:composer/tastyigniter/ti-theme-orange@v2.13.1",
+      "type": "library",
+      "version": "v2.13.1"
+    },
+    {
+      "bom-ref": "pkg:composer/tastyigniter/ti-theme-orange@v4.2.2",
+      "name": "tastyigniter/ti-theme-orange",
+      "purl": "pkg:composer/tastyigniter/ti-theme-orange@v4.2.2",
+      "type": "library",
+      "version": "v4.2.2"
+    },
+    {
+      "bom-ref": "pkg:composer/tastyigniter/ti-theme-orange@v4.3.0",
+      "name": "tastyigniter/ti-theme-orange",
+      "purl": "pkg:composer/tastyigniter/ti-theme-orange@v4.3.0",
+      "type": "library",
+      "version": "v4.3.0"
+    },
+    {
+      "bom-ref": "pkg:composer/tastyigniter/ti-theme-orange@v4.3.1",
+      "name": "tastyigniter/ti-theme-orange",
+      "purl": "pkg:composer/tastyigniter/ti-theme-orange@v4.3.1",
+      "type": "library",
+      "version": "v4.3.1"
+    },
+    {
+      "bom-ref": "pkg:composer/tastyigniter/tastyigniter@v0.5.0",
+      "name": "tastyigniter/tastyigniter",
+      "purl": "pkg:composer/tastyigniter/tastyigniter@v0.5.0",
+      "type": "library",
+      "version": "v0.5.0"
+    },
+    {
+      "bom-ref": "pkg:composer/tastyigniter/tastyigniter@v4.3.0",
+      "name": "tastyigniter/tastyigniter",
+      "purl": "pkg:composer/tastyigniter/tastyigniter@v4.3.0",
+      "type": "library",
+      "version": "v4.3.0"
+    },
+    {
+      "bom-ref": "pkg:composer/tastyigniter/tastyigniter@v4.3.1",
+      "name": "tastyigniter/tastyigniter",
+      "purl": "pkg:composer/tastyigniter/tastyigniter@v4.3.1",
+      "type": "library",
+      "version": "v4.3.1"
+    },
+    {
+      "bom-ref": "pkg:composer/tastyigniter/tastyigniter@v4.3.2",
+      "name": "tastyigniter/tastyigniter",
+      "purl": "pkg:composer/tastyigniter/tastyigniter@v4.3.2",
+      "type": "library",
+      "version": "v4.3.2"
+    },
+    {
+      "bom-ref": "pkg:composer/power-components/livewire-powergrid@v5.10.7",
+      "name": "power-components/livewire-powergrid",
+      "purl": "pkg:composer/power-components/livewire-powergrid@v5.10.7",
+      "type": "library",
+      "version": "v5.10.7"
+    },
+    {
+      "bom-ref": "pkg:composer/power-components/livewire-powergrid@v6.0.0",
+      "name": "power-components/livewire-powergrid",
+      "purl": "pkg:composer/power-components/livewire-powergrid@v6.0.0",
+      "type": "library",
+      "version": "v6.0.0"
+    },
+    {
+      "bom-ref": "pkg:composer/power-components/livewire-powergrid@v6.10.3",
+      "name": "power-components/livewire-powergrid",
+      "purl": "pkg:composer/power-components/livewire-powergrid@v6.10.3",
+      "type": "library",
+      "version": "v6.10.3"
+    },
+    {
+      "bom-ref": "pkg:composer/power-components/livewire-powergrid@v6.10.4",
+      "name": "power-components/livewire-powergrid",
+      "purl": "pkg:composer/power-components/livewire-powergrid@v6.10.4",
+      "type": "library",
+      "version": "v6.10.4"
+    },
+    {
+      "bom-ref": "pkg:composer/petebishwhip/laradocs@v0.3.0",
+      "name": "petebishwhip/laradocs",
+      "purl": "pkg:composer/petebishwhip/laradocs@v0.3.0",
+      "type": "library",
+      "version": "v0.3.0"
+    },
+    {
+      "bom-ref": "pkg:composer/petebishwhip/laradocs@v0.4.0",
+      "name": "petebishwhip/laradocs",
+      "purl": "pkg:composer/petebishwhip/laradocs@v0.4.0",
+      "type": "library",
+      "version": "v0.4.0"
+    },
+    {
+      "bom-ref": "pkg:composer/petebishwhip/laradocs@v0.6.1",
+      "name": "petebishwhip/laradocs",
+      "purl": "pkg:composer/petebishwhip/laradocs@v0.6.1",
+      "type": "library",
+      "version": "v0.6.1"
+    },
+    {
+      "bom-ref": "pkg:composer/petebishwhip/laradocs@v1.0.0",
+      "name": "petebishwhip/laradocs",
+      "purl": "pkg:composer/petebishwhip/laradocs@v1.0.0",
+      "type": "library",
+      "version": "v1.0.0"
+    },
+    {
+      "bom-ref": "pkg:composer/cakephp/twig-view@1.0.0",
+      "name": "cakephp/twig-view",
+      "purl": "pkg:composer/cakephp/twig-view@1.0.0",
+      "type": "library",
+      "version": "1.0.0"
+    },
+    {
+      "bom-ref": "pkg:composer/cakephp/twig-view@1.3.3",
+      "name": "cakephp/twig-view",
+      "purl": "pkg:composer/cakephp/twig-view@1.3.3",
+      "type": "library",
+      "version": "1.3.3"
+    },
+    {
+      "bom-ref": "pkg:composer/cakephp/twig-view@1.3.4",
+      "name": "cakephp/twig-view",
+      "purl": "pkg:composer/cakephp/twig-view@1.3.4",
+      "type": "library",
+      "version": "1.3.4"
+    },
+    {
+      "bom-ref": "pkg:composer/cakephp/twig-view@2.1.1",
+      "name": "cakephp/twig-view",
+      "purl": "pkg:composer/cakephp/twig-view@2.1.1",
+      "type": "library",
+      "version": "2.1.1"
+    },
+    {
+      "bom-ref": "pkg:composer/wwbn/avideo@10.4",
+      "name": "wwbn/avideo",
+      "purl": "pkg:composer/wwbn/avideo@10.4",
+      "type": "library",
+      "version": "10.4"
+    },
+    {
+      "bom-ref": "pkg:composer/wwbn/avideo@29.0",
+      "name": "wwbn/avideo",
+      "purl": "pkg:composer/wwbn/avideo@29.0",
+      "type": "library",
+      "version": "29.0"
+    },
+    {
+      "bom-ref": "pkg:composer/wwbn/avideo@v29.1.0",
+      "name": "wwbn/avideo",
+      "purl": "pkg:composer/wwbn/avideo@v29.1.0",
+      "type": "library",
+      "version": "v29.1.0"
+    },
+    {
+      "bom-ref": "pkg:composer/wwbn/avideo@v29.1.1",
+      "name": "wwbn/avideo",
+      "purl": "pkg:composer/wwbn/avideo@v29.1.1",
+      "type": "library",
+      "version": "v29.1.1"
+    },
+    {
+      "bom-ref": "pkg:composer/paymenter/paymenter@0.1",
+      "name": "paymenter/paymenter",
+      "purl": "pkg:composer/paymenter/paymenter@0.1",
+      "type": "library",
+      "version": "0.1"
+    },
+    {
+      "bom-ref": "pkg:composer/paymenter/paymenter@v1.5.6",
+      "name": "paymenter/paymenter",
+      "purl": "pkg:composer/paymenter/paymenter@v1.5.6",
+      "type": "library",
+      "version": "v1.5.6"
+    },
+    {
+      "bom-ref": "pkg:composer/paymenter/paymenter@v1.5.7",
+      "name": "paymenter/paymenter",
+      "purl": "pkg:composer/paymenter/paymenter@v1.5.7",
+      "type": "library",
+      "version": "v1.5.7"
+    },
+    {
+      "bom-ref": "pkg:composer/paymenter/paymenter@v1.5.8",
+      "name": "paymenter/paymenter",
+      "purl": "pkg:composer/paymenter/paymenter@v1.5.8",
+      "type": "library",
+      "version": "v1.5.8"
+    },
+    {
+      "bom-ref": "pkg:composer/poweradmin/poweradmin@v3.9.14",
+      "name": "poweradmin/poweradmin",
+      "purl": "pkg:composer/poweradmin/poweradmin@v3.9.14",
+      "type": "library",
+      "version": "v3.9.14"
+    },
+    {
+      "bom-ref": "pkg:composer/poweradmin/poweradmin@v4.0.0",
+      "name": "poweradmin/poweradmin",
+      "purl": "pkg:composer/poweradmin/poweradmin@v4.0.0",
+      "type": "library",
+      "version": "v4.0.0"
+    },
+    {
+      "bom-ref": "pkg:composer/poweradmin/poweradmin@v4.4.0",
+      "name": "poweradmin/poweradmin",
+      "purl": "pkg:composer/poweradmin/poweradmin@v4.4.0",
+      "type": "library",
+      "version": "v4.4.0"
+    },
+    {
+      "bom-ref": "pkg:composer/poweradmin/poweradmin@v4.4.1",
+      "name": "poweradmin/poweradmin",
+      "purl": "pkg:composer/poweradmin/poweradmin@v4.4.1",
+      "type": "library",
+      "version": "v4.4.1"
+    }
+  ],
+  "dependencies": [
+    {
+      "dependsOn": [
+        "pkg:maven/org.bahmni.module/bahmnicore-omod@0.93.1",
+        "pkg:maven/org.bahmni.module/bahmnicore-omod@1.0.0",
+        "pkg:maven/org.bahmni.module/bahmnicore-omod@2.0.0",
+        "pkg:maven/org.bahmni.module/bahmnicore-omod@2.0.1",
+        "pkg:maven/org.http4s/http4s-ember-core_2.12@0.21.0",
+        "pkg:maven/org.http4s/http4s-ember-core_2.12@0.23.34",
+        "pkg:maven/org.http4s/http4s-ember-core_2.12@0.23.35",
+        "pkg:maven/org.http4s/http4s-ember-core_2.12@0.23.36",
+        "pkg:maven/org.http4s/http4s-client_2.12@0.15.0",
+        "pkg:maven/org.http4s/http4s-client_2.12@0.23.34",
+        "pkg:maven/org.http4s/http4s-client_2.12@0.23.35",
+        "pkg:maven/org.http4s/http4s-client_2.12@0.23.36",
+        "pkg:maven/org.http4s/http4s-core_2.12@0.15.0",
+        "pkg:maven/org.http4s/http4s-core_2.12@0.23.34",
+        "pkg:maven/org.http4s/http4s-core_2.12@0.23.35",
+        "pkg:maven/org.http4s/http4s-core_2.12@0.23.36",
+        "pkg:maven/org.jline/jline-builtins@3.2.0",
+        "pkg:maven/org.jline/jline-builtins@3.30.15",
+        "pkg:maven/org.jline/jline-builtins@3.30.17",
+        "pkg:maven/org.jline/jline-builtins@4.3.0",
+        "pkg:maven/org.gradle/gradle-core@0.8",
+        "pkg:maven/org.gradle/gradle-core@8.14.4",
+        "pkg:maven/org.gradle/gradle-core@8.14.8",
+        "pkg:maven/org.gradle/gradle-core@9.2.1",
+        "pkg:maven/io.openremote/openremote-manager@1.2.0",
+        "pkg:maven/io.openremote/openremote-manager@1.30.1",
+        "pkg:maven/io.openremote/openremote-manager@1.31.0",
+        "pkg:maven/io.openremote/openremote-manager@1.31.1",
+        "pkg:maven/org.omnifaces/omnifaces@5.1",
+        "pkg:maven/org.omnifaces/omnifaces@5.2",
+        "pkg:maven/org.omnifaces/omnifaces@5.4.2",
+        "pkg:maven/org.omnifaces/omnifaces@5.4.3",
+        "pkg:maven/org.pgpainless/pgpainless-core@0.1.0",
+        "pkg:maven/org.pgpainless/pgpainless-core@1.7.8",
+        "pkg:maven/org.pgpainless/pgpainless-core@2.0.3",
+        "pkg:maven/org.pgpainless/pgpainless-core@2.0.4",
+        "pkg:maven/com.ing.data/cassandra-jdbc-wrapper@4.4.0",
+        "pkg:maven/com.ing.data/cassandra-jdbc-wrapper@4.16.4",
+        "pkg:maven/com.ing.data/cassandra-jdbc-wrapper@4.16.7",
+        "pkg:maven/com.ing.data/cassandra-jdbc-wrapper@5.0.1",
+        "pkg:maven/software.amazon.jdbc/aws-advanced-jdbc-wrapper@3.2.0",
+        "pkg:maven/software.amazon.jdbc/aws-advanced-jdbc-wrapper@3.3.0",
+        "pkg:maven/software.amazon.jdbc/aws-advanced-jdbc-wrapper@4.0.0",
+        "pkg:maven/software.amazon.jdbc/aws-advanced-jdbc-wrapper@4.0.1",
+        "pkg:maven/com.gradleup.shadow/com.gradleup.shadow.gradle.plugin@8.3.0",
+        "pkg:maven/com.gradleup.shadow/com.gradleup.shadow.gradle.plugin@9.5.1",
+        "pkg:maven/com.gradleup.shadow/com.gradleup.shadow.gradle.plugin@9.6.0",
+        "pkg:maven/com.gradleup.shadow/com.gradleup.shadow.gradle.plugin@9.6.1",
+        "pkg:maven/org.json/json@20141113",
+        "pkg:maven/org.json/json@20150729",
+        "pkg:maven/org.json/json@20260522",
+        "pkg:maven/org.json/json@20260719",
+        "pkg:maven/org.zeroturnaround/zt-zip@1.4",
+        "pkg:maven/org.zeroturnaround/zt-zip@1.18.0",
+        "pkg:maven/org.zeroturnaround/zt-zip@1.18.1",
+        "pkg:maven/org.zeroturnaround/zt-zip@1.18.2",
+        "pkg:maven/org.eclipse.hawkbit/hawkbit-ddi-resource@0.2.0",
+        "pkg:maven/org.eclipse.hawkbit/hawkbit-ddi-resource@1.0.3",
+        "pkg:maven/org.eclipse.hawkbit/hawkbit-ddi-resource@1.0.4",
+        "pkg:maven/org.eclipse.hawkbit/hawkbit-ddi-resource@1.1.0",
+        "pkg:maven/org.keycloak/keycloak-services@5.0.0",
+        "pkg:maven/org.keycloak/keycloak-services@26.6.3",
+        "pkg:maven/org.keycloak/keycloak-services@26.6.4",
+        "pkg:maven/org.keycloak/keycloak-services@26.7.0",
+        "pkg:maven/org.mariadb.jdbc/mariadb-java-client@2.7.15",
+        "pkg:maven/org.mariadb.jdbc/mariadb-java-client@3.0.3",
+        "pkg:maven/org.mariadb.jdbc/mariadb-java-client@3.5.10",
+        "pkg:maven/org.mariadb.jdbc/mariadb-java-client@3.5.11",
+        "pkg:maven/gov.nsa.emissary/emissary@8.0.0",
+        "pkg:maven/gov.nsa.emissary/emissary@8.49.0",
+        "pkg:maven/gov.nsa.emissary/emissary@8.50.0",
+        "pkg:maven/gov.nsa.emissary/emissary@8.51.0",
+        "pkg:maven/org.keycloak/keycloak-policy-enforcer@21.1.0",
+        "pkg:maven/org.keycloak/keycloak-policy-enforcer@26.0.9",
+        "pkg:maven/org.keycloak/keycloak-policy-enforcer@26.0.10",
+        "pkg:maven/org.keycloak/keycloak-policy-enforcer@26.0.11",
+        "pkg:maven/io.opentelemetry/opentelemetry-api@0.2.0",
+        "pkg:maven/io.opentelemetry/opentelemetry-api@1.66.0",
+        "pkg:maven/io.opentelemetry/opentelemetry-api@1.67.0",
+        "pkg:maven/io.opentelemetry/opentelemetry-api@1.68.0",
+        "pkg:maven/org.xerial.snappy/snappy-java@1.0.3",
+        "pkg:maven/org.xerial.snappy/snappy-java@1.1.10.8",
+        "pkg:maven/org.xerial.snappy/snappy-java@1.1.10.9",
+        "pkg:maven/org.xerial.snappy/snappy-java@1.1.10.10",
+        "pkg:maven/ognl/ognl@2.1.4",
+        "pkg:maven/ognl/ognl@3.4.12",
+        "pkg:maven/ognl/ognl@3.4.13",
+        "pkg:maven/ognl/ognl@3.4.14",
+        "pkg:maven/org.bytedeco/javacv@0.8",
+        "pkg:maven/org.bytedeco/javacv@1.5.12",
+        "pkg:maven/org.bytedeco/javacv@1.5.13",
+        "pkg:maven/org.bytedeco/javacv@1.5.14",
+        "pkg:maven/com.github.junrar/junrar@0.7",
+        "pkg:maven/com.github.junrar/junrar@7.6.0",
+        "pkg:maven/com.github.junrar/junrar@7.6.1",
+        "pkg:maven/com.github.junrar/junrar@8.0.0",
+        "pkg:maven/com.hazelcast/hazelcast@1.5",
+        "pkg:maven/com.hazelcast/hazelcast@5.5.0",
+        "pkg:maven/com.hazelcast/hazelcast@5.6.0",
+        "pkg:maven/com.hazelcast/hazelcast@5.7.0",
+        "pkg:nuget/Refitter@0.3.0",
+        "pkg:nuget/Refitter@2.1.0",
+        "pkg:nuget/Refitter@2.1.1",
+        "pkg:nuget/Refitter@2.1.2",
+        "pkg:nuget/SharpIppNext@1.0.0",
+        "pkg:nuget/SharpIppNext@4.0.2",
+        "pkg:nuget/SharpIppNext@4.1.0",
+        "pkg:nuget/SharpIppNext@4.1.1",
+        "pkg:nuget/AutoMapper@1.1.0.118",
+        "pkg:nuget/AutoMapper@15.1.4",
+        "pkg:nuget/AutoMapper@16.2.0",
+        "pkg:nuget/AutoMapper@16.3.0",
+        "pkg:nuget/Aspire.Dashboard.Sdk.linux-arm64@8.0.0",
+        "pkg:nuget/Aspire.Dashboard.Sdk.linux-arm64@13.6.4",
+        "pkg:nuget/Aspire.Dashboard.Sdk.linux-arm64@13.6.5",
+        "pkg:nuget/Aspire.Dashboard.Sdk.linux-arm64@17.0.0",
+        "pkg:nuget/Aspire.Dashboard.Sdk.linux-musl-x64@9.4.0",
+        "pkg:nuget/Aspire.Dashboard.Sdk.linux-musl-x64@13.6.4",
+        "pkg:nuget/Aspire.Dashboard.Sdk.linux-musl-x64@13.6.5",
+        "pkg:nuget/Aspire.Dashboard.Sdk.linux-musl-x64@17.0.0",
+        "pkg:nuget/Aspire.Dashboard.Sdk.linux-x64@8.0.0",
+        "pkg:nuget/Aspire.Dashboard.Sdk.linux-x64@13.6.4",
+        "pkg:nuget/Aspire.Dashboard.Sdk.linux-x64@13.6.5",
+        "pkg:nuget/Aspire.Dashboard.Sdk.linux-x64@17.0.0",
+        "pkg:nuget/Aspire.Dashboard.Sdk.osx-arm64@8.0.0",
+        "pkg:nuget/Aspire.Dashboard.Sdk.osx-arm64@13.6.4",
+        "pkg:nuget/Aspire.Dashboard.Sdk.osx-arm64@13.6.5",
+        "pkg:nuget/Aspire.Dashboard.Sdk.osx-arm64@17.0.0",
+        "pkg:nuget/Aspire.Dashboard.Sdk.osx-x64@8.0.0",
+        "pkg:nuget/Aspire.Dashboard.Sdk.osx-x64@13.6.4",
+        "pkg:nuget/Aspire.Dashboard.Sdk.osx-x64@13.6.5",
+        "pkg:nuget/Aspire.Dashboard.Sdk.osx-x64@17.0.0",
+        "pkg:nuget/Aspire.Dashboard.Sdk.win-arm64@8.0.0",
+        "pkg:nuget/Aspire.Dashboard.Sdk.win-arm64@13.6.4",
+        "pkg:nuget/Aspire.Dashboard.Sdk.win-arm64@13.6.5",
+        "pkg:nuget/Aspire.Dashboard.Sdk.win-arm64@17.0.0",
+        "pkg:nuget/Aspire.Dashboard.Sdk.win-x64@8.0.0",
+        "pkg:nuget/Aspire.Dashboard.Sdk.win-x64@13.6.4",
+        "pkg:nuget/Aspire.Dashboard.Sdk.win-x64@13.6.5",
+        "pkg:nuget/Aspire.Dashboard.Sdk.win-x64@17.0.0",
+        "pkg:nuget/Aspire.Cli@13.1.3",
+        "pkg:nuget/Aspire.Cli@13.2.0",
+        "pkg:nuget/Aspire.Cli@13.6.4",
+        "pkg:nuget/Aspire.Cli@13.6.5",
+        "pkg:nuget/Aspire.Cli.linux-arm64@13.3.0",
+        "pkg:nuget/Aspire.Cli.linux-arm64@13.6.4",
+        "pkg:nuget/Aspire.Cli.linux-arm64@13.6.5",
+        "pkg:nuget/Aspire.Cli.linux-arm64@17.0.0",
+        "pkg:nuget/Aspire.Cli.linux-musl-x64@13.3.0",
+        "pkg:nuget/Aspire.Cli.linux-musl-x64@13.6.4",
+        "pkg:nuget/Aspire.Cli.linux-musl-x64@13.6.5",
+        "pkg:nuget/Aspire.Cli.linux-musl-x64@17.0.0",
+        "pkg:nuget/Aspire.Cli.linux-x64@13.3.0",
+        "pkg:nuget/Aspire.Cli.linux-x64@13.6.4",
+        "pkg:nuget/Aspire.Cli.linux-x64@13.6.5",
+        "pkg:nuget/Aspire.Cli.linux-x64@17.0.0",
+        "pkg:nuget/Aspire.Cli.osx-arm64@13.3.0",
+        "pkg:nuget/Aspire.Cli.osx-arm64@13.6.4",
+        "pkg:nuget/Aspire.Cli.osx-arm64@13.6.5",
+        "pkg:nuget/Aspire.Cli.osx-arm64@17.0.0",
+        "pkg:nuget/Aspire.Cli.osx-x64@13.3.0",
+        "pkg:nuget/Aspire.Cli.osx-x64@13.6.4",
+        "pkg:nuget/Aspire.Cli.osx-x64@13.6.5",
+        "pkg:nuget/Aspire.Cli.osx-x64@17.0.0",
+        "pkg:nuget/Microsoft.AspNetCore.App.Runtime.win-arm64@7.0.20",
+        "pkg:nuget/Microsoft.AspNetCore.App.Runtime.win-arm64@8.0.0",
+        "pkg:nuget/Microsoft.AspNetCore.App.Runtime.win-arm64@10.0.14",
+        "pkg:nuget/Microsoft.AspNetCore.App.Runtime.win-arm64@10.0.15",
+        "pkg:nuget/Microsoft.AspNetCore.App.Runtime.win-x64@7.0.20",
+        "pkg:nuget/Microsoft.AspNetCore.App.Runtime.win-x64@8.0.0",
+        "pkg:nuget/Microsoft.AspNetCore.App.Runtime.win-x64@10.0.14",
+        "pkg:nuget/Microsoft.AspNetCore.App.Runtime.win-x64@10.0.15",
+        "pkg:nuget/Microsoft.AspNetCore.App.Runtime.win-x86@7.0.20",
+        "pkg:nuget/Microsoft.AspNetCore.App.Runtime.win-x86@8.0.0",
+        "pkg:nuget/Microsoft.AspNetCore.App.Runtime.win-x86@10.0.14",
+        "pkg:nuget/Microsoft.AspNetCore.App.Runtime.win-x86@10.0.15",
+        "pkg:nuget/Microsoft.AspNetCore.Server.HttpSys@2.3.9",
+        "pkg:nuget/Microsoft.AspNetCore.Server.HttpSys@2.3.10",
+        "pkg:nuget/Microsoft.AspNetCore.Server.HttpSys@2.3.13",
+        "pkg:nuget/Microsoft.AspNetCore.Server.HttpSys@2.3.14",
+        "pkg:nuget/Microsoft.AspNetCore.Http.Connections@1.1.0",
+        "pkg:nuget/Microsoft.AspNetCore.Http.Connections@1.2.0",
+        "pkg:nuget/Microsoft.AspNetCore.Http.Connections@1.2.13",
+        "pkg:nuget/Microsoft.AspNetCore.Http.Connections@1.2.14",
+        "pkg:nuget/Microsoft.AspNetCore.WebUtilities@2.2.0",
+        "pkg:nuget/Microsoft.AspNetCore.WebUtilities@2.3.0",
+        "pkg:nuget/Microsoft.AspNetCore.WebUtilities@2.3.13",
+        "pkg:nuget/Microsoft.AspNetCore.WebUtilities@2.3.14",
+        "pkg:nuget/Aspire.Hosting@8.0.0",
+        "pkg:nuget/Aspire.Hosting@13.6.4",
+        "pkg:nuget/Aspire.Hosting@13.6.5",
+        "pkg:nuget/Aspire.Hosting@17.0.0",
+        "pkg:nuget/Aspire.Hosting.AppHost@8.0.0",
+        "pkg:nuget/Aspire.Hosting.AppHost@13.6.4",
+        "pkg:nuget/Aspire.Hosting.AppHost@13.6.5",
+        "pkg:nuget/Aspire.Hosting.AppHost@17.0.0",
+        "pkg:nuget/Microsoft.NETCore.App.Runtime.Mono.LLVM.linux-arm64@7.0.20",
+        "pkg:nuget/Microsoft.NETCore.App.Runtime.Mono.LLVM.linux-arm64@8.0.0",
+        "pkg:nuget/Microsoft.NETCore.App.Runtime.Mono.LLVM.linux-arm64@8.0.32",
+        "pkg:nuget/Microsoft.NETCore.App.Runtime.Mono.LLVM.linux-arm64@8.0.33",
+        "pkg:gem/rack@2.2.26",
+        "pkg:gem/rack@3.0.0",
+        "pkg:gem/rack@3.2.8",
+        "pkg:gem/rack@3.2.9",
+        "pkg:gem/addressable@2.3.8",
+        "pkg:gem/addressable@2.4.0",
+        "pkg:gem/addressable@2.9.2",
+        "pkg:gem/addressable@2.10.0",
+        "pkg:gem/json@2.17.1.2",
+        "pkg:gem/json@2.18.0",
+        "pkg:gem/json@2.19.2",
+        "pkg:gem/json@2.19.3",
+        "pkg:gem/websocket-driver@0.1.0",
+        "pkg:gem/websocket-driver@0.9.0",
+        "pkg:gem/websocket-driver@0.9.1",
+        "pkg:gem/websocket-driver@0.9.2",
+        "pkg:gem/permessage_deflate@0.1.0",
+        "pkg:gem/permessage_deflate@0.1.3",
+        "pkg:gem/permessage_deflate@0.1.4",
+        "pkg:gem/permessage_deflate@0.2.0",
+        "pkg:gem/websocket-extensions@0.1.0",
+        "pkg:gem/websocket-extensions@0.1.5",
+        "pkg:gem/websocket-extensions@0.2.0",
+        "pkg:gem/websocket-extensions@0.3.0",
+        "pkg:gem/secp256k1-native@0.15.0",
+        "pkg:gem/secp256k1-native@0.16.0",
+        "pkg:gem/secp256k1-native@0.17.0",
+        "pkg:gem/secp256k1-native@0.18.0",
+        "pkg:gem/doorkeeper@0.1.0",
+        "pkg:gem/doorkeeper@5.9.0",
+        "pkg:gem/doorkeeper@5.9.1",
+        "pkg:gem/doorkeeper@5.9.2",
+        "pkg:gem/mustache@0.1.0",
+        "pkg:gem/mustache@1.1.1",
+        "pkg:gem/mustache@1.1.2",
+        "pkg:gem/mustache@1.1.3",
+        "pkg:gem/sqlite3@0.0.0",
+        "pkg:gem/sqlite3@2.10.0",
+        "pkg:gem/sqlite3@2.10.1",
+        "pkg:gem/sqlite3@2.10.2",
+        "pkg:gem/rails-html-sanitizer@1.0.0",
+        "pkg:gem/rails-html-sanitizer@1.7.0",
+        "pkg:gem/rails-html-sanitizer@1.7.1",
+        "pkg:gem/rails-html-sanitizer@1.7.2",
+        "pkg:gem/msgpack@0.0.1",
+        "pkg:gem/msgpack@1.8.5",
+        "pkg:gem/msgpack@1.8.6",
+        "pkg:gem/msgpack@1.8.7",
+        "pkg:gem/loofah@0.2.0",
+        "pkg:gem/loofah@2.25.1",
+        "pkg:gem/loofah@2.25.2",
+        "pkg:gem/loofah@2.25.3",
+        "pkg:gem/actionpack@0.9.0",
+        "pkg:gem/actionpack@8.0.5.2",
+        "pkg:gem/actionpack@8.1.4",
+        "pkg:gem/actionpack@8.1.4.1",
+        "pkg:gem/nokogiri@1.0.0",
+        "pkg:gem/nokogiri@1.19.4",
+        "pkg:gem/nokogiri@1.19.5",
+        "pkg:gem/nokogiri@1.19.6",
+        "pkg:gem/omniauth@0.0.1",
+        "pkg:gem/omniauth@2.1.4",
+        "pkg:gem/omniauth@2.2.0",
+        "pkg:gem/omniauth@2.3.0",
+        "pkg:gem/shopify_app@22.0.1",
+        "pkg:gem/shopify_app@22.1.0",
+        "pkg:gem/shopify_app@23.0.2",
+        "pkg:gem/shopify_app@23.0.3",
+        "pkg:gem/crass@0.0.1",
+        "pkg:gem/crass@1.0.6",
+        "pkg:gem/crass@1.0.7",
+        "pkg:gem/crass@1.0.8",
+        "pkg:gem/mechanize@0.1.0",
+        "pkg:gem/mechanize@2.14.0",
+        "pkg:gem/mechanize@2.14.1",
+        "pkg:gem/mechanize@2.14.2",
+        "pkg:gem/openc3@5.0.11",
+        "pkg:gem/openc3@5.1.0",
+        "pkg:gem/openc3@7.2.1",
+        "pkg:gem/openc3@7.3.0",
+        "pkg:gem/spree_api@5.3.6",
+        "pkg:gem/spree_api@5.4.0",
+        "pkg:gem/spree_api@5.5.3",
+        "pkg:gem/spree_api@5.5.4",
+        "pkg:gem/mpxj@7.2.1",
+        "pkg:gem/mpxj@7.3.0",
+        "pkg:gem/mpxj@16.4.1",
+        "pkg:gem/mpxj@16.5.0",
+        "pkg:gem/decidim-elections@0.22.0",
+        "pkg:gem/decidim-elections@0.31.9",
+        "pkg:gem/decidim-elections@0.32.0",
+        "pkg:gem/decidim-elections@0.32.1",
+        "pkg:gem/rubyzip@0.5.7",
+        "pkg:gem/rubyzip@3.3.1",
+        "pkg:gem/rubyzip@3.4.0",
+        "pkg:gem/rubyzip@3.4.1",
+        "pkg:gem/mail@1.0.0",
+        "pkg:gem/mail@2.8.1",
+        "pkg:gem/mail@2.9.0",
+        "pkg:gem/mail@2.9.1",
+        "pkg:composer/laravel/framework@v4.0.0",
+        "pkg:composer/laravel/framework@v12.74.0",
+        "pkg:composer/laravel/framework@v12.75.0",
+        "pkg:composer/laravel/framework@v13.44.0",
+        "pkg:composer/silverstripe/assets@1.0.0",
+        "pkg:composer/silverstripe/assets@3.2.2",
+        "pkg:composer/silverstripe/assets@3.2.3",
+        "pkg:composer/silverstripe/assets@3.2.4",
+        "pkg:composer/silverstripe/userforms@0.5.1",
+        "pkg:composer/silverstripe/userforms@7.1.2",
+        "pkg:composer/silverstripe/userforms@7.1.3",
+        "pkg:composer/silverstripe/userforms@7.1.4",
+        "pkg:composer/typo3/cms-backend@v9.5.31",
+        "pkg:composer/typo3/cms-backend@v10.0.0",
+        "pkg:composer/typo3/cms-backend@v14.3.6",
+        "pkg:composer/typo3/cms-backend@v14.3.7",
+        "pkg:composer/tastyigniter/ti-ext-payregister@v2.7.3",
+        "pkg:composer/tastyigniter/ti-ext-payregister@v4.0.0",
+        "pkg:composer/tastyigniter/ti-ext-payregister@v4.3.0",
+        "pkg:composer/tastyigniter/ti-ext-payregister@v4.3.1",
+        "pkg:composer/typo3/cms-lowlevel@v14.1.1",
+        "pkg:composer/typo3/cms-lowlevel@v14.2.0",
+        "pkg:composer/typo3/cms-lowlevel@v14.3.6",
+        "pkg:composer/typo3/cms-lowlevel@v14.3.7",
+        "pkg:composer/symfony/config@2.0.4",
+        "pkg:composer/symfony/config@v5.4.56",
+        "pkg:composer/symfony/config@v6.4.50",
+        "pkg:composer/symfony/config@v8.1.10",
+        "pkg:composer/symfony/symfony@2.0.4",
+        "pkg:composer/symfony/symfony@v5.4.56",
+        "pkg:composer/symfony/symfony@v5.4.58",
+        "pkg:composer/symfony/symfony@v8.1.10",
+        "pkg:composer/symfony/security-http@v2.4.0",
+        "pkg:composer/symfony/security-http@v5.4.56",
+        "pkg:composer/symfony/security-http@v5.4.57",
+        "pkg:composer/symfony/security-http@v8.1.10",
+        "pkg:composer/symfony/html-sanitizer@v6.1.0",
+        "pkg:composer/symfony/html-sanitizer@v6.4.50",
+        "pkg:composer/symfony/html-sanitizer@v6.4.52",
+        "pkg:composer/symfony/html-sanitizer@v8.1.10",
+        "pkg:composer/symfony/validator@2.0.4",
+        "pkg:composer/symfony/validator@v5.4.56",
+        "pkg:composer/symfony/validator@v5.4.57",
+        "pkg:composer/symfony/validator@v8.1.10",
+        "pkg:composer/symfony/http-client@v4.3.0",
+        "pkg:composer/symfony/http-client@v5.4.56",
+        "pkg:composer/symfony/http-client@v5.4.57",
+        "pkg:composer/symfony/http-client@v8.1.10",
+        "pkg:composer/symfony/serializer@2.0.4",
+        "pkg:composer/symfony/serializer@v5.4.56",
+        "pkg:composer/symfony/serializer@v6.4.8",
+        "pkg:composer/symfony/serializer@v8.1.10",
+        "pkg:composer/symfony/http-kernel@2.0.4",
+        "pkg:composer/symfony/http-kernel@v5.4.56",
+        "pkg:composer/symfony/http-kernel@v5.4.58",
+        "pkg:composer/symfony/http-kernel@v8.1.10",
+        "pkg:composer/symfony/routing@2.0.4",
+        "pkg:composer/symfony/routing@v5.4.56",
+        "pkg:composer/symfony/routing@v5.4.57",
+        "pkg:composer/symfony/routing@v8.1.10",
+        "pkg:composer/tastyigniter/core@v4.0.0",
+        "pkg:composer/tastyigniter/core@v4.4.3",
+        "pkg:composer/tastyigniter/core@v4.4.4",
+        "pkg:composer/tastyigniter/core@v4.4.5",
+        "pkg:composer/tastyigniter/ti-ext-user@v1.9.2",
+        "pkg:composer/tastyigniter/ti-ext-user@v4.1.4",
+        "pkg:composer/tastyigniter/ti-ext-user@v4.2.0",
+        "pkg:composer/tastyigniter/ti-ext-user@v4.2.1",
+        "pkg:composer/tastyigniter/ti-theme-orange@v2.13.1",
+        "pkg:composer/tastyigniter/ti-theme-orange@v4.2.2",
+        "pkg:composer/tastyigniter/ti-theme-orange@v4.3.0",
+        "pkg:composer/tastyigniter/ti-theme-orange@v4.3.1",
+        "pkg:composer/tastyigniter/tastyigniter@v0.5.0",
+        "pkg:composer/tastyigniter/tastyigniter@v4.3.0",
+        "pkg:composer/tastyigniter/tastyigniter@v4.3.1",
+        "pkg:composer/tastyigniter/tastyigniter@v4.3.2",
+        "pkg:composer/power-components/livewire-powergrid@v5.10.7",
+        "pkg:composer/power-components/livewire-powergrid@v6.0.0",
+        "pkg:composer/power-components/livewire-powergrid@v6.10.3",
+        "pkg:composer/power-components/livewire-powergrid@v6.10.4",
+        "pkg:composer/petebishwhip/laradocs@v0.3.0",
+        "pkg:composer/petebishwhip/laradocs@v0.4.0",
+        "pkg:composer/petebishwhip/laradocs@v0.6.1",
+        "pkg:composer/petebishwhip/laradocs@v1.0.0",
+        "pkg:composer/cakephp/twig-view@1.0.0",
+        "pkg:composer/cakephp/twig-view@1.3.3",
+        "pkg:composer/cakephp/twig-view@1.3.4",
+        "pkg:composer/cakephp/twig-view@2.1.1",
+        "pkg:composer/wwbn/avideo@10.4",
+        "pkg:composer/wwbn/avideo@29.0",
+        "pkg:composer/wwbn/avideo@v29.1.0",
+        "pkg:composer/wwbn/avideo@v29.1.1",
+        "pkg:composer/paymenter/paymenter@0.1",
+        "pkg:composer/paymenter/paymenter@v1.5.6",
+        "pkg:composer/paymenter/paymenter@v1.5.7",
+        "pkg:composer/paymenter/paymenter@v1.5.8",
+        "pkg:composer/poweradmin/poweradmin@v3.9.14",
+        "pkg:composer/poweradmin/poweradmin@v4.0.0",
+        "pkg:composer/poweradmin/poweradmin@v4.4.0",
+        "pkg:composer/poweradmin/poweradmin@v4.4.1"
+      ],
+      "ref": "root"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "bom-ref": "root",
+      "name": "p2-public-reference",
+      "type": "application"
+    }
+  },
+  "specVersion": "1.6",
+  "version": 1
+}

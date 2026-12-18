@@ -1,0 +1,19 @@
+method,route,variant,unauthenticated,owner,same_owner_other_project,unrelated_authenticated,p2_disabled
+GET,/api/p2/v1/projects/{project_id}/scans/{scan_id}/sboms,,401,200,404,404,404
+POST,/api/p2/v1/projects/{project_id}/scans/{scan_id}/sboms,,401,201,404,404,404
+GET,/api/p2/v1/projects/{project_id}/scans/{scan_id}/sboms/{digest},,401,200,404,404,404
+GET,/api/p2/v1/projects/{project_id}/scans/{scan_id}/sboms/{digest}/vex,,401,200,404,404,404
+POST,/api/p2/v1/projects/{project_id}/scans/{scan_id}/sboms/{digest}/vex,,401,201,404,404,404
+POST,/api/p2/v1/projects/{project_id}/scans/{scan_id}/sboms/{digest}/vex/imports,,401,409,404,404,404
+POST,/api/p2/v1/projects/{project_id}/scans/{scan_id}/sboms/{digest}/vex/{review_id}/publication,,401,403,404,404,404
+GET,/api/p2/v1/projects/{project_id}/scans/{scan_id}/sboms/{digest}/vex/{review_id}/{export_format},openvex,401,200,404,404,404
+GET,/api/p2/v1/projects/{project_id}/scans/{scan_id}/sboms/{digest}/vex/{review_id}/{export_format},csaf,401,409,404,404,404
+GET,/api/p2/v1/projects/{project_id}/scans/{scan_id}/sboms/{digest}/vex/{review_id}/{export_format},csaf-history,401,409,404,404,404
+GET,/api/p2/v1/projects/{project_id}/scans/{scan_id}/sboms/{digest}/depsentry,,401,503,404,404,404
+GET,/api/p2/v1/projects/{project_id}/scans/{scan_id}/sboms/{digest}/signals,,401,503,404,404,404
+POST,/api/p2/v1/projects/{project_id}/graph/rebuild/{scan_id}/{digest},,401,200,404,404,404
+GET,/api/p2/v1/projects/{project_id}/graph,,401,200,200,404,404
+GET,/api/p2/v1/projects/{project_id}/graph,lazy asset expansion,401,200,200,404,404
+GET,/api/p2/v1/projects/{project_id}/graph/legacy-context,,401,200,200,404,404
+GET,/api/p2/v1/projects/{project_id}/graph/paths/{asset_id},,401,200,404,404,404
+GET,/api/p2/v1/projects/{project_id}/findings/{finding_id}/reachability,,401,200,404,404,404

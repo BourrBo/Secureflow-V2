@@ -1,0 +1,44 @@
+{
+  "before": {
+    "passed": 432,
+    "failure": 3,
+    "skipped": 2
+  },
+  "after": {
+    "passed": 446,
+    "failure": 3,
+    "skipped": 2
+  },
+  "retained_outcomes": 437,
+  "original_cases": 180,
+  "original_p2_cases": 152,
+  "phase0_current": 30,
+  "phase1_current": 49,
+  "phase2_current": 17,
+  "phase3_current": 18,
+  "p2_current": 222,
+  "new_passing_phase3_cases": [
+    "Phase-3 (Attack Paths API and Graph UI)/test_phase3_bounded_workload.py::test_bounded_phase3_graph_requests[256]",
+    "Phase-3 (Attack Paths API and Graph UI)/test_phase3_bounded_workload.py::test_bounded_phase3_graph_requests[64]",
+    "Phase-3 (Attack Paths API and Graph UI)/test_phase3_graph_contract.py::test_graph_api_capacity_and_timeout_precede_projection",
+    "Phase-3 (Attack Paths API and Graph UI)/test_phase3_graph_contract.py::test_graph_path_snapshot_and_scope_live",
+    "Phase-3 (Attack Paths API and Graph UI)/test_phase3_graph_contract.py::test_path_integrity_is_deterministic_and_keeps_strong_chain",
+    "Phase-3 (Attack Paths API and Graph UI)/test_phase3_graph_contract.py::test_review_requires_complete_current_evidence",
+    "Phase-3 (Attack Paths API and Graph UI)/test_phase3_graph_contract.py::test_risk_and_kev_inputs_preserve_partial_and_unknown_data",
+    "Phase-3 (Attack Paths API and Graph UI)/test_phase3_graph_contract.py::test_unmatched_or_conflicting_review_cannot_validate[change0]",
+    "Phase-3 (Attack Paths API and Graph UI)/test_phase3_graph_contract.py::test_unmatched_or_conflicting_review_cannot_validate[change1]",
+    "Phase-3 (Attack Paths API and Graph UI)/test_phase3_graph_contract.py::test_unmatched_or_conflicting_review_cannot_validate[change2]",
+    "Phase-3 (Attack Paths API and Graph UI)/test_phase3_graph_contract.py::test_unmatched_or_conflicting_review_cannot_validate[change3]",
+    "Phase-3 (Attack Paths API and Graph UI)/test_phase3_graph_contract.py::test_unmatched_or_conflicting_review_cannot_validate[change4]",
+    "Phase-3 (Attack Paths API and Graph UI)/test_phase3_graph_contract.py::test_unmatched_or_conflicting_review_cannot_validate[change5]",
+    "Phase-3 (Attack Paths API and Graph UI)/test_phase3_graph_contract.py::test_unmatched_or_conflicting_review_cannot_validate[change6]"
+  ],
+  "inherited_outcomes": {
+    "tests/test_binary_limits.py::TestIsolationLimits::test_child_gets_the_scaled_cap": "failure",
+    "tests/test_binary_limits.py::TestIsolationLimits::test_real_child_is_actually_memory_capped": "skipped",
+    "tests/test_binary_limits.py::test_large_apk_end_to_end": "skipped",
+    "tests/test_binary_scanners.py::TestUploadIntake::test_valid_apk_and_exe_saved_with_server_chosen_name": "failure",
+    "tests/test_code_context.py::test_symlink_escaping_scan_root_is_refused": "failure"
+  },
+  "maven_reference_cases_passing": 10
+}

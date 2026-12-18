@@ -1,0 +1,5 @@
+# Offline evaluation
+
+The reference replay was executed with a Python audit guard forbidding all socket operations in the evaluation process. A socket creation attempt was explicitly denied before the replay. It rebuilt the reviewed fixture, compared the release set through read-only SQLite, and reproduced normalized scanner agreement from the frozen Trivy pairs. Raw public acquisition and live Trivy collection are separate stages. The cached Trivy SBOM run used explicit offline and update-skip options. The pinned Trivy container replay used disabled network access and produced identical normalized pairs.
+
+Use the [replay script](verification/replay_corpus.py) with the packaged fixture directory and an empty output directory. It verifies the fixture file hashes, regenerates the three comparison CSVs and writes metrics. This establishes offline evaluation within the tested process. Cross-platform air-gapped deployment remains P4 scope. [Execution receipt](PHASE_5_EVIDENCE/corpus-final.log)

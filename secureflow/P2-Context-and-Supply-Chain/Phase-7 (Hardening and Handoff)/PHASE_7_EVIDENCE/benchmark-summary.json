@@ -1,0 +1,263 @@
+{
+  "latencies": [
+    {
+      "nodes": 256,
+      "edges": 255,
+      "operation": "attack_path",
+      "requests": 12,
+      "median_ms": 302.71,
+      "p95_ms": 325.84,
+      "max_ms": 338.12
+    },
+    {
+      "nodes": 256,
+      "edges": 255,
+      "operation": "filtered",
+      "requests": 12,
+      "median_ms": 307.92,
+      "p95_ms": 345.32,
+      "max_ms": 367.5
+    },
+    {
+      "nodes": 256,
+      "edges": 255,
+      "operation": "first_page",
+      "requests": 12,
+      "median_ms": 306.3,
+      "p95_ms": 317.32,
+      "max_ms": 319.17
+    },
+    {
+      "nodes": 256,
+      "edges": 255,
+      "operation": "held_lock_rebuild",
+      "requests": 1,
+      "median_ms": 607.87,
+      "p95_ms": null,
+      "max_ms": 607.87
+    },
+    {
+      "nodes": 256,
+      "edges": 255,
+      "operation": "lazy_asset",
+      "requests": 12,
+      "median_ms": 303.72,
+      "p95_ms": 331.13,
+      "max_ms": 332.32
+    },
+    {
+      "nodes": 256,
+      "edges": 255,
+      "operation": "mixed_read",
+      "requests": 5,
+      "median_ms": 684.4,
+      "p95_ms": null,
+      "max_ms": 685.79
+    },
+    {
+      "nodes": 256,
+      "edges": 255,
+      "operation": "parallel_read",
+      "requests": 6,
+      "median_ms": 633.21,
+      "p95_ms": null,
+      "max_ms": 646.88
+    },
+    {
+      "nodes": 256,
+      "edges": 255,
+      "operation": "rebuild",
+      "requests": 3,
+      "median_ms": 388.31,
+      "p95_ms": null,
+      "max_ms": 391.29
+    },
+    {
+      "nodes": 256,
+      "edges": 255,
+      "operation": "table_page",
+      "requests": 12,
+      "median_ms": 314.12,
+      "p95_ms": 367.15,
+      "max_ms": 403.58
+    },
+    {
+      "nodes": 1000,
+      "edges": 1992,
+      "operation": "attack_path",
+      "requests": 12,
+      "median_ms": 327.7,
+      "p95_ms": 342.64,
+      "max_ms": 343.74
+    },
+    {
+      "nodes": 1000,
+      "edges": 1992,
+      "operation": "filtered",
+      "requests": 12,
+      "median_ms": 367.71,
+      "p95_ms": 401.31,
+      "max_ms": 408.29
+    },
+    {
+      "nodes": 1000,
+      "edges": 1992,
+      "operation": "first_page",
+      "requests": 12,
+      "median_ms": 361.08,
+      "p95_ms": 388.13,
+      "max_ms": 404.83
+    },
+    {
+      "nodes": 1000,
+      "edges": 1992,
+      "operation": "held_lock_rebuild",
+      "requests": 1,
+      "median_ms": 528.2,
+      "p95_ms": null,
+      "max_ms": 528.2
+    },
+    {
+      "nodes": 1000,
+      "edges": 1992,
+      "operation": "lazy_asset",
+      "requests": 12,
+      "median_ms": 336.71,
+      "p95_ms": 360.6,
+      "max_ms": 369.08
+    },
+    {
+      "nodes": 1000,
+      "edges": 1992,
+      "operation": "mixed_read",
+      "requests": 5,
+      "median_ms": 772.08,
+      "p95_ms": null,
+      "max_ms": 774.5
+    },
+    {
+      "nodes": 1000,
+      "edges": 1992,
+      "operation": "parallel_read",
+      "requests": 6,
+      "median_ms": 716.83,
+      "p95_ms": null,
+      "max_ms": 719.13
+    },
+    {
+      "nodes": 1000,
+      "edges": 1992,
+      "operation": "rebuild",
+      "requests": 3,
+      "median_ms": 590.69,
+      "p95_ms": null,
+      "max_ms": 598.93
+    },
+    {
+      "nodes": 1000,
+      "edges": 1992,
+      "operation": "table_page",
+      "requests": 12,
+      "median_ms": 334.28,
+      "p95_ms": 362.23,
+      "max_ms": 365.44
+    },
+    {
+      "nodes": 2500,
+      "edges": 7473,
+      "operation": "attack_path",
+      "requests": 12,
+      "median_ms": 424.2,
+      "p95_ms": 488.62,
+      "max_ms": 495.02
+    },
+    {
+      "nodes": 2500,
+      "edges": 7473,
+      "operation": "filtered",
+      "requests": 12,
+      "median_ms": 440.64,
+      "p95_ms": 478.62,
+      "max_ms": 491.43
+    },
+    {
+      "nodes": 2500,
+      "edges": 7473,
+      "operation": "first_page",
+      "requests": 12,
+      "median_ms": 442.8,
+      "p95_ms": 490.77,
+      "max_ms": 501.79
+    },
+    {
+      "nodes": 2500,
+      "edges": 7473,
+      "operation": "held_lock_rebuild",
+      "requests": 1,
+      "median_ms": 475.97,
+      "p95_ms": null,
+      "max_ms": 475.97
+    },
+    {
+      "nodes": 2500,
+      "edges": 7473,
+      "operation": "lazy_asset",
+      "requests": 12,
+      "median_ms": 443.82,
+      "p95_ms": 478.48,
+      "max_ms": 480.17
+    },
+    {
+      "nodes": 2500,
+      "edges": 7473,
+      "operation": "mixed_read",
+      "requests": 5,
+      "median_ms": 1016.07,
+      "p95_ms": null,
+      "max_ms": 1067.88
+    },
+    {
+      "nodes": 2500,
+      "edges": 7473,
+      "operation": "parallel_read",
+      "requests": 6,
+      "median_ms": 1413.93,
+      "p95_ms": null,
+      "max_ms": 1415.8
+    },
+    {
+      "nodes": 2500,
+      "edges": 7473,
+      "operation": "rebuild",
+      "requests": 3,
+      "median_ms": 1286.04,
+      "p95_ms": null,
+      "max_ms": 1321.98
+    },
+    {
+      "nodes": 2500,
+      "edges": 7473,
+      "operation": "table_page",
+      "requests": 12,
+      "median_ms": 453.6,
+      "p95_ms": 482.82,
+      "max_ms": 492.4
+    },
+    {
+      "nodes": 2501,
+      "edges": 2500,
+      "operation": "node_limit_rejection",
+      "requests": 1,
+      "median_ms": 387.13,
+      "p95_ms": null,
+      "max_ms": 387.13
+    }
+  ],
+  "request_count": 226,
+  "expected_conflicts": 3,
+  "expected_node_rejections": 1,
+  "unexpected_outcomes": 0,
+  "max_sampled_pg_cpu_percent": 65.02,
+  "application_cpu_seconds": 95.125,
+  "peak_sampled_postgresql_memory_mib": 220.9
+}

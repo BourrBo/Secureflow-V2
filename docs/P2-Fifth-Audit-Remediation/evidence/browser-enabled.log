@@ -1,0 +1,4 @@
+Passed authenticated Phase 6 table/graph parity with pinned synthetic evidence.
+Passed intercepted Phase 6 panel empty, stale, unsupported and server-error presentation.
+Passed authenticated project switching, loading, empty graph and state isolation.
+Passed enabled browser smoke test: sign-in, scanner and finding filters, SBOM provenance, evidence, table and lazy expansion.

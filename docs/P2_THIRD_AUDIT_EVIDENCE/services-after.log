@@ -1,0 +1,29 @@
+2026-12-04T07:53:06.2073085+05:30
+6e6c2b7ce668 supabase_studio_secureflow-p2-closure Up 12 hours (healthy)
+847e2a2ace32 supabase_pg_meta_secureflow-p2-closure Up 12 hours (healthy)
+9d0ed9910257 supabase_edge_runtime_secureflow-p2-closure Up 12 hours
+e1af710e8416 supabase_storage_secureflow-p2-closure Up 12 hours (healthy)
+3e5e2fd21437 supabase_rest_secureflow-p2-closure Up 12 hours
+234d75b9853f supabase_realtime_secureflow-p2-closure Up 12 hours (healthy)
+d6453630ebc9 supabase_inbucket_secureflow-p2-closure Up 12 hours (healthy)
+15bedf9b7675 supabase_auth_secureflow-p2-closure Up 12 hours (healthy)
+c1a20a8a3175 supabase_kong_secureflow-p2-closure Up 12 hours (healthy)
+2470b144eaa7 supabase_db_secureflow-p2-closure Up 12 hours (healthy)
+83655e373ffd supabase_studio_secureflow-p2-local Up 12 hours (healthy)
+40cc5f369220 supabase_pg_meta_secureflow-p2-local Up 12 hours (healthy)
+da15646a4f05 supabase_edge_runtime_secureflow-p2-local Up 12 hours
+4c624e80f9d1 supabase_storage_secureflow-p2-local Up 12 hours (healthy)
+611c03fc9572 supabase_rest_secureflow-p2-local Up 12 hours
+5145733a2879 supabase_realtime_secureflow-p2-local Up 12 hours (healthy)
+522611b08fa4 supabase_inbucket_secureflow-p2-local Up 12 hours (healthy)
+0b8212930aab supabase_auth_secureflow-p2-local Up 12 hours (healthy)
+a2639188605a supabase_kong_secureflow-p2-local Up 12 hours (healthy)
+fbfaefa8dcf9 supabase_db_secureflow-p2-local Up 12 hours (healthy)
+4475b91c4bcd dlp-p2-platform-postgres-test Up 12 hours (healthy)
+65756997cc6d dlp-p03-postgres Up 12 hours (healthy)
+http://127.0.0.1:5173/ 200
+http://127.0.0.1:8000/health 200
+http://127.0.0.1:54321/auth/v1/health 200
+http://127.0.0.1:54323/ 200
+http://127.0.0.1:54421/auth/v1/health 200
+http://127.0.0.1:54423/ 200

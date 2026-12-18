@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "tenant_id": "fixture-tenant-a",
+  "project_id": 17,
+  "edges": [
+    {
+      "tenant_id": "fixture-tenant-a",
+      "project_id": 17,
+      "edge_id": "edge-1",
+      "source_asset_id": "repository-1",
+      "target_asset_id": "package-1",
+      "relationship_type": "DEPENDS_ON",
+      "evidence_type": "LOCKFILE_ENTRY",
+      "evidence_ref": "fixture:dependency-1",
+      "scan_id": 47,
+      "evidence_level": "PARSED",
+      "evidence_origin": "unknown",
+      "extractor_version": "fixture-1",
+      "observed_at": "2026-12-03T00:00:00Z"
+    }
+  ],
+  "reachability": [
+    {
+      "tenant_id": "fixture-tenant-a",
+      "project_id": 17,
+      "finding_id": 91,
+      "scanner": "sca",
+      "status": "UNKNOWN",
+      "engine": null,
+      "engine_version": null,
+      "language": "javascript",
+      "evidence_ref": null,
+      "limitations": ["No completed reachability analysis is available."]
+    }
+  ],
+  "endpoints": [
+    {
+      "tenant_id": "fixture-tenant-a",
+      "project_id": 17,
+      "endpoint_id": "endpoint-1",
+      "spec_id": "spec-1",
+      "service": "fixture-inventory",
+      "method": "GET",
+      "path": "/items/{id}",
+      "auth_state": "UNKNOWN",
+      "coverage_status": "NOT_TESTED"
+    }
+  ]
+}

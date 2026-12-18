@@ -1,0 +1,19 @@
+# Remediation verification commands
+
+The authenticated runs use the dedicated Supabase Auth/API on 58121 and PostgreSQL on 58122, with synthetic users and migrations from the verified application. The recovery drill uses the guarded P2-001 fixture on 54522. The original listeners and databases remain out of this fixture. Set PYTHONPATH to the selected extracted backend and use the pinned Python runtime. Set PYTHONDONTWRITEBYTECODE=1 and point the automatic Git interface at a nonexistent executable.
+
+From the selected backend:
+
+  python -m pytest -p no:cacheprovider tests <P2 phase root> -q -ra --basetemp=<scratch> --junitxml=<receipt>
+  python -m pytest -p no:cacheprovider <Phase-6>/test_ninth_feed_validity.py -q -ra
+  python -m pytest -p no:cacheprovider <evidence>/test_advisory_oracles.py -q -ra
+  python -m pytest -p conftest -p no:cacheprovider <evidence>/test_owned_workflows.py -q -ra
+  python -m pytest --import-mode=importlib -p no:cacheprovider -q -ra <v8 evidence>/test_independent_metadata.py <v8 evidence>/test_sixth.py <v8 evidence>/test_seventh.py <v8 evidence>/test_eighth.py
+  python -m pytest -p conftest --import-mode=importlib -p no:cacheprovider -q -ra <v8 evidence>/test_eighth_http.py
+  python -m pytest -p no:cacheprovider -q -s <Phase-7>/benchmark_graph.py
+  python <v8 evidence>/reviewed-path-profile.py 64
+
+Mount the checked-out P2 conftest for the authorized HTTP cases and set EIGHTH_LEGACY_SNAPSHOT to the rebuilt legacy v6 fixture. Use process-local TZ=UTC for the cumulative suite and repeat the unchanged callable ninth cases under TZ=IST-5:30. The tests freeze the shared reader clock for exact boundaries. The two browser modes use loopback Vite and API, the packaged smoke test, and a synthetic authorized VEX review checked through the graph asset endpoint.
+
+The replay commands used the Phase 5 replay_corpus.py and Phase 6 replay_signals.py. The native reference harness ran the supplied signed/hashed Maven JAR, verified NuGet.Versioning DLL, and the pinned Ruby/PHP images. Inputs and digests remain the existing approved dry-run fixtures. P2-001 used the packaged recovery script and the independently supplied recovery probe on a distinct temporary PostgreSQL container. TypeScript tsc --noEmit, scoped ESLint and Prettier, scoped Ruff lint and format and both npm run build modes ran in the respective isolated copies.
+

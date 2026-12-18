@@ -1,0 +1,163 @@
+{
+  "components": 18,
+  "queried_advisories": 69,
+  "skipped_range_records": 223,
+  "unmapped_trivy_records": 0,
+  "trivy_findings": 85,
+  "depsentry_findings": 80,
+  "shared": 75,
+  "depsentry_only": 5,
+  "trivy_only": 10,
+  "jaccard": 0.8333333333333334,
+  "depsentry_only_pairs": [
+    [
+      "pkg:composer/symfony/http-foundation@4.4.0",
+      "CVE-2026-108082"
+    ],
+    [
+      "pkg:gem/rack@2.0.8",
+      "CVE-2026-142590"
+    ],
+    [
+      "pkg:gem/rack@2.0.8",
+      "CVE-2026-142594"
+    ],
+    [
+      "pkg:gem/rack@3.2.6",
+      "CVE-2026-142590"
+    ],
+    [
+      "pkg:gem/rack@3.2.6",
+      "CVE-2026-142594"
+    ]
+  ],
+  "trivy_only_pairs": [
+    [
+      "pkg:composer/symfony/http-foundation@4.4.0",
+      "CVE-2026-118514"
+    ],
+    [
+      "pkg:composer/symfony/http-foundation@4.4.0",
+      "CVE-2026-133748"
+    ],
+    [
+      "pkg:composer/symfony/http-foundation@4.4.0",
+      "CVE-2026-135802"
+    ],
+    [
+      "pkg:composer/symfony/http-foundation@7.4.0",
+      "CVE-2026-118514"
+    ],
+    [
+      "pkg:composer/symfony/http-foundation@7.4.0",
+      "CVE-2026-121619"
+    ],
+    [
+      "pkg:composer/symfony/http-foundation@7.4.0",
+      "CVE-2026-133748"
+    ],
+    [
+      "pkg:composer/symfony/http-foundation@7.4.0",
+      "CVE-2026-135801"
+    ],
+    [
+      "pkg:composer/symfony/http-foundation@7.4.0",
+      "CVE-2026-135802"
+    ],
+    [
+      "pkg:composer/symfony/http-kernel@4.4.0",
+      "CVE-2026-133743"
+    ],
+    [
+      "pkg:composer/symfony/http-kernel@7.4.0",
+      "CVE-2026-133743"
+    ]
+  ],
+  "per_release": {
+    "pkg:composer/symfony/http-foundation@4.4.0": {
+      "depsentry": 4,
+      "trivy": 6
+    },
+    "pkg:composer/symfony/http-foundation@7.4.0": {
+      "depsentry": 2,
+      "trivy": 7
+    },
+    "pkg:composer/symfony/http-kernel@4.4.0": {
+      "depsentry": 3,
+      "trivy": 4
+    },
+    "pkg:composer/symfony/http-kernel@7.4.0": {
+      "depsentry": 2,
+      "trivy": 3
+    },
+    "pkg:gem/rack@2.0.8": {
+      "depsentry": 39,
+      "trivy": 37
+    },
+    "pkg:gem/rack@3.2.6": {
+      "depsentry": 6,
+      "trivy": 4
+    },
+    "pkg:gem/rexml@3.2.5": {
+      "depsentry": 6,
+      "trivy": 6
+    },
+    "pkg:gem/rexml@3.4.4": {
+      "depsentry": 0,
+      "trivy": 0
+    },
+    "pkg:maven/org.apache.commons/commons-text@1.12.0": {
+      "depsentry": 0,
+      "trivy": 0
+    },
+    "pkg:maven/org.apache.commons/commons-text@1.9": {
+      "depsentry": 1,
+      "trivy": 1
+    },
+    "pkg:maven/org.apache.logging.log4j/log4j-api@2.14.1": {
+      "depsentry": 1,
+      "trivy": 1
+    },
+    "pkg:maven/org.apache.logging.log4j/log4j-api@2.25.3": {
+      "depsentry": 1,
+      "trivy": 1
+    },
+    "pkg:maven/org.apache.logging.log4j/log4j-core@2.14.1": {
+      "depsentry": 8,
+      "trivy": 8
+    },
+    "pkg:maven/org.apache.logging.log4j/log4j-core@2.25.3": {
+      "depsentry": 4,
+      "trivy": 4
+    },
+    "pkg:nuget/Newtonsoft.Json@12.0.1": {
+      "depsentry": 1,
+      "trivy": 1
+    },
+    "pkg:nuget/Newtonsoft.Json@13.0.3": {
+      "depsentry": 0,
+      "trivy": 0
+    },
+    "pkg:nuget/System.Text.Json@8.0.0": {
+      "depsentry": 2,
+      "trivy": 2
+    },
+    "pkg:nuget/System.Text.Json@8.0.6": {
+      "depsentry": 0,
+      "trivy": 0
+    }
+  },
+  "unsupported_packages": 0,
+  "fetched_at": "2026-12-03T09:49:33.567970+00:00",
+  "trivy_database_metadata": {
+    "DownloadedAt": "2026-12-02T20:15:39.7421224Z",
+    "NextUpdate": "2026-12-03T19:16:36.921441795Z",
+    "UpdatedAt": "2026-12-02T19:16:36.921442005Z",
+    "Version": 2
+  },
+  "advisory_modified_bounds": [
+    "2024-02-16T08:09:06.872889Z",
+    "2026-12-03T00:15:08.351529082Z"
+  ],
+  "corpus_sha256": "a6ed8a198362c5f44ff2715df4fe873ca5518d1cbc3f4a9c94a6d9a4012959c5"
+}

@@ -1,0 +1,10 @@
+{
+  "schema_version": "1.0",
+  "node": {
+    "id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "kind": "package",
+    "label": "example-package",
+    "identity": "pkg:npm/example-package@1.0.0",
+    "evidence_refs": ["fixture:inventory:1"]
+  }
+}

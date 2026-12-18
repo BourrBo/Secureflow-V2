@@ -1,0 +1,16 @@
+# P2 compatibility in SecureFlow V2
+
+> Historical integration record. For the December 4 remediation and its current verification, see [the v2 handoff](P2_SECOND_AUDIT_REMEDIATION_REPORT.md).
+
+| Area | V2 implementation | Integration decision |
+| --- | --- | --- |
+| API and frontend | FastAPI and TanStack Start with React 19. The archived frontend already has Reports, project context, and Attack paths routes. | P2 is enrolled under `/api/p2/v1`. Its graph uses the existing dashboard, Supabase session and HTTP client. |
+| Authentication | Supabase session and scoped API keys via the target principal. Scan modules also use target licensing. | P2 accepts user sessions and uses each target project and scan's owner. Preserve scanner entitlements and original endpoint scopes. |
+| Tenancy | Core backend SQL is user-scoped. Integration organizations and membership use `sf_organizations` and `sf_organization_members`. The archived code provides no authoritative mapping from core project evidence to those organizations. | Scope core evidence to the owner. Organization sharing and cross-organization evidence gates remain open. |
+| Core schema | PostgreSQL is required at runtime. The archive contains V2 lifecycle/risk and binary scan type migrations. It supplies no complete PostgreSQL core DDL or applied migration history. | Verify structural prerequisites with a read-only SQL preflight. Test the source-derived core fixture with the actual V2 additive migration. Keep P2 SQL objects under `sf_p2`. |
+| SBOM and VEX | V2 writes CycloneDX 1.7 and has finding-linked VEX history plus source-file provenance. P2 writes an immutable, digest-keyed evidence record, with coverage, OpenVEX originals and scoped CSAF approval. | Same Trivy execution feeds existing V2 routes and the opt-in P2 evidence path. Preserve historical V2 records. Canonical record consolidation and schema migration need a reviewed compatibility decision. |
+| Risk and graph | V2 has one versioned finding risk service, persisted KEV state, a project-context model and a potential-path view. | P2 queries V2's persisted risk and KEV fields using the scan scope and checks each finding link. Declared project context does not become independent graph evidence. |
+| Scanner and asset contracts | SAST, SCA, container, secrets, IaC, DAST and binary code are in V2. Static dependency scans use Trivy with existing filters. The archive does not expose the required P3 endpoint inventory or P4 trusted execution contract. | Consume Trivy output after existing finding persistence. Keep only passive and scoped receipt consumers for reachability. Leave active validation and sandbox execution outside this integration. |
+| Build and deployment | V2 has development, production and protected packaging targets, a package manifest and CI. Base Dockerfiles were fetching a moving Trivy installer around a version pin. | Install the same version using architecture-specific release hashes. Include the P2 package in protected build input. Hosted CI, signed packaging, and production workloads require external evidence. |
+
+The [file register](P2_INTEGRATION_FILES.csv) records a disposition for every P2 path and every shared file changed. It uses filesystem comparisons against the original source and the extracted V2 inventory.

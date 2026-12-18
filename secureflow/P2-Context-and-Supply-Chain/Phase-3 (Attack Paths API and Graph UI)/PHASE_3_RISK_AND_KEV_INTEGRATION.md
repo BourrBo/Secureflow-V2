@@ -1,0 +1,5 @@
+# Risk and KEV integration
+
+The default source reads V2's persisted finding ID, score, score version and KEV from the exact owner, project and scan. It rechecks the SBOM's PURL inventory links against live findings. The application has a versioned P1 risk calculation and persisted numeric risk factors. Phase 3 checks a stored synthetic factor and reuses the published score without recomputing it or exposing arbitrary factor payloads. Out-of-range, non-finite and unversioned scores are unavailable. An independently recorded KEV result can remain useful when a score is absent. Unknown KEV remains null.
+
+Ranked results use stored score, then KEV, then deterministic traversal order. Without ranking input the order is stable traversal. An explicit provider expiry suppresses stale risk input. The currently persisted V2 projection has no authoritative per-row feed freshness or retrieval timestamp. The API exposes unavailable KEV freshness and the controls refer to recorded status. The production P1 contract must supply an approved source, score version, explanation schema, freshness and stale/unavailable semantics. No mock scoring executes in the default application.

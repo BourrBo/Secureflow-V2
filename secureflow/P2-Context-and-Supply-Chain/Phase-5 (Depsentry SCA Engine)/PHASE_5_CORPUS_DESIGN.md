@@ -1,0 +1,5 @@
+# Corpus design
+
+The new public evaluation set contains 100 package identities and 400 exact published releases. Each ecosystem contributes 25 packages and 100 release-advisory comparisons. One reviewed advisory was selected per package identity. Candidate selection used public reviewed advisory records with supported numeric bounds, confirmed release existence at the official registry, then selected at-risk and neighboring excluded releases without seeing Depsentry or Trivy outputs. A dated historical RubyGems supplement broadened the candidate pool.
+
+Expected outcomes come from the GitHub reviewed structured version ranges executed through the ecosystem's pinned comparator. Depsentry receives a separate OSV API projection of the selected records. GitHub and OSV can share a publisher, so this independence applies to labeling and engine execution. The frozen corpus is a targeted benchmark, not a random sample. The 13 new synthetic regressions and 42 Maven boundary queries are separate and do not count toward the public totals. [Provenance](PHASE_5_CORPUS_PROVENANCE.csv) · [Evaluation fixture](fixtures/phase5-cleanup/phase5-public-labels.json)

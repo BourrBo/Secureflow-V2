@@ -1,0 +1,7 @@
+{
+  "phase5-osv-receipts.json": "4ac428f9c0a1af2ffc6d6ac99f152f4763b72931eb9926f983d6dc1ac66c60d1",
+  "phase5-public-corpus.cdx.json": "5426f7321f2694194946dbd2007707c7e59f2ad66d72245b4c77e4bbb7d7af89",
+  "phase5-public-labels.json": "d0303a785825f7e77087f0ce7f2a3ef4e41bd0f581644f46dafa70d2665f3f46",
+  "phase5-public-osv.json": "7bd290c5b4d7885e9e300717c3dfcc7b5a86edf35a75257788540c08aad8bdbf",
+  "phase5-trivy-pairs.json": "a38dbde25f9e454ff27c44b50a67b70ee53a211d9336760c3fe1b2999d3db643"
+}

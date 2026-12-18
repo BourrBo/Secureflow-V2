@@ -1,0 +1,409 @@
+run,module,name,outcome
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_identity_oracle[case0-pkg:nuget/company.lib@1.0.0],passed
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_identity_oracle[case1-pkg:npm/%40workspace/tool@2.0.0],passed
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_identity_oracle[case2-pkg:maven/com.Example/tool@2.0.0],passed
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_identity_oracle[case3-pkg:pypi/example-lib@2.0],passed
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_identity_oracle[case4-pkg:composer/firm/lib@v2.0],passed
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_identity_oracle[case5-pkg:gem/tool@2.0],passed
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_identity_oracle[case6-conflicting],passed
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_identity_oracle[case7-conflicting],passed
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_identity_oracle[case8-conflicting],passed
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_identity_oracle[case9-conflicting],passed
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_identity_oracle[case10-unsupported],passed
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_identity_oracle[case11-unsupported],passed
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_identity_oracle[case12-invalid],passed
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_identity_oracle[case13-missing],passed
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_identity_oracle[case14-missing_version],passed
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_independent_advisory_identity[pkg:nuget/CO%2Elib-accepted],passed
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_independent_advisory_identity[pkg:nuget/co.other-conflicting],passed
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_independent_advisory_identity[pkg:gem/co.lib-conflicting],passed
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_independent_advisory_identity[pkg:nuget/co.lib@2.0-invalid],passed
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_independent_advisory_identity[pkg:nuget/co.lib#src-invalid],passed
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_catalog_identity_and_bound_oracle[8800],passed
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_catalog_identity_and_bound_oracle[8801],passed
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_catalog_identity_and_bound_oracle[8802],passed
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_catalog_identity_and_bound_oracle[8803],passed
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_catalog_identity_and_bound_oracle[8804],passed
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_catalog_identity_and_bound_oracle[8805],passed
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_catalog_identity_and_bound_oracle[8806],passed
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_catalog_identity_and_bound_oracle[8807],passed
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_catalog_identity_and_bound_oracle[8808],passed
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_catalog_identity_and_bound_oracle[8809],passed
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_revision_policy_oracle[8820],passed
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_revision_policy_oracle[8821],passed
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_revision_policy_oracle[8822],passed
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_revision_policy_oracle[8823],passed
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_revision_policy_oracle[8824],passed
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_revision_policy_oracle[8825],passed
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_revision_policy_oracle[8826],passed
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_revision_policy_oracle[8827],passed
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_revision_policy_oracle[8828],passed
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_revision_policy_oracle[8829],passed
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_compatible_exact_partitions_and_real_conflict,passed
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_interrupted_write_leaves_approved_snapshot,passed
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_unavailable_licence_does_not_erase_current_mal[missing_file],passed
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_unavailable_licence_does_not_erase_current_mal[digest],passed
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_unavailable_licence_does_not_erase_current_mal[expired],passed
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_unavailable_licence_does_not_erase_current_mal[malformed],passed
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_unavailable_licence_does_not_erase_current_mal[purpose],passed
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_unavailable_licence_does_not_erase_current_mal[timeout],passed
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_all_required_feeds_unavailable,passed
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_authorized_route_preserves_nested_sibling_and_unknown_version,passed
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_depsentry_tied_range_union_representation,failure
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_depsentry_submicrosecond_revision_ordering,failure
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_legacy_approved_nuget_request_is_case_independent[Legacy.Widget],passed
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_legacy_approved_nuget_request_is_case_independent[legacy.widget],failure
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_mal_exact_nuget_versions_follow_registry_normalization,failure
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth_http,test_canonical_legacy_case_through_authenticated_route,failure
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth_http,test_equivalent_release_through_authenticated_signal_route,failure
+v7 eighth baseline,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth_http,test_host_denied_policy_keeps_mal_and_reports_degraded_scope,failure
+v7 earlier fixtures,.secureflow-eighth-verification.fifth.SecureFlow-V2-P2-Fifth-Comprehensive-Audit.evidence.test_independent_metadata,test_depsentry_reads_schema_valid_cyclonedx_metadata_component,passed
+v7 earlier fixtures,.secureflow-eighth-verification.fifth.SecureFlow-V2-P2-Fifth-Comprehensive-Audit.evidence.test_independent_metadata,test_unsupported_nuget_release_cannot_simultaneously_be_confirmed_affected,passed
+v7 earlier fixtures,.secureflow-eighth-verification.fifth.SecureFlow-V2-P2-Fifth-Comprehensive-Audit.evidence.test_independent_metadata,test_authorized_alternate_path_can_be_rendered_as_validated,passed
+v7 earlier fixtures,.secureflow-eighth-verification.fifth.SecureFlow-V2-P2-Fifth-Comprehensive-Audit.evidence.test_independent_metadata,test_ineligible_receipts_never_promote_path[wrong-tenant],passed
+v7 earlier fixtures,.secureflow-eighth-verification.fifth.SecureFlow-V2-P2-Fifth-Comprehensive-Audit.evidence.test_independent_metadata,test_ineligible_receipts_never_promote_path[stale],passed
+v7 earlier fixtures,.secureflow-eighth-verification.fifth.SecureFlow-V2-P2-Fifth-Comprehensive-Audit.evidence.test_independent_metadata,test_ineligible_receipts_never_promote_path[conflict],passed
+v7 earlier fixtures,.secureflow-eighth-verification.fifth.SecureFlow-V2-P2-Fifth-Comprehensive-Audit.evidence.test_independent_metadata,test_ineligible_receipts_never_promote_path[declared],passed
+v7 earlier fixtures,.secureflow-eighth-verification.fifth.SecureFlow-V2-P2-Fifth-Comprehensive-Audit.evidence.test_independent_metadata,test_mal_metadata_future_revision_and_wrong_ecosystem_keep_valid_sibling,passed
+v7 earlier fixtures,.secureflow-eighth-verification.fifth.SecureFlow-V2-P2-Fifth-Comprehensive-Audit.evidence.test_independent_metadata,test_malformed_withdrawal_keeps_eligible_known_advisory,passed
+v7 earlier fixtures,.secureflow-eighth-verification.fifth.SecureFlow-V2-P2-Fifth-Comprehensive-Audit.evidence.test_independent_metadata,test_new_native_version_boundaries[maven-4.2.0-rc7-4.2.0-sp1],passed
+v7 earlier fixtures,.secureflow-eighth-verification.fifth.SecureFlow-V2-P2-Fifth-Comprehensive-Audit.evidence.test_independent_metadata,test_new_native_version_boundaries[nuget-10.2.4-alpha.9-10.2.4-alpha.10],passed
+v7 earlier fixtures,.secureflow-eighth-verification.fifth.SecureFlow-V2-P2-Fifth-Comprehensive-Audit.evidence.test_independent_metadata,test_new_native_version_boundaries[gem-5.0.0.rc1-5.0.0],passed
+v7 earlier fixtures,.secureflow-eighth-verification.fifth.SecureFlow-V2-P2-Fifth-Comprehensive-Audit.evidence.test_independent_metadata,test_new_native_version_boundaries[composer-6.1.0-beta2-6.1.0-RC1],passed
+v7 earlier fixtures,.secureflow-eighth-verification.fifth.SecureFlow-V2-P2-Fifth-Comprehensive-Audit.evidence.test_independent_metadata,test_ineligible_signal_evidence_remains_unconfirmed[same-maintainer],passed
+v7 earlier fixtures,.secureflow-eighth-verification.fifth.SecureFlow-V2-P2-Fifth-Comprehensive-Audit.evidence.test_independent_metadata,test_ineligible_signal_evidence_remains_unconfirmed[inactive],passed
+v7 earlier fixtures,.secureflow-eighth-verification.fifth.SecureFlow-V2-P2-Fifth-Comprehensive-Audit.evidence.test_independent_metadata,test_ineligible_signal_evidence_remains_unconfirmed[foreign-provenance],passed
+v7 earlier fixtures,.secureflow-eighth-verification.fifth.SecureFlow-V2-P2-Fifth-Comprehensive-Audit.evidence.test_independent_metadata,test_ineligible_signal_evidence_remains_unconfirmed[stale],passed
+v7 earlier fixtures,.secureflow-eighth-verification.fifth.SecureFlow-V2-P2-Fifth-Comprehensive-Audit.evidence.test_independent_metadata,test_ineligible_signal_evidence_remains_unconfirmed[conflicting],passed
+v7 earlier fixtures,.secureflow-eighth-verification.fifth.SecureFlow-V2-P2-Fifth-Comprehensive-Audit.evidence.test_independent_metadata,test_ineligible_signal_evidence_remains_unconfirmed[malformed],passed
+v7 earlier fixtures,.secureflow-eighth-verification.fifth.SecureFlow-V2-P2-Fifth-Comprehensive-Audit.evidence.test_independent_metadata,test_incomplete_negative_go_receipt_is_inconclusive,passed
+v7 earlier fixtures,.secureflow-eighth-verification.fifth.SecureFlow-V2-P2-Fifth-Comprehensive-Audit.evidence.test_independent_metadata,test_active_main_container_handler_tag_and_malformed_digest_without_scanning,passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_sbom_inventory[root-and-nested-2-ids0-supported_scope],passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_sbom_inventory[duplicated-at-depth-2-ids1-supported_scope],passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_sbom_inventory[root-unaffected-1-ids2-supported_scope],passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_sbom_inventory[unsupported-ecosystem-0-ids3-partial],passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_sbom_inventory[missing-version-0-ids4-partial],passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_sbom_inventory[missing-identity-0-ids5-partial],passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_sbom_inventory[application-without-purl-0-ids6-partial],passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_sbom_inventory[conflicting-versions-retained-2-ids7-supported_scope],passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_sbom_inventory[two-root-advisories-1-ids8-supported_scope],passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_sbom_inventory[nested-16-1-ids9-supported_scope],passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_sbom_schema_rejects_malformed_purl,passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_sbom_beyond_json_nesting_budget,passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_nuget_exact_matrix[1.2.0.0-01.002.00-True],passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_nuget_exact_matrix[2.1.0+publisher-2.1.0+builder-True],passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_nuget_exact_matrix[3.1.0-RC.2-3.1.0-rc.2-True],passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_nuget_exact_matrix[3.1.0-RC.2-3.1.0-rc.3-False],passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_nuget_exact_matrix[3.1.0.1-3.1.0-False],passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_nuget_exact_matrix[4.0.0-nightly-False],passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_nuget_exact_matrix[1.2.3.4.5-1.2.3.4.5-False],passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_nuget_valid_exact_with_incomplete_advisory_metadata,passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_nuget_disjoint_native_intervals[1.3.0-True],passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_nuget_disjoint_native_intervals[2.2.0-False],passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_nuget_disjoint_native_intervals[3.2.0-True],passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_nuget_disjoint_native_intervals[3.4.0-False],passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_nuget_one_catalog_cap_preserves_other_positive,passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_graph_exact_scope_and_variants[alternate-validated],passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_graph_exact_scope_and_variants[both-validated],passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_graph_exact_scope_and_variants[wrong-order-backed],passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_graph_exact_scope_and_variants[wrong-owner-backed],passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_graph_exact_scope_and_variants[wrong-project-backed],passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_graph_exact_scope_and_variants[wrong-scan-backed],passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_graph_exact_scope_and_variants[no-auth-reference-backed],passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_graph_exact_scope_and_variants[expired-backed],passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_graph_exact_scope_and_variants[newer-edge-backed],passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_graph_exact_scope_and_variants[snapshot-partial-backed],passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_graph_exact_scope_and_variants[contradicted-backed],passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_graph_exact_scope_and_variants[deleted-edge-backed],passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_graph_exact_scope_and_variants[evidence-digest-mismatch-backed],passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_graph_exact_scope_and_variants[near-depth-limit-validated],passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_graph_cycle_duplicate_shortcut_and_limited_output,passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_osv_malformed_withdrawal_rejected_before_selection[date],passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_osv_malformed_withdrawal_rejected_before_selection[2026-02-30T09:00:00Z],passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_osv_malformed_withdrawal_rejected_before_selection[False],passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_osv_malformed_withdrawal_rejected_before_selection[0],passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_osv_malformed_withdrawal_rejected_before_selection[value4],passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_osv_malformed_withdrawal_rejected_before_selection[value5],passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_osv_malformed_withdrawal_rejected_before_selection[],passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_osv_malformed_withdrawal_rejected_before_selection[2026-12-05],passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_osv_authoritative_newer_withdrawal_preserved[2026-12-12T18:01:05Z],passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_osv_authoritative_newer_withdrawal_preserved[2026-12-12T18:01:05+00:00],passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_osv_unrelated_record_and_multiple_releases,passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_osv_explicit_null_is_not_an_eligible_active_record,passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_osv_unusable_new_revision_preserves_eligible_earlier_record,passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_osv_equal_time_conflicting_active_rows_withhold_both_orders,passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_osv_future_withdrawal_cannot_hide_an_eligible_record,passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_osv_case_through_pinned_signal_route[unapproved],passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_osv_case_through_pinned_signal_route[null],passed
+v7 earlier fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_osv_case_through_pinned_signal_route[unusable-newer],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_catalog_small_reference[7400],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_catalog_small_reference[7401],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_catalog_small_reference[7402],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_catalog_small_reference[7403],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_catalog_small_reference[7404],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_catalog_small_reference[7405],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_catalog_small_reference[7406],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_catalog_small_reference[7407],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_catalog_small_reference[7408],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_catalog_small_reference[7409],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_catalog_small_reference[7410],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_catalog_small_reference[7411],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_catalog_small_reference[7412],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_catalog_small_reference[7413],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_catalog_small_reference[7414],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_catalog_small_reference[7415],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_catalog_small_reference[7416],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_catalog_small_reference[7417],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_catalog_small_reference[7418],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_catalog_small_reference[7419],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_catalog_small_reference[7420],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_catalog_small_reference[7421],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_catalog_small_reference[7422],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_catalog_small_reference[7423],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_real_catalog_boundary_api[4999],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_real_catalog_boundary_api[5000],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_real_catalog_boundary_api[5001],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_revision_reference[7500],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_revision_reference[7501],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_revision_reference[7502],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_revision_reference[7503],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_revision_reference[7504],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_revision_reference[7505],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_revision_reference[7506],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_revision_reference[7507],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_revision_reference[7508],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_revision_reference[7509],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_revision_reference[7510],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_revision_reference[7511],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_revision_reference[7512],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_revision_reference[7513],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_revision_reference[7514],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_revision_reference[7515],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_revision_reference[7516],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_revision_reference[7517],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_revision_reference[7518],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_revision_reference[7519],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_revision_reference[7520],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_revision_reference[7521],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_revision_reference[7522],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_revision_reference[7523],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_bad_later_preserves_unrelated_and_controlling_withdrawal[bad0],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_bad_later_preserves_unrelated_and_controlling_withdrawal[bad1],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_bad_later_preserves_unrelated_and_controlling_withdrawal[bad2],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_bad_later_preserves_unrelated_and_controlling_withdrawal[bad3],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_bad_later_preserves_unrelated_and_controlling_withdrawal[bad4],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_bad_later_preserves_unrelated_and_controlling_withdrawal[bad5],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_bad_later_preserves_unrelated_and_controlling_withdrawal[bad6],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_bad_later_preserves_unrelated_and_controlling_withdrawal[bad7],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_approved_mal_feed_guards[digest],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_approved_mal_feed_guards[expired],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_approved_mal_feed_guards[future],passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_depsentry_requires_agreeing_optional_package_identity,passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_depsentry_equivalent_revision_versions_permutations,passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_uncomparable_inventory_is_visible_in_api,passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_equivalent_partitioned_selector_tie,passed
+v7 earlier fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_signal_snapshot_failure_isolated_from_other_approved_source,passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.fifth.SecureFlow-V2-P2-Fifth-Comprehensive-Audit.evidence.test_independent_metadata,test_depsentry_reads_schema_valid_cyclonedx_metadata_component,passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.fifth.SecureFlow-V2-P2-Fifth-Comprehensive-Audit.evidence.test_independent_metadata,test_unsupported_nuget_release_cannot_simultaneously_be_confirmed_affected,passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.fifth.SecureFlow-V2-P2-Fifth-Comprehensive-Audit.evidence.test_independent_metadata,test_authorized_alternate_path_can_be_rendered_as_validated,passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.fifth.SecureFlow-V2-P2-Fifth-Comprehensive-Audit.evidence.test_independent_metadata,test_ineligible_receipts_never_promote_path[wrong-tenant],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.fifth.SecureFlow-V2-P2-Fifth-Comprehensive-Audit.evidence.test_independent_metadata,test_ineligible_receipts_never_promote_path[stale],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.fifth.SecureFlow-V2-P2-Fifth-Comprehensive-Audit.evidence.test_independent_metadata,test_ineligible_receipts_never_promote_path[conflict],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.fifth.SecureFlow-V2-P2-Fifth-Comprehensive-Audit.evidence.test_independent_metadata,test_ineligible_receipts_never_promote_path[declared],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.fifth.SecureFlow-V2-P2-Fifth-Comprehensive-Audit.evidence.test_independent_metadata,test_mal_metadata_future_revision_and_wrong_ecosystem_keep_valid_sibling,passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.fifth.SecureFlow-V2-P2-Fifth-Comprehensive-Audit.evidence.test_independent_metadata,test_malformed_withdrawal_keeps_eligible_known_advisory,passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.fifth.SecureFlow-V2-P2-Fifth-Comprehensive-Audit.evidence.test_independent_metadata,test_new_native_version_boundaries[maven-4.2.0-rc7-4.2.0-sp1],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.fifth.SecureFlow-V2-P2-Fifth-Comprehensive-Audit.evidence.test_independent_metadata,test_new_native_version_boundaries[nuget-10.2.4-alpha.9-10.2.4-alpha.10],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.fifth.SecureFlow-V2-P2-Fifth-Comprehensive-Audit.evidence.test_independent_metadata,test_new_native_version_boundaries[gem-5.0.0.rc1-5.0.0],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.fifth.SecureFlow-V2-P2-Fifth-Comprehensive-Audit.evidence.test_independent_metadata,test_new_native_version_boundaries[composer-6.1.0-beta2-6.1.0-RC1],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.fifth.SecureFlow-V2-P2-Fifth-Comprehensive-Audit.evidence.test_independent_metadata,test_ineligible_signal_evidence_remains_unconfirmed[same-maintainer],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.fifth.SecureFlow-V2-P2-Fifth-Comprehensive-Audit.evidence.test_independent_metadata,test_ineligible_signal_evidence_remains_unconfirmed[inactive],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.fifth.SecureFlow-V2-P2-Fifth-Comprehensive-Audit.evidence.test_independent_metadata,test_ineligible_signal_evidence_remains_unconfirmed[foreign-provenance],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.fifth.SecureFlow-V2-P2-Fifth-Comprehensive-Audit.evidence.test_independent_metadata,test_ineligible_signal_evidence_remains_unconfirmed[stale],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.fifth.SecureFlow-V2-P2-Fifth-Comprehensive-Audit.evidence.test_independent_metadata,test_ineligible_signal_evidence_remains_unconfirmed[conflicting],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.fifth.SecureFlow-V2-P2-Fifth-Comprehensive-Audit.evidence.test_independent_metadata,test_ineligible_signal_evidence_remains_unconfirmed[malformed],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.fifth.SecureFlow-V2-P2-Fifth-Comprehensive-Audit.evidence.test_independent_metadata,test_incomplete_negative_go_receipt_is_inconclusive,passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.fifth.SecureFlow-V2-P2-Fifth-Comprehensive-Audit.evidence.test_independent_metadata,test_active_main_container_handler_tag_and_malformed_digest_without_scanning,passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_sbom_inventory[root-and-nested-2-ids0-supported_scope],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_sbom_inventory[duplicated-at-depth-2-ids1-supported_scope],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_sbom_inventory[root-unaffected-1-ids2-supported_scope],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_sbom_inventory[unsupported-ecosystem-0-ids3-partial],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_sbom_inventory[missing-version-0-ids4-partial],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_sbom_inventory[missing-identity-0-ids5-partial],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_sbom_inventory[application-without-purl-0-ids6-partial],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_sbom_inventory[conflicting-versions-retained-2-ids7-supported_scope],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_sbom_inventory[two-root-advisories-1-ids8-supported_scope],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_sbom_inventory[nested-16-1-ids9-supported_scope],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_sbom_schema_rejects_malformed_purl,passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_sbom_beyond_json_nesting_budget,passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_nuget_exact_matrix[1.2.0.0-01.002.00-True],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_nuget_exact_matrix[2.1.0+publisher-2.1.0+builder-True],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_nuget_exact_matrix[3.1.0-RC.2-3.1.0-rc.2-True],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_nuget_exact_matrix[3.1.0-RC.2-3.1.0-rc.3-False],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_nuget_exact_matrix[3.1.0.1-3.1.0-False],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_nuget_exact_matrix[4.0.0-nightly-False],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_nuget_exact_matrix[1.2.3.4.5-1.2.3.4.5-False],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_nuget_valid_exact_with_incomplete_advisory_metadata,passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_nuget_disjoint_native_intervals[1.3.0-True],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_nuget_disjoint_native_intervals[2.2.0-False],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_nuget_disjoint_native_intervals[3.2.0-True],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_nuget_disjoint_native_intervals[3.4.0-False],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_nuget_one_catalog_cap_preserves_other_positive,passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_graph_exact_scope_and_variants[alternate-validated],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_graph_exact_scope_and_variants[both-validated],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_graph_exact_scope_and_variants[wrong-order-backed],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_graph_exact_scope_and_variants[wrong-owner-backed],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_graph_exact_scope_and_variants[wrong-project-backed],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_graph_exact_scope_and_variants[wrong-scan-backed],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_graph_exact_scope_and_variants[no-auth-reference-backed],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_graph_exact_scope_and_variants[expired-backed],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_graph_exact_scope_and_variants[newer-edge-backed],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_graph_exact_scope_and_variants[snapshot-partial-backed],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_graph_exact_scope_and_variants[contradicted-backed],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_graph_exact_scope_and_variants[deleted-edge-backed],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_graph_exact_scope_and_variants[evidence-digest-mismatch-backed],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_graph_exact_scope_and_variants[near-depth-limit-validated],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_graph_cycle_duplicate_shortcut_and_limited_output,passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_osv_malformed_withdrawal_rejected_before_selection[date],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_osv_malformed_withdrawal_rejected_before_selection[2026-02-30T09:00:00Z],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_osv_malformed_withdrawal_rejected_before_selection[False],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_osv_malformed_withdrawal_rejected_before_selection[0],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_osv_malformed_withdrawal_rejected_before_selection[value4],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_osv_malformed_withdrawal_rejected_before_selection[value5],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_osv_malformed_withdrawal_rejected_before_selection[],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_osv_malformed_withdrawal_rejected_before_selection[2026-12-05],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_osv_authoritative_newer_withdrawal_preserved[2026-12-12T18:01:12Z],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_osv_authoritative_newer_withdrawal_preserved[2026-12-12T18:01:12+00:00],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_osv_unrelated_record_and_multiple_releases,passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_osv_explicit_null_is_not_an_eligible_active_record,passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_osv_unusable_new_revision_preserves_eligible_earlier_record,passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_osv_equal_time_conflicting_active_rows_withhold_both_orders,passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_osv_future_withdrawal_cannot_hide_an_eligible_record,passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_osv_case_through_pinned_signal_route[unapproved],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_osv_case_through_pinned_signal_route[null],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.sixth.SecureFlow-V2-P2-Sixth-Independent-Audit.evidence.test_sixth,test_osv_case_through_pinned_signal_route[unusable-newer],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_catalog_small_reference[7400],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_catalog_small_reference[7401],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_catalog_small_reference[7402],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_catalog_small_reference[7403],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_catalog_small_reference[7404],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_catalog_small_reference[7405],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_catalog_small_reference[7406],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_catalog_small_reference[7407],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_catalog_small_reference[7408],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_catalog_small_reference[7409],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_catalog_small_reference[7410],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_catalog_small_reference[7411],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_catalog_small_reference[7412],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_catalog_small_reference[7413],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_catalog_small_reference[7414],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_catalog_small_reference[7415],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_catalog_small_reference[7416],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_catalog_small_reference[7417],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_catalog_small_reference[7418],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_catalog_small_reference[7419],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_catalog_small_reference[7420],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_catalog_small_reference[7421],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_catalog_small_reference[7422],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_catalog_small_reference[7423],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_real_catalog_boundary_api[4999],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_real_catalog_boundary_api[5000],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_real_catalog_boundary_api[5001],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_revision_reference[7500],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_revision_reference[7501],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_revision_reference[7502],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_revision_reference[7503],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_revision_reference[7504],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_revision_reference[7505],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_revision_reference[7506],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_revision_reference[7507],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_revision_reference[7508],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_revision_reference[7509],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_revision_reference[7510],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_revision_reference[7511],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_revision_reference[7512],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_revision_reference[7513],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_revision_reference[7514],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_revision_reference[7515],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_revision_reference[7516],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_revision_reference[7517],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_revision_reference[7518],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_revision_reference[7519],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_revision_reference[7520],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_revision_reference[7521],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_revision_reference[7522],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_revision_reference[7523],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_bad_later_preserves_unrelated_and_controlling_withdrawal[bad0],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_bad_later_preserves_unrelated_and_controlling_withdrawal[bad1],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_bad_later_preserves_unrelated_and_controlling_withdrawal[bad2],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_bad_later_preserves_unrelated_and_controlling_withdrawal[bad3],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_bad_later_preserves_unrelated_and_controlling_withdrawal[bad4],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_bad_later_preserves_unrelated_and_controlling_withdrawal[bad5],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_bad_later_preserves_unrelated_and_controlling_withdrawal[bad6],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_bad_later_preserves_unrelated_and_controlling_withdrawal[bad7],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_approved_mal_feed_guards[digest],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_approved_mal_feed_guards[expired],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_approved_mal_feed_guards[future],passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_depsentry_requires_agreeing_optional_package_identity,passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_depsentry_equivalent_revision_versions_permutations,passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_uncomparable_inventory_is_visible_in_api,passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_osv_equivalent_partitioned_selector_tie,passed
+v8 unchanged callable and prior fixtures,.secureflow-eighth-verification.seventh.SecureFlow-V2-P2-Seventh-Independent-Audit.evidence.test_seventh,test_signal_snapshot_failure_isolated_from_other_approved_source,passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_identity_oracle[case0-pkg:nuget/company.lib@1.0.0],passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_identity_oracle[case1-pkg:npm/%40workspace/tool@2.0.0],passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_identity_oracle[case2-pkg:maven/com.Example/tool@2.0.0],passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_identity_oracle[case3-pkg:pypi/example-lib@2.0],passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_identity_oracle[case4-pkg:composer/firm/lib@v2.0],passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_identity_oracle[case5-pkg:gem/tool@2.0],passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_identity_oracle[case6-conflicting],passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_identity_oracle[case7-conflicting],passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_identity_oracle[case8-conflicting],passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_identity_oracle[case9-conflicting],passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_identity_oracle[case10-unsupported],passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_identity_oracle[case11-unsupported],passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_identity_oracle[case12-invalid],passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_identity_oracle[case13-missing],passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_identity_oracle[case14-missing_version],passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_independent_advisory_identity[pkg:nuget/CO%2Elib-accepted],passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_independent_advisory_identity[pkg:nuget/co.other-conflicting],passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_independent_advisory_identity[pkg:gem/co.lib-conflicting],passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_independent_advisory_identity[pkg:nuget/co.lib@2.0-invalid],passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_independent_advisory_identity[pkg:nuget/co.lib#src-invalid],passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_catalog_identity_and_bound_oracle[8800],passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_catalog_identity_and_bound_oracle[8801],passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_catalog_identity_and_bound_oracle[8802],passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_catalog_identity_and_bound_oracle[8803],passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_catalog_identity_and_bound_oracle[8804],passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_catalog_identity_and_bound_oracle[8805],passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_catalog_identity_and_bound_oracle[8806],passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_catalog_identity_and_bound_oracle[8807],passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_catalog_identity_and_bound_oracle[8808],passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_catalog_identity_and_bound_oracle[8809],passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_revision_policy_oracle[8820],passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_revision_policy_oracle[8821],passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_revision_policy_oracle[8822],passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_revision_policy_oracle[8823],passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_revision_policy_oracle[8824],passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_revision_policy_oracle[8825],passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_revision_policy_oracle[8826],passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_revision_policy_oracle[8827],passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_revision_policy_oracle[8828],passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_revision_policy_oracle[8829],passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_compatible_exact_partitions_and_real_conflict,passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_interrupted_write_leaves_approved_snapshot,passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_unavailable_licence_does_not_erase_current_mal[missing_file],passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_unavailable_licence_does_not_erase_current_mal[digest],passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_unavailable_licence_does_not_erase_current_mal[expired],passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_unavailable_licence_does_not_erase_current_mal[malformed],passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_unavailable_licence_does_not_erase_current_mal[purpose],passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_unavailable_licence_does_not_erase_current_mal[timeout],passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_all_required_feeds_unavailable,passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_authorized_route_preserves_nested_sibling_and_unknown_version,passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_depsentry_tied_range_union_representation,passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_depsentry_submicrosecond_revision_ordering,passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_legacy_approved_nuget_request_is_case_independent[Legacy.Widget],passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_legacy_approved_nuget_request_is_case_independent[legacy.widget],passed
+v8 unchanged callable and prior fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth,test_mal_exact_nuget_versions_follow_registry_normalization,passed
+v8 unchanged authenticated fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth_http,test_canonical_legacy_case_through_authenticated_route,passed
+v8 unchanged authenticated fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth_http,test_equivalent_release_through_authenticated_signal_route,passed
+v8 unchanged authenticated fixtures,SecureFlow-V2-P2-Eighth-Independent-Audit.evidence.test_eighth_http,test_host_denied_policy_keeps_mal_and_reports_degraded_scope,passed

@@ -1,0 +1,54 @@
+[
+  {
+    "name": "phase5-corpus-metrics.json",
+    "historical": "7b3daa1c128be5b557cb25260eaaa31a064dff284a360a6207baddc028f0bddf",
+    "v7": "18286c63932b8ecd5c743521ecd69509bec71e7b031f778531c0ea507f77af02",
+    "v8": "bfce185370b65fd5ab3723f30b39f07c3a6ca85ebbc25ab7dbd9eec904fd1ffe",
+    "changes_since_v7": {
+      "snapshot_sha256": [
+        "9224810110212dda9db58df6d664855c31684f0aa52dca0d422423d96b414342",
+        "64b3493a487aabe9163d814a72b06e7bd563accca9d3423b2b918d19ac8f17fd"
+      ]
+    }
+  },
+  {
+    "name": "PHASE_5_CORPUS_PROVENANCE.csv",
+    "historical": "2f268c30b393ddadac9e7fc1b8922dc1c83126e0d49a190277793ab5164282ae",
+    "v7": "83171064641ae78d29eb60eb7a618f7ad4f0361e4a2560fbd9cb7385f8b40cb6",
+    "v8": "dbd2defffeccc5880194e795b8da2e186503e4669c3d12819d5582bf46b9fbcf",
+    "changes_since_v7": {
+      "field": "evaluated_snapshot_sha256",
+      "rows": 400,
+      "before": "9224810110212dda9db58df6d664855c31684f0aa52dca0d422423d96b414342",
+      "after": "64b3493a487aabe9163d814a72b06e7bd563accca9d3423b2b918d19ac8f17fd"
+    }
+  },
+  {
+    "name": "PHASE_5_REFERENCE_CORPUS_RESULTS.csv",
+    "historical": "406084d3dbb076646222a39d024cd71e55e52324010c374f666df1e0b4f77037",
+    "v7": "406084d3dbb076646222a39d024cd71e55e52324010c374f666df1e0b4f77037",
+    "v8": "406084d3dbb076646222a39d024cd71e55e52324010c374f666df1e0b4f77037",
+    "changes_since_v7": {}
+  },
+  {
+    "name": "PHASE_5_TRIVY_COMPARISON_RESULTS.csv",
+    "historical": "e31c5ece747fe88c4624c760ed4a9ff6eed0c6a0246f4064a72023f033296193",
+    "v7": "e31c5ece747fe88c4624c760ed4a9ff6eed0c6a0246f4064a72023f033296193",
+    "v8": "e31c5ece747fe88c4624c760ed4a9ff6eed0c6a0246f4064a72023f033296193",
+    "changes_since_v7": {}
+  },
+  {
+    "name": "signals.csv",
+    "historical": "a70225a04b2e315ce73a2296a4b20b2b7a3478a23bd3b4a382ee2ae95c0965ae",
+    "v7": "a70225a04b2e315ce73a2296a4b20b2b7a3478a23bd3b4a382ee2ae95c0965ae",
+    "v8": "a70225a04b2e315ce73a2296a4b20b2b7a3478a23bd3b4a382ee2ae95c0965ae",
+    "changes_since_v7": {}
+  },
+  {
+    "name": "signals.json",
+    "historical": "5b5f7d88c1482bf7dae6c7a0d90ede3687fea5bc024de827879d2f712014d2d2",
+    "v7": "5b5f7d88c1482bf7dae6c7a0d90ede3687fea5bc024de827879d2f712014d2d2",
+    "v8": "5b5f7d88c1482bf7dae6c7a0d90ede3687fea5bc024de827879d2f712014d2d2",
+    "changes_since_v7": {}
+  }
+]

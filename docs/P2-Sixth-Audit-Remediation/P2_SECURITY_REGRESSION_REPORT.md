@@ -1,0 +1,3 @@
+# Security and integration regression verification
+
+The scoped compare and signals routes retain Auth, ownership and digest gates. Local verification exercises 15 P2 method/path pairs, strict CycloneDX/OpenVEX/CSAF, publication/retention, approved receipts, default-disabled controls and scanner behavior. Database authorization and P2-001 recovery run only in disposable stacks. Native shared routes remain protected and the five compatibility checks for the rebased Phase 1 candidate use an isolated copy. The benchmark and browser evidence concern disposable endpoints. Ports 5173 and 8000 were unavailable in the original environment, and the cause remains unknown.

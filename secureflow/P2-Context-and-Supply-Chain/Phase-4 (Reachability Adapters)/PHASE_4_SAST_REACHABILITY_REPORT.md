@@ -1,0 +1,3 @@
+# SAST evidence
+
+Stored Semgrep rule and file information alone remain UNKNOWN. The configured feed requires exact finding fingerprint, Semgrep taint mode and completed source/sink references for SOURCE_TO_SINK. A supported negative requires full scope, completion and a specific no-path outcome. Trace selectors are evidence metadata. The app never derives a trace from rule names or emits source text. The previously accepted fingerprint regression now requires a complete synthetic trace in its fixture and retains the wrong-fingerprint checks. [Semgrep taint overview](https://semgrep.dev/docs/writing-rules/data-flow/taint-mode/overview)

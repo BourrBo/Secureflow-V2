@@ -1,0 +1,4 @@
+{"call":"owned SBOM signals","status":200,"source_coverage":{"legacy_curated_record":"not_configured","approved_spdx_policy":"unavailable","osv_malicious":"evaluated"},"aggregate":"partial","signal_count":1}
+{"call":"owned SBOM signals","status":200,"source_coverage":{"legacy_curated_record":"not_configured","approved_spdx_policy":"unavailable","osv_malicious":"evaluated"},"aggregate":"partial","expected_authoritative_fixture":true}
+{"call":"owned VEX history in graph","created":201,"queried":200,"review_counts":1,"rendered":true}
+Passed enabled browser smoke test: sign-in, scanner and finding filters, SBOM provenance, evidence, table and lazy expansion.

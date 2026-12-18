@@ -1,0 +1,9 @@
+# Evidence ladder verification
+
+| Path tier                                | Required evidence                                                                                                                                                                                                 |
+| ---------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Potential Lead                           | Current scoped supported dependency evidence with declared, inferred or incompletely corroborated provenance. Customer BOM relationships remain declared.                                                         |
+| Evidence-backed Path                     | Every traversed edge is an explicit Trivy SBOM dependency with parsed or validated relationship evidence associated with the selected scoped SBOM. Structural corroboration establishes a recorded dependency.    |
+| Validated in Authorised Test Environment | A complete graph and the stronger path prerequisites, plus a digest-pinned, current, authorized review whose ordered edges, owner, project, scan and digest agree. Only uncontradicted positive outcomes qualify. |
+
+Receipt scope, authorization, timestamp, expiry, order and conflict were replayed. A partial snapshot cannot enter the validated tier. Wrong-scope, missing, expired and conflicting evidence downgrade or disappear. Deleted scans lose their graph through the existing lifecycle. No active vulnerability validation was executed. Reachability UNKNOWN, NOT_SUPPORTED and failed analyses remain inconclusive through the existing Phase 4 consumer. [Path and scope tests](test_phase3_graph_contract.py)

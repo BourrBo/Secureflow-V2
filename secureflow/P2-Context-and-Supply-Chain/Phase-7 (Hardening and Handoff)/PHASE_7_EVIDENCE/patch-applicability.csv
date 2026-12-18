@@ -1,0 +1,12 @@
+patch,target,hunk,context_match,source_lines
+secureflow/P2-Context-and-Supply-Chain/Phase-1 (Supply Chain Evidence Foundation)/PHASE_1_EVIDENCE/pending-shared-route.patch,backend/routes/container.py,"-1,10 +1,14",exact,1
+secureflow/P2-Context-and-Supply-Chain/Phase-1 (Supply Chain Evidence Foundation)/PHASE_1_EVIDENCE/pending-shared-route.patch,backend/routes/container.py,"-21,6 +25,11",exact,21
+secureflow/P2-Context-and-Supply-Chain/Phase-1 (Supply Chain Evidence Foundation)/PHASE_1_EVIDENCE/pending-shared-route.patch,backend/routes/container.py,"-28,7 +37,11",exact,28
+secureflow/P2-Context-and-Supply-Chain/Phase-1 (Supply Chain Evidence Foundation)/PHASE_1_EVIDENCE/pending-shared-route.patch,backend/routes/container.py,"-39,6 +52,8",exact,39
+secureflow/P2-Context-and-Supply-Chain/Phase-1 (Supply Chain Evidence Foundation)/PHASE_1_EVIDENCE/pending-shared-route.patch,backend/routes/container.py,"-48,7 +63,11",exact,48
+secureflow/P2-Context-and-Supply-Chain/Phase-1 (Supply Chain Evidence Foundation)/PHASE_1_EVIDENCE/pending-shared-route.patch,backend/routes/container.py,"-61,20 +80,28",exact,61
+secureflow/P2-Context-and-Supply-Chain/Phase-1 (Supply Chain Evidence Foundation)/PHASE_1_EVIDENCE/pending-shared-route.patch,backend/integrations/app.py,"-32,8 +32,11",drift,
+secureflow/P2-Context-and-Supply-Chain/Phase-1 (Supply Chain Evidence Foundation)/PHASE_1_EVIDENCE/pending-shared-route.patch,backend/integrations/app.py,"-264,24 +267,37",exact,264
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/pending-native-attack-path-wording.patch,secureflow/src/routes/dashboard.attack-paths.tsx,"-89,7 +89,7",exact,89
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/pending-shared-finding-detail.patch,secureflow/src/components/dashboard/FindingDetailDialog.tsx,"-25,6 +25,7",exact,25
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/pending-shared-finding-detail.patch,secureflow/src/components/dashboard/FindingDetailDialog.tsx,"-242,6 +243,14",exact,242

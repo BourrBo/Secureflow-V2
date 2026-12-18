@@ -1,0 +1,47 @@
+{
+  "combined": {
+    "passed": 648,
+    "failure": 3,
+    "skipped": 2
+  },
+  "unchanged_outcomes": 606,
+  "missing_or_changed": {},
+  "original_180": 180,
+  "original_152": 152,
+  "historical_security_rechecks": 19,
+  "original_12_findings": 12,
+  "all_p2_cases": 424,
+  "by_phase": {
+    "0": {
+      "passed": 30
+    },
+    "1": {
+      "passed": 49
+    },
+    "2": {
+      "passed": 17
+    },
+    "3": {
+      "passed": 33
+    },
+    "4": {
+      "passed": 90
+    },
+    "5": {
+      "passed": 45
+    },
+    "6": {
+      "passed": 135
+    },
+    "7": {
+      "passed": 25
+    }
+  },
+  "failures_and_skips": {
+    "tests/test_binary_limits.py::TestIsolationLimits::test_child_gets_the_scaled_cap": "failure",
+    "tests/test_binary_limits.py::TestIsolationLimits::test_real_child_is_actually_memory_capped": "skipped",
+    "tests/test_binary_limits.py::test_large_apk_end_to_end": "skipped",
+    "tests/test_binary_scanners.py::TestUploadIntake::test_valid_apk_and_exe_saved_with_server_chosen_name": "failure",
+    "tests/test_code_context.py::test_symlink_escaping_scan_root_is_refused": "failure"
+  }
+}

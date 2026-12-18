@@ -1,0 +1,26 @@
+[
+  {
+    "name": "PHASE_5_CORPUS_PROVENANCE.csv",
+    "match": true
+  },
+  {
+    "name": "PHASE_5_REFERENCE_CORPUS_RESULTS.csv",
+    "match": true
+  },
+  {
+    "name": "PHASE_5_TRIVY_COMPARISON_RESULTS.csv",
+    "match": true
+  },
+  {
+    "name": "phase5-corpus-metrics.json",
+    "match": true
+  },
+  {
+    "name": "Phase 6 corpus",
+    "match": true
+  },
+  {
+    "name": "Phase 6 summary",
+    "match": true
+  }
+]

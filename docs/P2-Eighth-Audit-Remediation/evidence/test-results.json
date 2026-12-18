@@ -1,0 +1,35 @@
+{
+  "working_combined": {
+    "passed": 771,
+    "failure": 3,
+    "skipped": 2
+  },
+  "initial_working_combined_with_local_timezone": {
+    "passed": 766,
+    "failure": 4,
+    "skipped": 2
+  },
+  "working_combined_clock_fixture_disposition": "Reproduced on sealed v7 between local midnight and UTC midnight. The isolated UTC run passes.",
+  "packaged_p2": 547,
+  "added_v8": 48,
+  "added_verified_cutoff_cases": 4,
+  "all_original_ids": 332,
+  "historical_security_checks": 19,
+  "historical_findings": 12,
+  "prior_audit_passes": 146,
+  "eighth_verified": 58,
+  "eighth_seeded_comparisons": 90,
+  "new_seeded_comparisons": 24,
+  "method_paths": 15,
+  "scenarios": 18,
+  "graph_requests": 226,
+  "graph_expected_conflicts": 3,
+  "graph_unexpected": 0,
+  "reviewed_paths": 64,
+  "graph_2500_attack_path_p95_ms": 478.92,
+  "public_cases": 400,
+  "signal_cases": 108,
+  "maven_pairs": 25611,
+  "maven_boundaries": 42,
+  "live_native_pairs": 953
+}

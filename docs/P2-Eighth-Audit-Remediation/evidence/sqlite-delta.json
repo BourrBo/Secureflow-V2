@@ -1,0 +1,198 @@
+{
+  "v7_snapshot": "9224810110212dda9db58df6d664855c31684f0aa52dca0d422423d96b414342",
+  "v8_snapshot": "64b3493a487aabe9163d814a72b06e7bd563accca9d3423b2b918d19ac8f17fd",
+  "non_timestamp_rows_equal": true,
+  "tables": {
+    "advisories": {
+      "rows": 24775,
+      "rows_with_changed_timestamp": 24706,
+      "sample": [
+        {
+          "key": [
+            "pkg:maven/org.http4s/http4s-client_2.12@0.10.0-M10",
+            "GHSA-2rgg-r783-mrx4",
+            "https://osv.dev/vulnerability/GHSA-2rgg-r783-mrx4"
+          ],
+          "changed": {
+            "modified": [
+              "2026-11-30T18:45:06.024057+00:00",
+              "2026-11-30T18:45:06.024057555+00:00"
+            ]
+          }
+        },
+        {
+          "key": [
+            "pkg:maven/org.http4s/http4s-client_2.12@0.15.0",
+            "GHSA-2rgg-r783-mrx4",
+            "https://osv.dev/vulnerability/GHSA-2rgg-r783-mrx4"
+          ],
+          "changed": {
+            "modified": [
+              "2026-11-30T18:45:06.024057+00:00",
+              "2026-11-30T18:45:06.024057555+00:00"
+            ]
+          }
+        },
+        {
+          "key": [
+            "pkg:maven/org.http4s/http4s-client_2.12@0.15.0a",
+            "GHSA-2rgg-r783-mrx4",
+            "https://osv.dev/vulnerability/GHSA-2rgg-r783-mrx4"
+          ],
+          "changed": {
+            "modified": [
+              "2026-11-30T18:45:06.024057+00:00",
+              "2026-11-30T18:45:06.024057555+00:00"
+            ]
+          }
+        },
+        {
+          "key": [
+            "pkg:maven/org.http4s/http4s-client_2.12@0.15.1",
+            "GHSA-2rgg-r783-mrx4",
+            "https://osv.dev/vulnerability/GHSA-2rgg-r783-mrx4"
+          ],
+          "changed": {
+            "modified": [
+              "2026-11-30T18:45:06.024057+00:00",
+              "2026-11-30T18:45:06.024057555+00:00"
+            ]
+          }
+        }
+      ]
+    },
+    "advisory_coverage": {
+      "rows": 195,
+      "rows_with_changed_timestamp": 0,
+      "sample": []
+    },
+    "advisory_ranges": {
+      "rows": 474,
+      "rows_with_changed_timestamp": 473,
+      "sample": [
+        {
+          "key": [
+            "pkg:maven/org.http4s/http4s-client_2.12",
+            "GHSA-2rgg-r783-mrx4",
+            "https://osv.dev/vulnerability/GHSA-2rgg-r783-mrx4",
+            "0",
+            "0.23.35",
+            0,
+            "ECOSYSTEM"
+          ],
+          "changed": {
+            "modified": [
+              "2026-11-30T18:45:06.024057+00:00",
+              "2026-11-30T18:45:06.024057555+00:00"
+            ]
+          }
+        },
+        {
+          "key": [
+            "pkg:maven/org.http4s/http4s-client_2.13",
+            "GHSA-2rgg-r783-mrx4",
+            "https://osv.dev/vulnerability/GHSA-2rgg-r783-mrx4",
+            "0",
+            "0.23.35",
+            0,
+            "ECOSYSTEM"
+          ],
+          "changed": {
+            "modified": [
+              "2026-11-30T18:45:06.024057+00:00",
+              "2026-11-30T18:45:06.024057555+00:00"
+            ]
+          }
+        },
+        {
+          "key": [
+            "pkg:maven/org.http4s/http4s-client_2.13",
+            "GHSA-2rgg-r783-mrx4",
+            "https://osv.dev/vulnerability/GHSA-2rgg-r783-mrx4",
+            "1.0.0-M2",
+            "1.0.0-M47",
+            0,
+            "ECOSYSTEM"
+          ],
+          "changed": {
+            "modified": [
+              "2026-11-30T18:45:06.024057+00:00",
+              "2026-11-30T18:45:06.024057555+00:00"
+            ]
+          }
+        },
+        {
+          "key": [
+            "pkg:maven/org.http4s/http4s-client_3",
+            "GHSA-2rgg-r783-mrx4",
+            "https://osv.dev/vulnerability/GHSA-2rgg-r783-mrx4",
+            "0",
+            "0.23.35",
+            0,
+            "ECOSYSTEM"
+          ],
+          "changed": {
+            "modified": [
+              "2026-11-30T18:45:06.024057+00:00",
+              "2026-11-30T18:45:06.024057555+00:00"
+            ]
+          }
+        }
+      ]
+    },
+    "advisory_states": {
+      "rows": 82,
+      "rows_with_changed_timestamp": 81,
+      "sample": [
+        {
+          "key": [
+            "GHSA-2rgg-r783-mrx4",
+            null
+          ],
+          "changed": {
+            "modified": [
+              "2026-11-30T18:45:06.024057+00:00",
+              "2026-11-30T18:45:06.024057555+00:00"
+            ]
+          }
+        },
+        {
+          "key": [
+            "GHSA-2v9w-34q6-wpqx",
+            null
+          ],
+          "changed": {
+            "modified": [
+              "2026-11-23T21:15:06.209824+00:00",
+              "2026-11-23T21:15:06.209824297+00:00"
+            ]
+          }
+        },
+        {
+          "key": [
+            "GHSA-345x-3rq2-jfrm",
+            null
+          ],
+          "changed": {
+            "modified": [
+              "2026-11-12T21:45:03.445343+00:00",
+              "2026-11-12T21:45:03.445343054+00:00"
+            ]
+          }
+        },
+        {
+          "key": [
+            "GHSA-3893-7fxc-qvff",
+            null
+          ],
+          "changed": {
+            "modified": [
+              "2026-11-11T00:45:08.240188+00:00",
+              "2026-11-11T00:45:08.24018805+00:00"
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

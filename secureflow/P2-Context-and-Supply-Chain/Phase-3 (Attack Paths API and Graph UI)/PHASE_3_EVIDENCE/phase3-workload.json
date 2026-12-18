@@ -1,0 +1,114 @@
+[
+  {
+    "edges": 63,
+    "expected_conflicts": 1,
+    "nodes": 64,
+    "unexpected_failures": 0,
+    "workload": {
+      "concurrent_read": {
+        "max_ms": 487.42,
+        "median_ms": 487.42,
+        "p95_ms": 487.42,
+        "requests": 1
+      },
+      "concurrent_rebuild": {
+        "max_ms": 475.36,
+        "median_ms": 475.36,
+        "p95_ms": 475.36,
+        "requests": 1
+      },
+      "expand": {
+        "max_ms": 328.95,
+        "median_ms": 295.08,
+        "p95_ms": 328.95,
+        "requests": 5
+      },
+      "expected_conflict": {
+        "max_ms": 266.78,
+        "median_ms": 266.78,
+        "p95_ms": 266.78,
+        "requests": 1
+      },
+      "filtered_page": {
+        "max_ms": 446.48,
+        "median_ms": 297.55,
+        "p95_ms": 446.48,
+        "requests": 5
+      },
+      "initial": {
+        "max_ms": 299.46,
+        "median_ms": 280.17,
+        "p95_ms": 299.46,
+        "requests": 7
+      },
+      "paths": {
+        "max_ms": 289.12,
+        "median_ms": 276.16,
+        "p95_ms": 289.12,
+        "requests": 5
+      },
+      "rebuild": {
+        "max_ms": 553.63,
+        "median_ms": 553.63,
+        "p95_ms": 553.63,
+        "requests": 1
+      }
+    }
+  },
+  {
+    "edges": 255,
+    "expected_conflicts": 1,
+    "nodes": 256,
+    "unexpected_failures": 0,
+    "workload": {
+      "concurrent_read": {
+        "max_ms": 464.8,
+        "median_ms": 464.8,
+        "p95_ms": 464.8,
+        "requests": 1
+      },
+      "concurrent_rebuild": {
+        "max_ms": 495.64,
+        "median_ms": 495.64,
+        "p95_ms": 495.64,
+        "requests": 1
+      },
+      "expand": {
+        "max_ms": 314.27,
+        "median_ms": 277.86,
+        "p95_ms": 314.27,
+        "requests": 5
+      },
+      "expected_conflict": {
+        "max_ms": 287.55,
+        "median_ms": 287.55,
+        "p95_ms": 287.55,
+        "requests": 1
+      },
+      "filtered_page": {
+        "max_ms": 374.8,
+        "median_ms": 270.48,
+        "p95_ms": 374.8,
+        "requests": 5
+      },
+      "initial": {
+        "max_ms": 328.38,
+        "median_ms": 291.65,
+        "p95_ms": 328.38,
+        "requests": 7
+      },
+      "paths": {
+        "max_ms": 292.75,
+        "median_ms": 282.47,
+        "p95_ms": 292.75,
+        "requests": 5
+      },
+      "rebuild": {
+        "max_ms": 332.45,
+        "median_ms": 332.45,
+        "p95_ms": 332.45,
+        "requests": 1
+      }
+    }
+  }
+]

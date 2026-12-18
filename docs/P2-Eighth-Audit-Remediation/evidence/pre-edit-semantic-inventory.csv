@@ -1,0 +1,9 @@
+operation,existing authority,consumer difference
+Canonical package names and installed coordinates,backend/p2/advisory_identity.py,Policy and legacy provenance remain consumer-specific
+Native release ordering,backend/p2/phase05/native_versions.py,Coordinate-exact Maven and RubyGems release spelling stays stable
+OSV events and interval containment,backend/p2/phase05/osv_ranges.py,Depsentry retains stored row limits and MAL compares parsed active evidence
+Timestamp validation,backend/p2/phase05/osv_metadata.py,MAL requires UTC input and Depsentry uses typed record staging
+Revision eligibility,phase05/depsentry.py and phase06/osv_advisories.py,Typed internal records and pinned raw feed have different acceptance contracts
+Snapshot authorization,phase05/routes.py,Approval binds content bytes and freshness outside semantic lookup
+Source verifier,phase00/evidence_feed.py and phase06/signals.py,Digest approval and publisher eligibility are separate gates
+Coverage and projection,phase05/depsentry.py and phase06/routes.py,Partial source findings survive unrelated scope gaps

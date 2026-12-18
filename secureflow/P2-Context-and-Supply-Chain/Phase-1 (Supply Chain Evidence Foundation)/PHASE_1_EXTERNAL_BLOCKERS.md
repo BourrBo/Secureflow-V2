@@ -1,0 +1,13 @@
+# Phase 1 external blockers and environment
+
+| Owner                                          | Action still due                                                                                                                                                                                                  |
+| ---------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Shivam / V2 shared route owners                | Approve and wire the [shared patch](PHASE_1_EVIDENCE/pending-shared-route.patch), with a principal-scoped approved resolver. Current public and private integration route behavior remains the starting behavior. |
+| Registry/provider owner                        | Authorize a private end-to-end test of manifest and credential flow. Agree on index-versus-selected-platform proof where needed.                                                                                  |
+| Native/P2 data, publisher and retention owners | Approve S06 authority, history and migration/compatibility gate.                                                                                                                                                  |
+| Deployed DB/CI owners                          | Supply actual authorized schema and granted roles, deployment ledger, and protected-hosted CI result. Only provisional local schema and current platform passed the targeted checks.                              |
+| Existing app operator                          | Confirm intended local Auth/database and service configuration for original ports 5173 and 8000. Their unavailable condition persisted, with unknown cause.                                                       |
+
+Existing Auth on 54321/54421 and Studio on 54323/54423 responded at the current audit checkpoints. Both isolated app modes passed on separate loopback ports. The test used its own PostgreSQL, Auth, registry and browser fixtures. [Before](PHASE_1_EVIDENCE/services-before.log) · [After](PHASE_1_EVIDENCE/services-after.log)
+
+**Phase 2 start gate:** explicit user approval, checkpoint/queue review, agreement on whether outstanding Phase 1 owner decisions can be carried into a separate integration queue, and identification of the Phase 2 graph data/migration owner and approved recovery rehearsal target. The permissions and history constraints of S06 and the deployed schema gate still apply where the work touches real data.

@@ -1,0 +1,53 @@
+                                   version                                    
+------------------------------------------------------------------------------
+ PostgreSQL 17.6 on x86_64-pc-linux-gnu, compiled by gcc (GCC) 15.2.0, 64-bit
+(1 row)
+
+   role_name   |        relation        | can_select | can_insert | can_update | can_delete 
+---------------+------------------------+------------+------------+------------+------------
+ anon          | public.finding_vex     | f          | f          | f          | f
+ authenticated | public.finding_vex     | t          | f          | f          | f
+ service_role  | public.finding_vex     | t          | t          | t          | t
+ anon          | public.sbom_documents  | f          | f          | f          | f
+ authenticated | public.sbom_documents  | t          | f          | f          | f
+ service_role  | public.sbom_documents  | t          | t          | t          | t
+ anon          | sf_p2.publisher_grants | f          | f          | f          | f
+ authenticated | sf_p2.publisher_grants | f          | f          | f          | f
+ service_role  | sf_p2.publisher_grants | f          | f          | f          | f
+ anon          | sf_p2.sbom_documents   | f          | f          | f          | f
+ authenticated | sf_p2.sbom_documents   | t          | f          | f          | f
+ service_role  | sf_p2.sbom_documents   | f          | f          | f          | f
+ anon          | sf_p2.vex_publications | f          | f          | f          | f
+ authenticated | sf_p2.vex_publications | f          | f          | f          | f
+ service_role  | sf_p2.vex_publications | f          | f          | f          | f
+ anon          | sf_p2.vex_reviews      | f          | f          | f          | f
+ authenticated | sf_p2.vex_reviews      | t          | f          | f          | f
+ service_role  | sf_p2.vex_reviews      | f          | f          | f          | f
+(18 rows)
+
+ schemaname |    tablename    |          policyname           |  cmd   |      roles      
+------------+-----------------+-------------------------------+--------+-----------------
+ public     | finding_vex     | finding_vex_user_isolation    | SELECT | {authenticated}
+ public     | sbom_documents  | sbom_documents_user_isolation | SELECT | {authenticated}
+ sf_p2      | graph_edges     | p2_graph_edge_owner_read      | SELECT | {authenticated}
+ sf_p2      | graph_edges     | p2_graph_edges_live_scope     | SELECT | {authenticated}
+ sf_p2      | graph_nodes     | p2_graph_node_owner_read      | SELECT | {authenticated}
+ sf_p2      | graph_nodes     | p2_graph_nodes_live_scope     | SELECT | {authenticated}
+ sf_p2      | graph_snapshots | p2_graph_snapshot_owner_read  | SELECT | {authenticated}
+ sf_p2      | graph_snapshots | p2_graph_snapshots_live_scope | SELECT | {authenticated}
+ sf_p2      | sbom_documents  | p2_sbom_documents_live_scope  | SELECT | {authenticated}
+ sf_p2      | sbom_documents  | p2_sbom_owner_read            | SELECT | {authenticated}
+ sf_p2      | vex_reviews     | p2_vex_owner_read             | SELECT | {authenticated}
+ sf_p2      | vex_reviews     | p2_vex_reviews_live_scope     | SELECT | {authenticated}
+(12 rows)
+
+ event_object_schema | event_object_table |       trigger_name       | event_manipulation 
+---------------------+--------------------+--------------------------+--------------------
+ public              | finding_vex        | p2_native_vex_scope      | INSERT
+ public              | finding_vex        | p2_native_vex_scope      | UPDATE
+ public              | sbom_documents     | p2_native_sbom_scope     | INSERT
+ public              | sbom_documents     | p2_native_sbom_scope     | UPDATE
+ sf_p2               | publisher_grants   | p2_preserve_grant_scope  | UPDATE
+ sf_p2               | vex_publications   | p2_check_publisher_grant | INSERT
+(6 rows)
+

@@ -1,0 +1,35 @@
+metadata-only root 0 partial incomplete
+Fmalformed version 1 affected 1
+Freviewed alternate ('e1', 'e3') Evidence-backed Path
+F.....malformed withdrawal, retained eligible signals 0
+F............
+================================== FAILURES ===================================
+_______ test_depsentry_reads_schema_valid_cyclonedx_metadata_component ________
+..\..\..\test_independent_metadata.py:55: in test_depsentry_reads_schema_valid_cyclonedx_metadata_component
+    assert result["scanned"] == 1 and result["match_state"] == "affected"
+E   assert (0 == 1)
+_ test_unsupported_nuget_release_cannot_simultaneously_be_confirmed_affected __
+..\..\..\test_independent_metadata.py:66: in test_unsupported_nuget_release_cannot_simultaneously_be_confirmed_affected
+    assert result["unsupported_version_inputs"] == 1 and result["matches"] == []
+E   AssertionError: assert (1 == 1 and [{'purl': 'pk...50:55+00:00'}] == []
+E     
+E     Left contains one more item: {'purl': 'pkg:nuget/fixture.library@unversioned', 'advisory_id': 'AUDIT5-SYNTHETIC', 'source': 'https://osv.dev/vulnerability/AUDIT5-SYNTHETIC', 'modified': '2026-12-05T05:50:55+00:00'}
+E     Use -v to get more diff)
+_________ test_authorized_alternate_path_can_be_rendered_as_validated _________
+..\..\..\test_independent_metadata.py:104: in test_authorized_alternate_path_can_be_rendered_as_validated
+    assert target["evidence_level"] == "Validated in Authorised Test Environment"
+E   AssertionError: assert 'Evidence-backed Path' == 'Validated in...t Environment'
+E     
+E     - Validated in Authorised Test Environment
+E     + Evidence-backed Path
+___________ test_malformed_withdrawal_keeps_eligible_known_advisory ___________
+..\..\..\test_independent_metadata.py:139: in test_malformed_withdrawal_keeps_eligible_known_advisory
+    assert len(result)==1
+E   assert 0 == 1
+E    +  where 0 = len([])
+=========================== short test summary info ===========================
+FAILED ..\..\..\test_independent_metadata.py::test_depsentry_reads_schema_valid_cyclonedx_metadata_component
+FAILED ..\..\..\test_independent_metadata.py::test_unsupported_nuget_release_cannot_simultaneously_be_confirmed_affected
+FAILED ..\..\..\test_independent_metadata.py::test_authorized_alternate_path_can_be_rendered_as_validated
+FAILED ..\..\..\test_independent_metadata.py::test_malformed_withdrawal_keeps_eligible_known_advisory
+4 failed, 17 passed in 1.81s

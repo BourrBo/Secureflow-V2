@@ -1,0 +1,3 @@
+Checkpoint path C:\Users\sujal\AppData\Local\Temp\sf-phase0-53a09ad5/recovery-before.zip
+SHA-256 130b71ce8f62f86c5570519a717fe4e7737e1b1ab8f57acdd25b38ce2d1157ae
+Method: filesystem snapshot of 602 eligible working files. Original paths restored selectively by owner.

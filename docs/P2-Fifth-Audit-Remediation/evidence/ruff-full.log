@@ -1,0 +1,829 @@
+I001 [*] Import block is un-sorted or un-formatted
+ --> parsers\container_parser.py:2:1
+  |
+2 | / from mappings.iso27001 import get_iso_control
+3 | | from mappings.remediation import references_for
+4 | | from parsers.trivy_common import advisory_references, extract_cvss_score, upgrade_recommendation
+5 | | from services.epss_service import get_epss_scores
+6 | | from services.priority_service import compute_epss_priority
+7 | | from utils.severity import normalize_severity
+  | |_____________________________________________^
+help: Organize imports
+  |
+3 | from mappings.remediation import references_for
+  - from parsers.trivy_common import advisory_references, extract_cvss_score, upgrade_recommendation
+4 + from parsers.trivy_common import (
+5 +     advisory_references,
+6 +     extract_cvss_score,
+7 +     upgrade_recommendation,
+8 + )
+9 | from services.epss_service import get_epss_scores
+  |
+
+F401 [*] `mappings.remediation.recommendation_for` imported but unused
+ --> parsers\iac_parser.py:2:34
+  |
+1 | from mappings.iso27001 import get_iso_control
+2 | from mappings.remediation import recommendation_for, references_for
+  |                                  ^^^^^^^^^^^^^^^^^^
+3 | from services.priority_service import compute_cwe_priority
+4 | from utils.code_context import get_code_context
+  |
+help: Remove unused import: `mappings.remediation.recommendation_for`
+  |
+1 | from mappings.iso27001 import get_iso_control
+  - from mappings.remediation import recommendation_for, references_for
+2 + from mappings.remediation import references_for
+3 | from services.priority_service import compute_cwe_priority
+  |
+
+I001 [*] Import block is un-sorted or un-formatted
+  --> parsers\secrets_parser.py:8:1
+   |
+ 6 |   """
+ 7 |
+ 8 | / from mappings.iso27001 import get_iso_control
+ 9 | | from mappings.remediation import recommendation_for, references_for
+10 | | from secret_detection.scanner import ScanResult
+11 | | from services.priority_service import compute_cwe_priority
+12 | | from services.false_positive_service import classify_false_positive
+13 | | from utils.code_context import get_code_context, redact_context
+14 | | from utils.severity import normalize_severity
+   | |_____________________________________________^
+15 |
+16 |   # Secret detection findings don't map to a single CWE — leave the mapping
+   |
+help: Organize imports
+   |
+10 | from secret_detection.scanner import ScanResult
+11 + from services.false_positive_service import classify_false_positive
+12 | from services.priority_service import compute_cwe_priority
+   - from services.false_positive_service import classify_false_positive
+13 | from utils.code_context import get_code_context, redact_context
+   |
+
+I001 [*] Import block is un-sorted or un-formatted
+  --> parsers\semgrep_parser.py:1:1
+   |
+ 1 | / import logging
+ 2 | | import os
+ 3 | |
+ 4 | | from config.scan_filters import meets_min_confidence
+ 5 | | from mappings.iso27001 import get_iso_control
+ 6 | | from mappings.remediation import recommendation_for, references_for
+ 7 | | from services.priority_service import compute_cwe_priority
+ 8 | | from utils.code_context import get_code_context as _read_context
+ 9 | | from utils.code_context import looks_like_secret_finding, redact_context
+10 | | from services.false_positive_service import classify_false_positive
+11 | | from utils.severity import normalize_severity
+   | |_____________________________________________^
+12 |
+13 |   logger = logging.getLogger(__name__)
+   |
+help: Organize imports
+   |
+6  | from mappings.remediation import recommendation_for, references_for
+7  + from services.false_positive_service import classify_false_positive
+8  | from services.priority_service import compute_cwe_priority
+9  | from utils.code_context import get_code_context as _read_context
+10 | from utils.code_context import looks_like_secret_finding, redact_context
+   - from services.false_positive_service import classify_false_positive
+11 | from utils.severity import normalize_severity
+   |
+
+I001 [*] Import block is un-sorted or un-formatted
+ --> parsers\trivy_parser.py:1:1
+  |
+1 | / from mappings.iso27001 import get_iso_control
+2 | | from mappings.remediation import references_for
+3 | | from parsers.trivy_common import advisory_references, extract_cvss_score, upgrade_recommendation
+4 | | from services.epss_service import get_epss_scores
+5 | | from services.priority_service import compute_epss_priority
+6 | | from utils.code_context import context_from_lines, read_lines
+7 | | from utils.dependency_locator import find_dependency_line, max_lockfile_bytes
+8 | | from utils.severity import normalize_severity
+  | |_____________________________________________^
+help: Organize imports
+  |
+2 | from mappings.remediation import references_for
+  - from parsers.trivy_common import advisory_references, extract_cvss_score, upgrade_recommendation
+3 + from parsers.trivy_common import (
+4 +     advisory_references,
+5 +     extract_cvss_score,
+6 +     upgrade_recommendation,
+7 + )
+8 | from services.epss_service import get_epss_scores
+  |
+
+I001 [*] Import block is un-sorted or un-formatted
+  --> routes\binary.py:12:1
+   |
+10 |   """
+11 |
+12 | / import logging
+13 | |
+14 | | from fastapi import APIRouter, Depends, File, HTTPException, UploadFile
+15 | |
+16 | | from models.finding import Finding
+17 | | from parsers.binary_parser import normalize_binary_findings
+18 | | from scanners.binary_isolated import BinaryScanError, run_isolated
+19 | | from services.entitlements import require_module
+20 | | from services.binary_upload_service import (
+21 | |     BinaryStorageError,
+22 | |     InvalidBinaryUpload,
+23 | |     cleanup_binary_upload,
+24 | |     save_binary_upload,
+25 | | )
+26 | | from services.db_service import (
+27 | |     create_scan,
+28 | |     finish_scan,
+29 | |     get_or_create_project,
+30 | |     insert_findings,
+31 | | )
+32 | | from services.scan_concurrency import scan_semaphore
+   | |____________________________________________________^
+33 |
+34 |   router = APIRouter()
+   |
+help: Organize imports
+   |
+18 | from scanners.binary_isolated import BinaryScanError, run_isolated
+   - from services.entitlements import require_module
+19 | from services.binary_upload_service import (
+--------------------------------------------------------------------------------
+30 | )
+31 + from services.entitlements import require_module
+32 | from services.scan_concurrency import scan_semaphore
+   |
+
+I001 [*] Import block is un-sorted or un-formatted
+  --> routes\dast.py:1:1
+   |
+ 1 | / import logging
+ 2 | | import threading
+ 3 | |
+ 4 | | from fastapi import APIRouter, Depends, HTTPException
+ 5 | |
+ 6 | | from models.dast_request import DastScanRequest
+ 7 | | from parsers.zap_parser import normalize_zap_findings
+ 8 | | from scanners.zap_runner import (
+ 9 | |     ZapScanCancelled,
+10 | |     ZapScanError,
+11 | |     run_zap_scan,
+12 | | )
+13 | | from services.auth_service import get_current_user_id
+14 | | from services.entitlements import require_module
+15 | | from services.db_service import (
+16 | |     create_scan,
+17 | |     finish_scan,
+18 | |     get_or_create_project,
+19 | |     get_scan,
+20 | |     insert_findings,
+21 | |     is_cancel_requested,
+22 | |     list_findings,
+23 | |     mark_scan_running,
+24 | |     request_scan_cancel,
+25 | |     update_scan_progress,
+26 | |     update_scan_telemetry,
+27 | | )
+28 | | from utils.ssrf_guard import SSRFValidationError, validate_dast_target
+   | |______________________________________________________________________^
+29 |
+30 |   logger = logging.getLogger(__name__)
+   |
+help: Organize imports
+   |
+13 | from services.auth_service import get_current_user_id
+   - from services.entitlements import require_module
+14 | from services.db_service import (
+--------------------------------------------------------------------------------
+26 | )
+27 + from services.entitlements import require_module
+28 | from utils.ssrf_guard import SSRFValidationError, validate_dast_target
+   |
+
+I001 [*] Import block is un-sorted or un-formatted
+  --> routes\sast.py:1:1
+   |
+ 1 | / import logging
+ 2 | |
+ 3 | | from fastapi import APIRouter, Depends, File, HTTPException, UploadFile
+ 4 | |
+ 5 | | from models.finding import Finding
+ 6 | | from models.scan_request import ScanRequest
+ 7 | | from parsers.iac_parser import normalize_iac_findings
+ 8 | | from parsers.semgrep_parser import normalize_findings
+ 9 | | from scanners.iac_scanner import run_iac_scan
+10 | | from scanners.semgrep_runner import run_semgrep
+11 | | from services.entitlements import require_module
+12 | | from services.db_service import (
+13 | |     create_scan,
+14 | |     derive_project_name_from_repo_url,
+15 | |     finish_scan,
+16 | |     get_or_create_project,
+17 | |     drop_false_positives,
+18 | |     insert_findings,
+19 | | )
+20 | | from services.git_service import cleanup_repo, clone_repo
+21 | | from services.scan_concurrency import scan_semaphore
+22 | | from services.upload_service import cleanup_upload, save_and_extract_zip
+   | |________________________________________________________________________^
+23 |
+24 |   router = APIRouter()
+   |
+help: Organize imports
+   |
+10 | from scanners.semgrep_runner import run_semgrep
+   - from services.entitlements import require_module
+11 | from services.db_service import (
+12 |     create_scan,
+13 |     derive_project_name_from_repo_url,
+14 +     drop_false_positives,
+15 |     finish_scan,
+16 |     get_or_create_project,
+   -     drop_false_positives,
+17 |     insert_findings,
+18 | )
+19 + from services.entitlements import require_module
+20 | from services.git_service import cleanup_repo, clone_repo
+   |
+
+I001 [*] Import block is un-sorted or un-formatted
+  --> routes\secrets.py:14:1
+   |
+12 |   """
+13 |
+14 | / import logging
+15 | |
+16 | | from fastapi import APIRouter, Depends, File, HTTPException, UploadFile
+17 | |
+18 | | from models.finding import Finding
+19 | | from models.scan_request import ScanRequest
+20 | | from parsers.secrets_parser import normalize_secret_findings
+21 | | from secret_detection.scanner import scan_directory_for_secrets
+22 | | from services.entitlements import require_module
+23 | | from services.db_service import (
+24 | |     create_scan,
+25 | |     derive_project_name_from_repo_url,
+26 | |     finish_scan,
+27 | |     get_or_create_project,
+28 | |     drop_false_positives,
+29 | |     insert_findings,
+30 | | )
+31 | | from services.git_service import cleanup_repo, clone_repo
+32 | | from services.upload_service import cleanup_upload, save_and_extract_zip
+   | |________________________________________________________________________^
+33 |
+34 |   router = APIRouter()
+   |
+help: Organize imports
+   |
+21 | from secret_detection.scanner import scan_directory_for_secrets
+   - from services.entitlements import require_module
+22 | from services.db_service import (
+23 |     create_scan,
+24 |     derive_project_name_from_repo_url,
+25 +     drop_false_positives,
+26 |     finish_scan,
+27 |     get_or_create_project,
+   -     drop_false_positives,
+28 |     insert_findings,
+29 | )
+30 + from services.entitlements import require_module
+31 | from services.git_service import cleanup_repo, clone_repo
+   |
+
+S110 `try`-`except`-`pass` detected, consider logging the exception
+  --> scanners\apk_scanner.py:32:1
+   |
+31 |       _loguru_logger.remove()
+32 | / except Exception:  # pragma: no cover - loguru always ships with androguard 4.x
+33 | |     pass
+   | |________^
+34 |
+35 |   from scanners.binary_common import (  # noqa: E402
+   |
+
+BLE001 Do not catch blind exception: `Exception`
+  --> scanners\apk_scanner.py:32:8
+   |
+31 |     _loguru_logger.remove()
+32 | except Exception:  # pragma: no cover - loguru always ships with androguard 4.x
+   |        ^^^^^^^^^
+33 |     pass
+   |
+
+RUF100 [*] Unused `noqa` directive (non-enabled: `E402`)
+  --> scanners\apk_scanner.py:35:39
+   |
+33 |     pass
+34 |
+35 | from scanners.binary_common import (  # noqa: E402
+   |                                       ^^^^^^^^^^^^
+36 |     extract_strings,
+37 |     find_cleartext_urls,
+   |
+help: Remove unused `noqa` directive
+   |
+34 |
+   - from scanners.binary_common import (  # noqa: E402
+35 + from scanners.binary_common import (
+36 |     extract_strings,
+   |
+
+BLE001 Do not catch blind exception: `Exception`
+   --> scanners\apk_scanner.py:258:12
+    |
+256 |         root = a.get_android_manifest_xml()
+257 |         application = root.find("application") if root is not None else None
+258 |     except Exception:
+    |            ^^^^^^^^^
+259 |         application = None
+260 |     if application is not None:
+    |
+
+BLE001 Do not catch blind exception: `Exception`
+   --> scanners\apk_scanner.py:311:12
+    |
+309 |     try:
+310 |         signed_any = a.is_signed()
+311 |     except Exception:
+    |            ^^^^^^^^^
+312 |         signed_any = v1 or v2 or v3
+313 |     if not signed_any:
+    |
+
+BLE001 Do not catch blind exception: `Exception`
+   --> scanners\apk_scanner.py:333:12
+    |
+331 |     try:
+332 |         certs = a.get_certificates()
+333 |     except Exception:
+    |            ^^^^^^^^^
+334 |         certs = []
+335 |     for cert in certs:
+    |
+
+BLE001 Do not catch blind exception: `Exception`
+   --> scanners\apk_scanner.py:338:16
+    |
+336 |         try:
+337 |             subject = cert.subject.human_friendly
+338 |         except Exception:
+    |                ^^^^^^^^^
+339 |             subject = ""
+340 |         if "android debug" in subject.lower():
+    |
+
+BLE001 Do not catch blind exception: `Exception`
+   --> scanners\apk_scanner.py:349:16
+    |
+347 |         try:
+348 |             hash_algo = (cert.hash_algo or "").lower()
+349 |         except Exception:
+    |                ^^^^^^^^^
+350 |             hash_algo = ""
+351 |         if hash_algo in ("md5", "sha1"):
+    |
+
+BLE001 Do not catch blind exception: `Exception`
+   --> scanners\apk_scanner.py:374:16
+    |
+372 |         try:
+373 |             strings = [str(s) for s in DEX(raw).get_strings()]
+374 |         except Exception:
+    |                ^^^^^^^^^
+375 |             strings = extract_strings(raw)
+376 |         name = "classes.dex" if i == 0 else f"classes{i + 1}.dex"
+    |
+
+BLE001 Do not catch blind exception: `Exception`
+   --> scanners\apk_scanner.py:400:20
+    |
+398 |             try:
+399 |                 data = z.read(name)
+400 |             except Exception:
+    |                    ^^^^^^^^^
+401 |                 continue
+402 |             total += len(data)
+    |
+
+S110 `try`-`except`-`pass` detected, consider logging the exception
+  --> scanners\binary_isolated.py:78:5
+   |
+76 |           limit = limit_mb * 1024 * 1024
+77 |           resource.setrlimit(resource.RLIMIT_AS, (limit, limit))
+78 | /     except Exception:
+79 | |         pass
+   | |____________^
+
+BLE001 Do not catch blind exception: `Exception`
+  --> scanners\binary_isolated.py:78:12
+   |
+76 |         limit = limit_mb * 1024 * 1024
+77 |         resource.setrlimit(resource.RLIMIT_AS, (limit, limit))
+78 |     except Exception:
+   |            ^^^^^^^^^
+79 |         pass
+   |
+
+PLW1510 `subprocess.run` without explicit `check` argument
+  --> scanners\binary_isolated.py:91:20
+   |
+89 |             kwargs["preexec_fn"] = functools.partial(_limit_resources, memory_limit_mb(path))
+90 |         try:
+91 |             proc = subprocess.run(
+   |                    ^^^^^^^^^^^^^^
+92 |                 # `-c` + import (not `-m`) so this also works in the Nuitka-compiled protected image,
+93 |                 # where scanners/*.py are .so modules that runpy cannot execute as __main__.
+   |
+help: Add explicit `check=False`
+   |
+94 |                 [sys.executable, "-c", _CHILD_BOOTSTRAP, module, path, out_path],
+   -                 cwd=_BACKEND_DIR,
+95 +                 check=False, cwd=_BACKEND_DIR,
+96 |                 capture_output=True,
+   |
+note: This suggestion may be incorrect or produce invalid syntax. It requires manual review and cannot be applied automatically
+
+BLE001 Do not catch blind exception: `Exception`
+   --> scanners\exe_scanner.py:208:12
+    |
+206 |         sec = pe.OPTIONAL_HEADER.DATA_DIRECTORY[4]  # IMAGE_DIRECTORY_ENTRY_SECURITY
+207 |         has_sig = sec.VirtualAddress != 0 and sec.Size != 0
+208 |     except Exception:
+    |            ^^^^^^^^^
+209 |         has_sig = False
+210 |     if has_sig:
+    |
+
+S110 `try`-`except`-`pass` detected, consider logging the exception
+   --> scanners\exe_scanner.py:290:5
+    |
+288 |                       recommendation="Investigate the section layout.", confidence="LOW",
+289 |                   ))
+290 | /     except Exception:
+291 | |         pass
+    | |____________^
+292 |
+293 |       # Appended data (overlay) that is large relative to the file.
+    |
+
+BLE001 Do not catch blind exception: `Exception`
+   --> scanners\exe_scanner.py:290:12
+    |
+288 |                     recommendation="Investigate the section layout.", confidence="LOW",
+289 |                 ))
+290 |     except Exception:
+    |            ^^^^^^^^^
+291 |         pass
+    |
+
+S110 `try`-`except`-`pass` detected, consider logging the exception
+   --> scanners\exe_scanner.py:307:5
+    |
+305 |                       recommendation="Inspect the overlay contents.", confidence="LOW",
+306 |                   ))
+307 | /     except Exception:
+308 | |         pass
+    | |____________^
+309 |       return out
+    |
+
+BLE001 Do not catch blind exception: `Exception`
+   --> scanners\exe_scanner.py:307:12
+    |
+305 |                     recommendation="Inspect the overlay contents.", confidence="LOW",
+306 |                 ))
+307 |     except Exception:
+    |            ^^^^^^^^^
+308 |         pass
+309 |     return out
+    |
+
+I001 [*] Import block is un-sorted or un-formatted
+  --> scripts\backfill_risk_scores.py:12:1
+   |
+10 |   sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+11 |
+12 | / from dotenv import load_dotenv
+13 | | import psycopg2.extras
+   | |______________________^
+14 |
+15 |   load_dotenv()
+   |
+help: Organize imports
+   |
+11 |
+12 + import psycopg2.extras
+13 | from dotenv import load_dotenv
+   - import psycopg2.extras
+14 |
+   |
+
+RUF100 [*] Unused `noqa` directive (non-enabled: `E402`)
+  --> scripts\issue_license.py:29:70
+   |
+28 | sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+29 | from services.license_service import ALL_MODULES, canonical_payload  # noqa: E402
+   |                                                                      ^^^^^^^^^^^^
+help: Remove unused `noqa` directive
+   |
+28 | sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+   - from services.license_service import ALL_MODULES, canonical_payload  # noqa: E402
+29 + from services.license_service import ALL_MODULES, canonical_payload
+30 |
+   |
+
+F841 Local variable `body` is assigned to but never used
+  --> tests\pe_builder.py:21:5
+   |
+19 |     ndll = len(imports)
+20 |     desc_size = (ndll + 1) * 20
+21 |     body = bytearray()
+   |     ^^^^
+22 |     layouts = []
+23 |     cursor = desc_size
+   |
+help: Remove assignment to unused variable `body`
+   |
+20 |     desc_size = (ndll + 1) * 20
+   -     body = bytearray()
+21 +     bytearray()
+22 |     layouts = []
+   |
+note: This is an unsafe fix and may change runtime behavior
+
+I001 [*] Import block is un-sorted or un-formatted
+  --> tests\test_auto_false_positive.py:5:1
+   |
+ 3 |   SAST report (AWS docs sample keys, Key Vault config rules, ...)."""
+ 4 |
+ 5 | / from unittest.mock import MagicMock, patch
+ 6 | |
+ 7 | | import pytest
+ 8 | |
+ 9 | | from parsers.semgrep_parser import normalize_findings
+10 | | from parsers.secrets_parser import normalize_secret_findings
+11 | | from parsers.trivy_parser import normalize_trivy_findings
+12 | | from secret_detection.rules import Severity
+13 | | from secret_detection.scanner import ScanResult, SecretFinding
+14 | | from services import db_service
+15 | | from services.false_positive_service import classify_false_positive
+   | |___________________________________________________________________^
+help: Organize imports
+   |
+8  |
+9  + from parsers.secrets_parser import normalize_secret_findings
+10 | from parsers.semgrep_parser import normalize_findings
+   - from parsers.secrets_parser import normalize_secret_findings
+11 | from parsers.trivy_parser import normalize_trivy_findings
+   |
+
+RUF100 [*] Unused `noqa` directive (non-enabled: `E402`)
+  --> tests\test_binary_limits.py:21:37
+   |
+19 | sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+20 |
+21 | from tests import pe_builder as pb  # noqa: E402
+   |                                     ^^^^^^^^^^^^
+22 |
+23 | FIXTURES = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fixtures")
+   |
+help: Remove unused `noqa` directive
+   |
+20 |
+   - from tests import pe_builder as pb  # noqa: E402
+21 + from tests import pe_builder as pb
+22 |
+   |
+
+RUF100 [*] Unused `noqa` directive (non-enabled: `E402`)
+  --> tests\test_binary_scanners.py:16:37
+   |
+14 | sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+15 |
+16 | from tests import pe_builder as pb  # noqa: E402
+   |                                     ^^^^^^^^^^^^
+17 |
+18 | FIXTURES = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fixtures")
+   |
+help: Remove unused `noqa` directive
+   |
+15 |
+   - from tests import pe_builder as pb  # noqa: E402
+16 + from tests import pe_builder as pb
+17 |
+   |
+
+I001 [*] Import block is un-sorted or un-formatted
+   --> tests\test_binary_scanners.py:290:9
+    |
+288 | class TestUploadIntake:
+289 |     def test_valid_apk_and_exe_saved_with_server_chosen_name(self):
+290 |         from services.binary_upload_service import cleanup_binary_upload, save_binary_upload
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+291 |         p, d = save_binary_upload(_Up("../../evil name.apk", b"PK\x03\x04rest"), "apk")
+292 |         try:
+    |
+help: Organize imports
+    |
+289 |     def test_valid_apk_and_exe_saved_with_server_chosen_name(self):
+    -         from services.binary_upload_service import cleanup_binary_upload, save_binary_upload
+290 +         from services.binary_upload_service import (
+291 +             cleanup_binary_upload,
+292 +             save_binary_upload,
+293 +         )
+294 |         p, d = save_binary_upload(_Up("../../evil name.apk", b"PK\x03\x04rest"), "apk")
+    |
+
+I001 [*] Import block is un-sorted or un-formatted
+   --> tests\test_binary_scanners.py:309:9
+    |
+307 |     ])
+308 |     def test_rejections(self, name, data, kind):
+309 |         from services.binary_upload_service import InvalidBinaryUpload, save_binary_upload
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+310 |         before = set(os.listdir(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "tmp_scans")))
+311 |         with pytest.raises(InvalidBinaryUpload):
+    |
+help: Organize imports
+    |
+308 |     def test_rejections(self, name, data, kind):
+    -         from services.binary_upload_service import InvalidBinaryUpload, save_binary_upload
+309 +         from services.binary_upload_service import (
+310 +             InvalidBinaryUpload,
+311 +             save_binary_upload,
+312 +         )
+313 |         before = set(os.listdir(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "tmp_scans")))
+    |
+
+RUF100 [*] Unused `noqa` directive (non-enabled: `E402`)
+  --> tests\test_binary_v2_integration.py:20:39
+   |
+18 | sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+19 |
+20 | from services import license_service  # noqa: E402
+   |                                       ^^^^^^^^^^^^
+21 | from services.license_service import ALL_MODULES, canonical_payload  # noqa: E402
+22 | from tests import pe_builder as pb  # noqa: E402
+   |
+help: Remove unused `noqa` directive
+   |
+19 |
+   - from services import license_service  # noqa: E402
+20 + from services import license_service
+21 | from services.license_service import ALL_MODULES, canonical_payload  # noqa: E402
+   |
+
+RUF100 [*] Unused `noqa` directive (non-enabled: `E402`)
+  --> tests\test_binary_v2_integration.py:21:70
+   |
+20 | from services import license_service  # noqa: E402
+21 | from services.license_service import ALL_MODULES, canonical_payload  # noqa: E402
+   |                                                                      ^^^^^^^^^^^^
+22 | from tests import pe_builder as pb  # noqa: E402
+   |
+help: Remove unused `noqa` directive
+   |
+20 | from services import license_service  # noqa: E402
+   - from services.license_service import ALL_MODULES, canonical_payload  # noqa: E402
+21 + from services.license_service import ALL_MODULES, canonical_payload
+22 | from tests import pe_builder as pb  # noqa: E402
+   |
+
+RUF100 [*] Unused `noqa` directive (non-enabled: `E402`)
+  --> tests\test_binary_v2_integration.py:22:37
+   |
+20 | from services import license_service  # noqa: E402
+21 | from services.license_service import ALL_MODULES, canonical_payload  # noqa: E402
+22 | from tests import pe_builder as pb  # noqa: E402
+   |                                     ^^^^^^^^^^^^
+23 |
+24 | APK_FIXTURE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fixtures", "TestActivity.apk")
+   |
+help: Remove unused `noqa` directive
+   |
+21 | from services.license_service import ALL_MODULES, canonical_payload  # noqa: E402
+   - from tests import pe_builder as pb  # noqa: E402
+22 + from tests import pe_builder as pb
+23 |
+   |
+
+I001 [*] Import block is un-sorted or un-formatted
+   --> tests\test_binary_v2_integration.py:121:9
+    |
+120 |       def test_unauthenticated_is_401_not_403(self, env, monkeypatch):
+121 | /         from fastapi import HTTPException
+122 | |         from services import auth_service
+    | |_________________________________________^
+123 |
+124 |           def deny(c, k):
+    |
+help: Organize imports
+    |
+121 |         from fastapi import HTTPException
+122 +
+123 |         from services import auth_service
+    |
+
+I001 [*] Import block is un-sorted or un-formatted
+  --> tests\test_dependency_locator.py:4:1
+   |
+ 2 |   vulnerable version in. Real file layouts, no Trivy needed."""
+ 3 |
+ 4 | / import json
+ 5 | |
+ 6 | | from parsers.trivy_common import advisory_references, extract_cvss_score, upgrade_recommendation
+ 7 | | from parsers.trivy_parser import normalize_trivy_findings
+ 8 | | from utils.dependency_locator import find_dependency_line
+   | |_________________________________________________________^
+ 9 |
+10 |   PACKAGE_LOCK = json.dumps({
+   |
+help: Organize imports
+   |
+5  |
+   - from parsers.trivy_common import advisory_references, extract_cvss_score, upgrade_recommendation
+6  + from parsers.trivy_common import (
+7  +     advisory_references,
+8  +     extract_cvss_score,
+9  +     upgrade_recommendation,
+10 + )
+11 | from parsers.trivy_parser import normalize_trivy_findings
+   |
+
+I001 [*] Import block is un-sorted or un-formatted
+  --> tests\test_license.py:4:1
+   |
+ 2 |   real FastAPI TestClient; only the auth lookup is stubbed)."""
+ 3 |
+ 4 | / import base64
+ 5 | | import json
+ 6 | | from datetime import date, timedelta
+ 7 | |
+ 8 | | import pytest
+ 9 | | from cryptography.hazmat.primitives import serialization
+10 | | from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PrivateKey
+11 | | from fastapi import Depends, FastAPI
+12 | | from fastapi.testclient import TestClient
+13 | |
+14 | | from services import license_service
+15 | | from services.entitlements import require_module
+16 | | from services.license_service import canonical_payload, get_license, verify_license_document
+   | |____________________________________________________________________________________________^
+help: Organize imports
+   |
+15 | from services.entitlements import require_module
+   - from services.license_service import canonical_payload, get_license, verify_license_document
+16 + from services.license_service import (
+17 +     canonical_payload,
+18 +     get_license,
+19 +     verify_license_document,
+20 + )
+21 |
+   |
+
+I001 [*] Import block is un-sorted or un-formatted
+   --> tests\test_license.py:138:5
+    |
+136 |     lic.write_text(json.dumps(_sign(key, ["sast"])))
+137 |     assert c.post("/scan/dast", headers=h).status_code == 403
+138 |     import os, time
+    |     ^^^^^^^^^^^^^^^
+139 |     lic.write_text(json.dumps(_sign(key, ["sast", "dast"])))
+140 |     os.utime(lic, (time.time() + 5, time.time() + 5))             # force a distinct mtime
+    |
+help: Organize imports
+    |
+137 |     assert c.post("/scan/dast", headers=h).status_code == 403
+    -     import os, time
+138 +     import os
+139 +     import time
+140 |     lic.write_text(json.dumps(_sign(key, ["sast", "dast"])))
+    |
+
+I001 [*] Import block is un-sorted or un-formatted
+   --> tests\test_license.py:146:5
+    |
+144 |   def test_unauthenticated_request_is_still_401_not_403(client, monkeypatch):
+145 |       c, key, lic = client
+146 | /     from services import auth_service
+147 | |     from fastapi import HTTPException
+    | |_____________________________________^
+148 |
+149 |       def deny(c_, k_):
+    |
+help: Organize imports
+    |
+145 |     c, key, lic = client
+    -     from services import auth_service
+146 |     from fastapi import HTTPException
+147 |
+148 +     from services import auth_service
+149 +
+150 |     def deny(c_, k_):
+    |
+
+Found 43 errors.
+[*] 25 fixable with `--fix` (1 unsafe fix available with `--fix --unsafe-fixes`).

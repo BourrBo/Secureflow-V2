@@ -1,0 +1,42 @@
+{
+  "initial_working_combined_before_later_future_case": {
+    "passed": 812,
+    "failure": 3,
+    "skipped": 2
+  },
+  "final_working_targeted_passed": 42,
+  "historical_replays": 204,
+  "ninth_unique_before": {
+    "failure": 4,
+    "passed": 19
+  },
+  "ninth_unique_after": {
+    "passed": 23
+  },
+  "historical_original_test_ids": 332,
+  "historical_security_checks": 19,
+  "route_scenarios": 18,
+  "graph_responses": 226,
+  "graph_expected_conflicts": 3,
+  "graph_attack_path_p95_ms": 557.708,
+  "reviewed_alternates": 64,
+  "maven_pairs": 25611,
+  "maven_boundaries": 42,
+  "native_pairs": 953,
+  "public_evaluations": 400,
+  "synthetic_signal_outcomes": 108,
+  "corpus_v8_byte_equal": {
+    "phase5-corpus-metrics.json": "bfce185370b65fd5ab3723f30b39f07c3a6ca85ebbc25ab7dbd9eec904fd1ffe",
+    "PHASE_5_CORPUS_PROVENANCE.csv": "dbd2defffeccc5880194e795b8da2e186503e4669c3d12819d5582bf46b9fbcf",
+    "PHASE_5_REFERENCE_CORPUS_RESULTS.csv": "406084d3dbb076646222a39d024cd71e55e52324010c374f666df1e0b4f77037",
+    "PHASE_5_TRIVY_COMPARISON_RESULTS.csv": "e31c5ece747fe88c4624c760ed4a9ff6eed0c6a0246f4064a72023f033296193",
+    "signals.csv": "a70225a04b2e315ce73a2296a4b20b2b7a3478a23bd3b4a382ee2ae95c0965ae",
+    "signals.json": "5b5f7d88c1482bf7dae6c7a0d90ede3687fea5bc024de827879d2f712014d2d2"
+  },
+  "browser_modes": {
+    "disabled": "0",
+    "enabled": "0"
+  },
+  "browser_vex": true,
+  "protected_prior_archives": 29
+}

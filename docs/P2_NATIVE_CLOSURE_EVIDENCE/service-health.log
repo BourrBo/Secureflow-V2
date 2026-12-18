@@ -1,0 +1,8 @@
+Captured UTC 2026-12-04T01:39:19.1444991Z
+http://127.0.0.1:5173/login HTTP 200
+http://127.0.0.1:8000/health HTTP 200
+http://127.0.0.1:54321/auth/v1/health HTTP 200
+http://127.0.0.1:54323 HTTP 200
+http://127.0.0.1:54421/auth/v1/health HTTP 200
+http://127.0.0.1:54423 HTTP 200
+Both existing Supabase stacks retained the same 20 running container IDs across audit fixture shutdown.

@@ -1,0 +1,135 @@
+{
+  "workers": 4,
+  "authenticated_users": 2,
+  "host_logical_cpus": 16,
+  "host_os": "Windows-11-10.0.26300-SP0",
+  "db_idle_sample": "0.11% 221.9MiB / 7.461GiB",
+  "backend_before": {
+    "CPU": 1.609375,
+    "WorkingSet64": 80990208,
+    "PeakWorkingSet64": 81047552
+  },
+  "graphs": [
+    {
+      "nodes_per_project": 64,
+      "edges_per_project": 63,
+      "graph_reads": {
+        "requests": 60,
+        "status_counts": {
+          "200": 60
+        },
+        "competing_rebuild_responses": 0,
+        "error_rate": 0.0,
+        "p50_ms": 557.6,
+        "p95_ms": 771.3,
+        "p99_ms": 779.0
+      },
+      "path_reads": {
+        "requests": 24,
+        "status_counts": {
+          "200": 24
+        },
+        "competing_rebuild_responses": 0,
+        "error_rate": 0.0,
+        "p50_ms": 565.4,
+        "p95_ms": 633.2,
+        "p99_ms": 657.1
+      },
+      "mixed_rebuild_and_read": {
+        "requests": 16,
+        "status_counts": {
+          "200": 16
+        },
+        "competing_rebuild_responses": 0,
+        "error_rate": 0.0,
+        "p50_ms": 577.8,
+        "p95_ms": 655.9,
+        "p99_ms": 659.0
+      },
+      "db_during_workload_sample": "9.61% 227MiB / 7.461GiB"
+    },
+    {
+      "nodes_per_project": 512,
+      "edges_per_project": 1021,
+      "graph_reads": {
+        "requests": 60,
+        "status_counts": {
+          "200": 60
+        },
+        "competing_rebuild_responses": 0,
+        "error_rate": 0.0,
+        "p50_ms": 600.8,
+        "p95_ms": 751.2,
+        "p99_ms": 759.3
+      },
+      "path_reads": {
+        "requests": 24,
+        "status_counts": {
+          "200": 24
+        },
+        "competing_rebuild_responses": 0,
+        "error_rate": 0.0,
+        "p50_ms": 675.4,
+        "p95_ms": 782.7,
+        "p99_ms": 794.5
+      },
+      "mixed_rebuild_and_read": {
+        "requests": 16,
+        "status_counts": {
+          "200": 15,
+          "409": 1
+        },
+        "competing_rebuild_responses": 1,
+        "error_rate": 0.0,
+        "p50_ms": 699.8,
+        "p95_ms": 1412.1,
+        "p99_ms": 1422.9
+      },
+      "db_during_workload_sample": "13.25% 232.8MiB / 7.461GiB"
+    },
+    {
+      "nodes_per_project": 2450,
+      "edges_per_project": 9790,
+      "graph_reads": {
+        "requests": 60,
+        "status_counts": {
+          "200": 60
+        },
+        "competing_rebuild_responses": 0,
+        "error_rate": 0.0,
+        "p50_ms": 1295.8,
+        "p95_ms": 1591.5,
+        "p99_ms": 1601.7
+      },
+      "path_reads": {
+        "requests": 24,
+        "status_counts": {
+          "200": 24
+        },
+        "competing_rebuild_responses": 0,
+        "error_rate": 0.0,
+        "p50_ms": 1355.2,
+        "p95_ms": 1552.1,
+        "p99_ms": 1559.7
+      },
+      "mixed_rebuild_and_read": {
+        "requests": 16,
+        "status_counts": {
+          "200": 13,
+          "409": 3
+        },
+        "competing_rebuild_responses": 3,
+        "error_rate": 0.0,
+        "p50_ms": 1412.9,
+        "p95_ms": 3960.0,
+        "p99_ms": 3985.5
+      },
+      "db_during_workload_sample": "47.54% 294.2MiB / 7.461GiB"
+    }
+  ],
+  "backend_after": {
+    "CPU": 225.046875,
+    "WorkingSet64": 166322176,
+    "PeakWorkingSet64": 188612608
+  }
+}

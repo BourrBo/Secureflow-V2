@@ -1,0 +1,17 @@
+........................................................................ [ 15%]
+........................................................................ [ 31%]
+........................................................................ [ 47%]
+........................................................................ [ 63%]
+........................................................................ [ 78%]
+................................................s.........s............. [ 94%]
+........................                                                 [100%]
+============================== warnings summary ===============================
+..\..\.secureflow-v6-verification\venv\Lib\site-packages\fastapi\testclient.py:1
+  C:\secureflow-main\.secureflow-v6-verification\venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ===========================
+SKIPPED [1] ..\secureflow\P2-Context-and-Supply-Chain\Phase-6 (Supply Chain Intelligence)\test_phase6_signal_api.py:9: Start the isolated local Supabase integration test runner
+SKIPPED [1] ..\secureflow\P2-Context-and-Supply-Chain\Phase-6 (Supply Chain Intelligence)\test_seventh_advisory_pipeline.py:94: Start the isolated local Supabase integration test runner
+454 passed, 2 skipped, 1 warning in 11.42s

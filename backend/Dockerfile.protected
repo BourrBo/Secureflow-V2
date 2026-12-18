@@ -1,0 +1,119 @@
+# syntax=docker/dockerfile:1
+#
+# SecureFlow backend -- PROTECTED build for delivery to customers.
+#
+# Differences from ./Dockerfile (which stays your dev/SaaS image):
+#   * every Python package is compiled to a native .so with Nuitka; the final
+#     image contains NO .py source, no tests, no vendor scripts, no git history
+#   * license enforcement + your public key are compiled in (config/_build_flags.py),
+#     so the customer cannot switch it off or swap the key via env vars
+#   * no source bind-mounts, no private key
+#
+# Build (from backend/):   docker build -f Dockerfile.protected -t secureflow-backend:protected .
+# Needs:                   config/license_pubkey.b64   (python scripts/gen_license_keys.py)
+# First build is slow (10-25 min: it compiles everything). Later builds are cached
+# unless a source file changes.
+#
+# HONEST LIMIT: this makes copying/reading the code hard, not impossible. Someone
+# with root on the box and enough time can still reverse a native binary. Pair it
+# with the license file and a signed contract/NDA.
+
+# ───────────────────────── Stage 1: compile ─────────────────────────
+FROM python:3.12-slim AS builder
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    build-essential patchelf ccache libpq-dev \
+    && rm -rf /var/lib/apt/lists/*
+
+WORKDIR /src
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt nuitka
+
+COPY . .
+
+# Fail early, with a readable message, if the public key is missing.
+RUN test -s config/license_pubkey.b64 || (echo "ERROR: config/license_pubkey.b64 is missing. Run: python scripts/gen_license_keys.py" && false)
+
+# Compile enforcement ON + public key into the build.
+RUN printf 'ENFORCE = True\nPUBKEY = "%s"\n' "$(tr -d '\r\n' < config/license_pubkey.b64)" > config/_build_flags.py
+
+ARG PKGS="config integrations mappings models p2 parsers routes scanners secret_detection services utils"
+ARG NUITKA_JOBS=2
+
+RUN set -eux; \
+    mkdir -p /out; \
+    # Some packages here are implicit namespace packages (no __init__.py); Nuitka's
+    # --module needs a real package, so add empty ones to THIS throwaway copy only.
+    for d in $PKGS; do [ -f "$d/__init__.py" ] || touch "$d/__init__.py"; done; \
+    for d in $PKGS; do \
+      python -m nuitka --module "$d" --include-package="$d" \
+        --output-dir=/out --remove-output --no-pyi-file \
+        --assume-yes-for-downloads --jobs="$NUITKA_JOBS"; \
+    done; \
+    python -m nuitka --module main.py --output-dir=/out --remove-output --no-pyi-file \
+        --assume-yes-for-downloads --jobs="$NUITKA_JOBS"
+
+# Non-Python files the code reads at runtime (trivy.yaml, any data files).
+RUN set -eux; \
+    cp trivy.yaml /out/; \
+    for d in $PKGS; do \
+      ( cd "$d" && find . -type f ! -name '*.py' ! -name '*.pyc' ! -name '*.b64' \
+          ! -path '*/__pycache__/*' -exec install -D '{}' "/out/$d/{}" \; ); \
+    done; \
+    # Belt and braces: the image must not contain a single .py of ours.
+    test "$(find /out -name '*.py' | wc -l)" = "0"
+
+# ───────────────────────── Stage 2: runtime ─────────────────────────
+FROM python:3.12-slim
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    default-jre-headless git curl wget ca-certificates libpq-dev \
+    && rm -rf /var/lib/apt/lists/*
+
+# Trivy / ZAP: same pinned versions and rationale as ./Dockerfile -- read the
+# comments there before changing either version.
+RUN set -eu; \
+    version=v0.73.0; \
+    case "$(dpkg --print-architecture)" in \
+        amd64) platform=64bit; checksum=2edd39da482bb4e9831962487b68f68e3928ec3137794757f54d00383d79547b ;; \
+        arm64) platform=ARM64; checksum=13833d97e8a1a5367471c372a173180157f593bece570e20d5d925fef552f5dd ;; \
+        *) echo 'Unsupported Trivy architecture' >&2; exit 1 ;; \
+    esac; \
+    asset="trivy_${version#v}_Linux-${platform}.tar.gz"; \
+    curl -fsSL --proto '=https' "https://github.com/aquasecurity/trivy/releases/download/$version/$asset" -o /tmp/trivy.tar.gz; \
+    printf '%s  /tmp/trivy.tar.gz\n' "$checksum" | sha256sum -c -; \
+    tar -xzf /tmp/trivy.tar.gz -C /usr/local/bin trivy; \
+    rm /tmp/trivy.tar.gz
+
+RUN wget -q "https://github.com/zaproxy/zaproxy/releases/download/v2.17.0/ZAP_2.17.0_Linux.tar.gz" \
+    -O /tmp/zap.tar.gz \
+    && mkdir -p /opt/zap \
+    && tar -xzf /tmp/zap.tar.gz -C /opt/zap --strip-components=1 \
+    && rm /tmp/zap.tar.gz \
+    && chmod +x /opt/zap/zap.sh \
+    && ln -s /opt/zap/zap.sh /usr/local/bin/zap.sh
+
+WORKDIR /app
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+COPY --from=builder /out/ /app/
+
+RUN useradd --create-home --shell /bin/bash appuser \
+    && mkdir -p /home/appuser/.ZAP /home/appuser/.m2 /app/tmp_scans \
+    && chown -R appuser:appuser /home/appuser /app
+USER appuser
+ENV HOME=/home/appuser
+
+ENV TRIVY_CACHE_DIR=/home/appuser/.cache/trivy
+RUN trivy image --cache-dir "$TRIVY_CACHE_DIR" --download-db-only || true
+
+ENV ZAP_AUTOSTART=true \
+    ZAP_HOST=127.0.0.1 \
+    ZAP_PORT=8080 \
+    PYTHONUNBUFFERED=1 \
+    PYTHONDONTWRITEBYTECODE=1 \
+    APP_ENV=production
+
+EXPOSE 8000
+CMD ["sh", "-c", "exec uvicorn main:app --host 0.0.0.0 --port ${PORT:-8000}"]

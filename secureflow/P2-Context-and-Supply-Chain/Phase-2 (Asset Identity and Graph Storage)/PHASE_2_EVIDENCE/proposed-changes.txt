@@ -1,0 +1,6 @@
+Proposed changes before working-tree edits
+- Phase 2 recovery: guarded graph-only SQL restore for an empty isolated clone and a disposable migration/restore/rebuild rehearsal.
+- Phase 2 tests: canonical identity matrices, deterministic reconciliation and limits, local storage/authorization and concurrency cases.
+- Phase 2 area: 17 required reports, safe-forward runbook, selected verification receipts.
+- Phase 0 master register: append Phase 2 dispositions. P2 progress and integration manifest: append requirement traceability.
+- No shared migration ordering, applied migration text, native evidence schema, runtime flags, or Phase 1 pending route patch changes.

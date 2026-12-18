@@ -1,0 +1,10 @@
+# Graph limits and concurrency
+
+| Limit or control         | Source behavior                                                                                                                                                                           |
+| ------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Node / edge admission    | 2,500 nodes and 10,000 edges. Projection tracks visited component and dependency work and trips on excess. Stored reads use one extra row to detect over-limit snapshots.                 |
+| Traversal and pagination | Depth six. Request result limits are checked on route entry and results use stable sorted identities.                                                                                     |
+| Rebuild and SQL budgets  | Per-project lock attempt occurs before document lookup or projection. Eight-second rebuild budget, 500-row insert batches, four-second read statement timeout, three-second lock timeout. |
+| Concurrent transactions  | Competing same-project rebuild is refused. Node/edge replacement and snapshot changes are atomic, and one read cannot mix graph generations.                                              |
+
+The bounded live probe used 64- and 256-node chains, four sequential rebuild and read samples per size. An independent transaction held each per-project lock while a second connection attempted a rebuild. Each expected lock conflict returned the project's `RebuildInProgress` outcome with the stored graph unchanged. Actual rebuild/read/conflict times and unexpected failure counts are in the [rehearsal log](PHASE_2_EVIDENCE/graph-recovery.log). The combined suite also exercised existing HTTP response, depth and admission behavior. These sparse local samples establish bounded behavior. Phase 7 owns representative capacity and production performance acceptance.

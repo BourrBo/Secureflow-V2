@@ -1,0 +1,26 @@
+backend/p2/__init__.py
+backend/p2/phase01/capture.py
+backend/p2/phase01/routes.py
+backend/p2/phase02/graph.py
+backend/p2/phase02/store.py
+backend/p2/phase03/context.py
+backend/p2/phase03/legacy_context.py
+backend/p2/phase04/assessment.py
+backend/p2/phase05/compare_corpus.py
+backend/p2/phase05/depsentry.py
+backend/p2/phase05/maven_version.py
+backend/p2/phase05/native_versions.py
+backend/p2/phase05/osv_ranges.py
+backend/p2/phase05/routes.py
+backend/p2/phase06/sources.py
+secureflow/P2-Context-and-Supply-Chain/Phase-1 (Supply Chain Evidence Foundation)/test_local_trivy.py
+secureflow/P2-Context-and-Supply-Chain/Phase-4 (Reachability Adapters)/test_finding_context.py
+secureflow/P2-Context-and-Supply-Chain/Phase-5 (Depsentry SCA Engine)/test_maven_reference.py
+secureflow/P2-Context-and-Supply-Chain/Phase-5 (Depsentry SCA Engine)/test_native_reference.py
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/test_supply_chain_signals.py
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/test_audit_remediation.py
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/test_local_handoff.py
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/test_migrated_closure.py
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/test_target_risk.py
+secureflow/P2-Context-and-Supply-Chain/Phase-7 (Hardening and Handoff)/test_v2_evidence_boundaries.py
+secureflow/P2-Context-and-Supply-Chain/conftest.py

@@ -1,0 +1,121 @@
+...................................................F.s......s........... [  9%]
+....................F........................................F.......... [ 18%]
+................................F....................................... [ 27%]
+........................................................................ [ 37%]
+........................................................................ [ 46%]
+........................................................................ [ 55%]
+........................................................................ [ 65%]
+........................................................................ [ 74%]
+........................................................................ [ 83%]
+........................................................................ [ 93%]
+....................................................                     [100%]
+================================== FAILURES ===================================
+_____________ TestIsolationLimits.test_child_gets_the_scaled_cap ______________
+
+self = <tests.test_binary_limits.TestIsolationLimits object at 0x00000245AB1B69E0>
+tmp_path = WindowsPath('C:/secureflow-main/.secureflow-v8-verification/combined-tmp/test_child_gets_the_scaled_cap0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x00000245AE4B67B0>
+
+    def test_child_gets_the_scaled_cap(self, tmp_path, monkeypatch):
+        import scanners.binary_isolated as iso
+    
+        monkeypatch.setattr(iso, "_MEMORY_LIMIT_MB", 100)
+        monkeypatch.setattr(iso, "_MEMORY_OVERHEAD_MB", 50)
+        f = tmp_path / "a.apk"
+        with open(f, "wb") as fh:
+            fh.truncate(400 * MB)
+        seen = {}
+    
+        def fake_run(cmd, **kw):
+            seen["limit"] = kw["preexec_fn"].args[0]
+            raise iso.subprocess.TimeoutExpired(cmd, 1)
+    
+        monkeypatch.setattr(iso.subprocess, "run", fake_run)
+        with pytest.raises(iso.BinaryScanError, match="BINARY_SCAN_TIMEOUT_SECONDS"):
+>           iso.run_isolated("apk", str(f))
+
+tests\test_binary_limits.py:180: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+scanners\binary_isolated.py:91: in run_isolated
+    proc = subprocess.run(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+cmd = ['C:\\secureflow-main\\.secureflow-v6-verification\\venv\\Scripts\\python.exe', '-c', "import importlib, sys; sys.exit...d-tmp\\test_child_gets_the_scaled_cap0\\a.apk', '<local-user>\\AppData\\Local\\Temp\\sf_bin_7pdwbtq3\\result.json']
+kw = {'cwd': 'C:\\secureflow-main\\SecureFlow-V2-Integrated\\backend', 'capture_output': True, 'timeout': 900}
+
+    def fake_run(cmd, **kw):
+>       seen["limit"] = kw["preexec_fn"].args[0]
+                        ^^^^^^^^^^^^^^^^
+E       KeyError: 'preexec_fn'
+
+tests\test_binary_limits.py:175: KeyError
+____ TestUploadIntake.test_valid_apk_and_exe_saved_with_server_chosen_name ____
+
+self = <tests.test_binary_scanners.TestUploadIntake object at 0x00000245AB2C8E10>
+
+    def test_valid_apk_and_exe_saved_with_server_chosen_name(self):
+        from services.binary_upload_service import cleanup_binary_upload, save_binary_upload
+        p, d = save_binary_upload(_Up("../../evil name.apk", b"PK\x03\x04rest"), "apk")
+        try:
+            assert os.path.basename(p) == "sample.apk" and os.path.isfile(p)
+>           assert not os.access(p, os.X_OK)
+E           AssertionError: assert not True
+E            +  where True = <built-in function access>('C:\\secureflow-main\\SecureFlow-V2-Integrated\\backend\\tmp_scans\\apk_kr47rzpy\\sample.apk', 1)
+E            +    where <built-in function access> = os.access
+E            +    and   1 = os.X_OK
+
+tests\test_binary_scanners.py:294: AssertionError
+_________________ test_symlink_escaping_scan_root_is_refused __________________
+
+tmp_path = WindowsPath('C:/secureflow-main/.secureflow-v8-verification/combined-tmp/test_symlink_escaping_scan_roo0')
+
+    def test_symlink_escaping_scan_root_is_refused(tmp_path):
+        base = _repo(tmp_path)
+        outside = tmp_path.parent / "outside2.txt"
+        outside.write_text("TOP SECRET", encoding="utf-8")
+>       os.symlink(outside, os.path.join(base, "link.txt"))
+E       OSError: [WinError 1314] A required privilege is not held by the client: 'C:\\secureflow-main\\.secureflow-v8-verification\\combined-tmp\\outside2.txt' -> 'C:\\secureflow-main\\.secureflow-v8-verification\\combined-tmp\\test_symlink_escaping_scan_roo0\\link.txt'
+
+tests\test_code_context.py:46: OSError
+_____________ test_expired_license_is_rejected_with_clear_message _____________
+
+    def test_expired_license_is_rejected_with_clear_message():
+        key, _ = _keypair()
+        st = verify_license_document(_sign(key, days=-1), key.public_key())
+>       assert not st.valid and "expired" in st.error.lower() and not st.allows("sast")
+E       AssertionError: assert (not True)
+E        +  where True = LicenseState(mode='enforce', valid=True, modules=frozenset({'sast'}), customer='Acme', license_id='t-1', expires_at='2026-12-12', error=None).valid
+
+tests\test_license.py:70: AssertionError
+============================== warnings summary ===============================
+..\..\.secureflow-v6-verification\venv\Lib\site-packages\fastapi\testclient.py:1
+  C:\secureflow-main\.secureflow-v6-verification\venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+Phase-0 (Ground Truth and Safety Net)/test_local_supabase.py::test_local_supabase_existing_projects_and_scan_lifecycle
+  C:\secureflow-main\SecureFlow-V2-Integrated\backend\integrations\app.py:145: DeprecationWarning: 
+          on_event is deprecated, use lifespan event handlers instead.
+  
+          Read more about it in the
+          [FastAPI docs for Lifespan Events](https://fastapi.tiangolo.com/advanced/events/).
+          
+    @app.on_event("startup")
+
+Phase-0 (Ground Truth and Safety Net)/test_local_supabase.py::test_local_supabase_existing_projects_and_scan_lifecycle
+  C:\secureflow-main\.secureflow-v6-verification\venv\Lib\site-packages\fastapi\applications.py:4681: DeprecationWarning: 
+          on_event is deprecated, use lifespan event handlers instead.
+  
+          Read more about it in the
+          [FastAPI docs for Lifespan Events](https://fastapi.tiangolo.com/advanced/events/).
+          
+    return self.router.on_event(event_type)  # ty: ignore[deprecated]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ===========================
+SKIPPED [1] tests\test_binary_limits.py:204: RLIMIT_AS is POSIX only
+SKIPPED [1] tests\test_binary_limits.py:333: set SF_LARGE_TESTS=1 (writes ~1.5 GB)
+FAILED tests/test_binary_limits.py::TestIsolationLimits::test_child_gets_the_scaled_cap
+FAILED tests/test_binary_scanners.py::TestUploadIntake::test_valid_apk_and_exe_saved_with_server_chosen_name
+FAILED tests/test_code_context.py::test_symlink_escaping_scan_root_is_refused
+FAILED tests/test_license.py::test_expired_license_is_rejected_with_clear_message
+4 failed, 766 passed, 2 skipped, 3 warnings in 256.72s (0:04:16)

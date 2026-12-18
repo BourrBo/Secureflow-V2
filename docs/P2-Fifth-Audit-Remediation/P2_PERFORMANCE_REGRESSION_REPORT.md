@@ -1,0 +1,8 @@
+# Bounded graph performance
+
+The fifth audit’s largest local HTTP profile used 2,500 nodes and 7,471 edges. It recorded first-page p95 721.78 ms, path p95 490.12 ms, 226 requests, three expected lock conflicts, one expected over-cap refusal and zero unexpected status outcomes. v5 used the same independent topology profile and authenticated loopback-backed harness with separate disposable PostgreSQL. Fresh v5 first-page p95 was 538.91 ms and path p95 was 570.10 ms at the cap. Path median changed from 451.00 to 458.67 ms. The run reproduced 226 requests, three expected conflicts, one expected over-cap refusal and zero unexpected outcomes. The path p95 increase is visible in 12 samples; it cannot establish a traversal regression on that sample alone. The direct reviewed-path measurements below show a 0.07 ms change in traversal p95 and unchanged measured CPU time.
+
+A separate in-process fixture with 2,500 nodes, 7,471 edges and 64 reviewed alternate branches validates the corrected path behavior directly. Phase 7 returned 192 paths with zero alternate validations. v5 returned the same 192 target paths and 64 exact alternate validations. Over 36 measurements per copy, p95 was 6.23 ms before and 6.30 ms after; one traced call used 909,576 and 613,166 bytes, respectively. These traced allocations cover traversal, and are distinct from whole-process or database memory. Warmup, exact depth six, output cap 500 and unchanged graph input were held constant.
+
+[HTTP samples](evidence/performance.csv) · [Before reviewed graph](evidence/reviewed-base.json) · [After reviewed graph](evidence/reviewed-post.json)
+

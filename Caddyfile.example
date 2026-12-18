@@ -1,0 +1,46 @@
+# Template only. Copy this file to ./Caddyfile, then replace the example
+# domain with your real API domain before starting the production deployment.
+#
+# A hostname site address enables Caddy automatic HTTPS (certificate
+# issuance/renewal and HTTP-to-HTTPS redirects). Point the domain at this
+# host and allow inbound ports 80 and 443. Caddy's default TLS policy is
+# retained; do not add a TLS verification bypass.
+
+api.secureflow.company.com {
+	# APK/EXE uploads go through here. Keep this above MAX_UPLOAD_APK_MB (default 1536 MiB
+	# = 1,610,612,736 bytes); Caddy rejects bigger bodies with 413 right away instead of after
+	# the whole upload arrived. Plain bytes on purpose (MB vs MiB is ambiguous).
+	request_body {
+		max_size 1700000000
+	}
+
+	reverse_proxy backend:8000
+
+	encode gzip
+
+	# Matches the security-header intent already in backend/main.py -
+	# HSTS specifically only makes sense set here (or at Cloudflare), since
+	# it's a browser-facing transport guarantee for the whole domain.
+	header {
+		Strict-Transport-Security "max-age=63072000; includeSubDomains"
+	}
+
+	log {
+		# OAuth callback codes/state and other query values are not needed
+		# in access logs. Caddy also redacts credential-bearing headers.
+		format filter {
+			wrap json
+			fields {
+				request>uri delete
+				request>headers>Authorization delete
+				request>headers>Cookie delete
+				request>headers>X-Api-Key delete
+			}
+		}
+		output file /data/access.log {
+			roll_size 10MiB
+			roll_keep 5
+			roll_keep_for 720h
+		}
+	}
+}

@@ -1,0 +1,160 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.7, pytest-9.1.1, pluggy-1.7.0
+rootdir: C:\secureflow-main\SecureFlow-V2-Integrated\backend
+configfile: pyproject.toml
+plugins: anyio-4.16.0, platformdirs-4.14.9
+collected 371 items
+
+tests\test_attack_strength.py .........                                  [  2%]
+tests\test_auto_false_positive.py ...............................        [ 10%]
+tests\test_binary_limits.py ...........F.s......s                        [ 16%]
+tests\test_binary_scanners.py ...............................F.......... [ 27%]
+......                                                                   [ 29%]
+tests\test_binary_v2_integration.py ...........                          [ 32%]
+tests\test_bitbucket_integration.py .........                            [ 34%]
+tests\test_code_context.py ....F.......                                  [ 38%]
+tests\test_dependency_locator.py ...........                             [ 40%]
+tests\test_false_positive_and_gate.py ........                           [ 43%]
+tests\test_iso27001.py ...........                                       [ 46%]
+tests\test_license.py .............                                      [ 49%]
+tests\test_parsers_snippets.py .......                                   [ 51%]
+tests\test_report_pdf.py ...........                                     [ 54%]
+tests\test_sbom_service.py ....                                          [ 55%]
+tests\test_scan_filters.py .......                                       [ 57%]
+tests\test_semgrep_parser.py .....                                       [ 58%]
+tests\test_severity.py ........                                          [ 60%]
+tests\test_zap_utils.py ...                                              [ 61%]
+Phase-0 (Ground Truth and Safety Net)\test_characterization.py ......... [ 64%]
+.                                                                        [ 64%]
+Phase-0 (Ground Truth and Safety Net)\test_contracts.py ..........       [ 67%]
+Phase-0 (Ground Truth and Safety Net)\test_local_supabase.py .           [ 67%]
+Phase-1 (Supply Chain Evidence Foundation)\test_finding_links.py .       [ 67%]
+Phase-1 (Supply Chain Evidence Foundation)\test_local_trivy.py .         [ 67%]
+Phase-1 (Supply Chain Evidence Foundation)\test_local_zip_sbom.py .      [ 68%]
+Phase-1 (Supply Chain Evidence Foundation)\test_openvex_import.py ..     [ 68%]
+Phase-1 (Supply Chain Evidence Foundation)\test_supply_chain_evidence.py . [ 69%]
+........                                                                 [ 71%]
+Phase-2 (Asset Identity and Graph Storage)\test_graph_storage.py ...     [ 71%]
+Phase-2 (Asset Identity and Graph Storage)\test_repository_projection.py . [ 72%]
+.                                                                        [ 72%]
+Phase-3 (Attack Paths API and Graph UI)\test_dependency_paths.py ...     [ 73%]
+Phase-3 (Attack Paths API and Graph UI)\test_verified_path_receipts.py . [ 73%]
+                                                                         [ 73%]
+Phase-4 (Reachability Adapters)\test_finding_context.py ................ [ 77%]
+.                                                                        [ 78%]
+Phase-4 (Reachability Adapters)\test_reachability.py ................... [ 83%]
+........                                                                 [ 85%]
+Phase-4 (Reachability Adapters)\test_receipts.py ...............         [ 89%]
+Phase-5 (Depsentry SCA Engine)\test_depsentry.py ..                      [ 90%]
+Phase-5 (Depsentry SCA Engine)\test_native_reference.py .                [ 90%]
+Phase-5 (Depsentry SCA Engine)\test_osv_ranges.py ....                   [ 91%]
+Phase-6 (Supply Chain Intelligence)\test_supply_chain_signals.py ....... [ 93%]
+..                                                                       [ 93%]
+Phase-7 (Hardening and Handoff)\test_audit_remediation.py .............. [ 97%]
+..                                                                       [ 98%]
+Phase-7 (Hardening and Handoff)\test_local_handoff.py .                  [ 98%]
+Phase-7 (Hardening and Handoff)\test_migrated_closure.py .               [ 98%]
+Phase-7 (Hardening and Handoff)\test_route_acceptance.py .               [ 98%]
+Phase-7 (Hardening and Handoff)\test_target_risk.py .                    [ 99%]
+Phase-7 (Hardening and Handoff)\test_v2_evidence_boundaries.py ...       [100%]
+
+================================== FAILURES ===================================
+_____________ TestIsolationLimits.test_child_gets_the_scaled_cap ______________
+
+self = <tests.test_binary_limits.TestIsolationLimits object at 0x0000022C5B7656E0>
+tmp_path = WindowsPath('C:/Users/sujal/AppData/Local/Temp/pytest-of-sujal/pytest-347/test_child_gets_the_scaled_cap0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x0000022C5E639EF0>
+
+    def test_child_gets_the_scaled_cap(self, tmp_path, monkeypatch):
+        import scanners.binary_isolated as iso
+    
+        monkeypatch.setattr(iso, "_MEMORY_LIMIT_MB", 100)
+        monkeypatch.setattr(iso, "_MEMORY_OVERHEAD_MB", 50)
+        f = tmp_path / "a.apk"
+        with open(f, "wb") as fh:
+            fh.truncate(400 * MB)
+        seen = {}
+    
+        def fake_run(cmd, **kw):
+            seen["limit"] = kw["preexec_fn"].args[0]
+            raise iso.subprocess.TimeoutExpired(cmd, 1)
+    
+        monkeypatch.setattr(iso.subprocess, "run", fake_run)
+        with pytest.raises(iso.BinaryScanError, match="BINARY_SCAN_TIMEOUT_SECONDS"):
+>           iso.run_isolated("apk", str(f))
+
+tests\test_binary_limits.py:180: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+scanners\binary_isolated.py:91: in run_isolated
+    proc = subprocess.run(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+cmd = ['C:\\Users\\sujal\\AppData\\Local\\Temp\\SecureFlow-V2-P2-Second-Independent-Audit-20261203-28bba9f9\\venv\\Scripts\\...t-347\\test_child_gets_the_scaled_cap0\\a.apk', 'C:\\Users\\sujal\\AppData\\Local\\Temp\\sf_bin_jlax6083\\result.json']
+kw = {'cwd': 'C:\\secureflow-main\\SecureFlow-V2-Integrated\\backend', 'capture_output': True, 'timeout': 900}
+
+    def fake_run(cmd, **kw):
+>       seen["limit"] = kw["preexec_fn"].args[0]
+                        ^^^^^^^^^^^^^^^^
+E       KeyError: 'preexec_fn'
+
+tests\test_binary_limits.py:175: KeyError
+____ TestUploadIntake.test_valid_apk_and_exe_saved_with_server_chosen_name ____
+
+self = <tests.test_binary_scanners.TestUploadIntake object at 0x0000022C5B7A9950>
+
+    def test_valid_apk_and_exe_saved_with_server_chosen_name(self):
+        from services.binary_upload_service import cleanup_binary_upload, save_binary_upload
+        p, d = save_binary_upload(_Up("../../evil name.apk", b"PK\x03\x04rest"), "apk")
+        try:
+            assert os.path.basename(p) == "sample.apk" and os.path.isfile(p)
+>           assert not os.access(p, os.X_OK)
+E           AssertionError: assert not True
+E            +  where True = <built-in function access>('C:\\secureflow-main\\SecureFlow-V2-Integrated\\backend\\tmp_scans\\apk_vwhrhvvo\\sample.apk', 1)
+E            +    where <built-in function access> = os.access
+E            +    and   1 = os.X_OK
+
+tests\test_binary_scanners.py:294: AssertionError
+_________________ test_symlink_escaping_scan_root_is_refused __________________
+
+tmp_path = WindowsPath('C:/Users/sujal/AppData/Local/Temp/pytest-of-sujal/pytest-347/test_symlink_escaping_scan_roo0')
+
+    def test_symlink_escaping_scan_root_is_refused(tmp_path):
+        base = _repo(tmp_path)
+        outside = tmp_path.parent / "outside2.txt"
+        outside.write_text("TOP SECRET", encoding="utf-8")
+>       os.symlink(outside, os.path.join(base, "link.txt"))
+E       OSError: [WinError 1314] A required privilege is not held by the client: 'C:\\Users\\sujal\\AppData\\Local\\Temp\\pytest-of-sujal\\pytest-347\\outside2.txt' -> 'C:\\Users\\sujal\\AppData\\Local\\Temp\\pytest-of-sujal\\pytest-347\\test_symlink_escaping_scan_roo0\\link.txt'
+
+tests\test_code_context.py:46: OSError
+============================== warnings summary ===============================
+..\..\..\Users\sujal\AppData\Local\Temp\SecureFlow-V2-P2-Second-Independent-Audit-20261203-28bba9f9\venv\Lib\site-packages\fastapi\testclient.py:1
+  C:\Users\sujal\AppData\Local\Temp\SecureFlow-V2-P2-Second-Independent-Audit-20261203-28bba9f9\venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+Phase-0 (Ground Truth and Safety Net)/test_local_supabase.py::test_local_supabase_existing_projects_and_scan_lifecycle
+  C:\secureflow-main\SecureFlow-V2-Integrated\backend\integrations\app.py:145: DeprecationWarning: 
+          on_event is deprecated, use lifespan event handlers instead.
+  
+          Read more about it in the
+          [FastAPI docs for Lifespan Events](https://fastapi.tiangolo.com/advanced/events/).
+          
+    @app.on_event("startup")
+
+Phase-0 (Ground Truth and Safety Net)/test_local_supabase.py::test_local_supabase_existing_projects_and_scan_lifecycle
+  C:\Users\sujal\AppData\Local\Temp\SecureFlow-V2-P2-Second-Independent-Audit-20261203-28bba9f9\venv\Lib\site-packages\fastapi\applications.py:4681: DeprecationWarning: 
+          on_event is deprecated, use lifespan event handlers instead.
+  
+          Read more about it in the
+          [FastAPI docs for Lifespan Events](https://fastapi.tiangolo.com/advanced/events/).
+          
+    return self.router.on_event(event_type)  # ty: ignore[deprecated]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+- generated xml file: C:\Users\sujal\AppData\Local\Temp\SecureFlow-P2-native-v3\full.junit.xml -
+=========================== short test summary info ===========================
+SKIPPED [1] tests\test_binary_limits.py:204: RLIMIT_AS is POSIX only
+SKIPPED [1] tests\test_binary_limits.py:333: set SF_LARGE_TESTS=1 (writes ~1.5 GB)
+FAILED tests/test_binary_limits.py::TestIsolationLimits::test_child_gets_the_scaled_cap
+FAILED tests/test_binary_scanners.py::TestUploadIntake::test_valid_apk_and_exe_saved_with_server_chosen_name
+FAILED tests/test_code_context.py::test_symlink_escaping_scan_root_is_refused
+====== 3 failed, 366 passed, 2 skipped, 3 warnings in 134.44s (0:02:14) =======

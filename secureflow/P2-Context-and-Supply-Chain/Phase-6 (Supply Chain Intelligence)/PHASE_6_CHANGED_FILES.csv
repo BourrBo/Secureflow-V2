@@ -1,0 +1,84 @@
+path,change,phase_5_sha256,phase_6_sha256
+backend/p2/phase06/producers.py,added,,c871029aee4cf174f8bcc419befddcfed8bee7e6d0d3feaf996ee003e897dc15
+backend/p2/phase06/routes.py,modified,e133889205a955b884b0777fab906e840a5c4e84866847ca3667e7ce1d34cc03,4f27af7b719cae0bb9ca0040a2798da4fb7a9b52fa94fbf637f19508a863a5be
+backend/p2/phase06/signals.py,modified,750ec91e14b0a1f2b2a6f84585a4124976a1a4e6a7ca2784e3bd6623d099ead3,86bbac46c8d51900e78c5ad254fa8ac5d3574476f80f2561721bb8d58db4aa0b
+backend/p2/phase06/sources.py,modified,7a58c533916c5846c75c1d214904de58f25bd45bb274c7af42245be1ea29e5ba,9ce1aebb3ab7a9713eebdb4c1363bd6345f016f37d49f83360f6018f59fe341d
+secureflow/P2-Context-and-Supply-Chain/P2_INTEGRATION_MANIFEST.md,modified,578dfe72d02bbc8a6e7801527124d5ca28acb2e864ba292a82228a6bd472def1,3b21ad917a9609497b7870d4e53ae9f14730d6dc53b0483f9c5836ba26086421
+secureflow/P2-Context-and-Supply-Chain/P2_PROGRESS.md,modified,3e34934300ae94823e4c69cb84ecd9bdfa799e4b10ca82f89de75b7850993328,3e784f5804255217abb13ed48c21c2ba02c077235a8968d065afb0d358dc6f61
+secureflow/P2-Context-and-Supply-Chain/Phase-0 (Ground Truth and Safety Net)/PHASE_0_MASTER_FINDINGS_REGISTER.csv,modified,081d4162f103ea9237eecfdbda8fb4c724eea9d6bc6d60abb48477816ff89f49,5595153ee9b6640d5d93cbed91d04d450a283573e4501bfc07aef9d13f2bca9a
+secureflow/P2-Context-and-Supply-Chain/Phase-3 (Attack Paths API and Graph UI)/ContextGraph.tsx,modified,ae776c4bb5b77315a214a0082b4840cfa2d07353f80299f85e41a31459ca0190,93758805f9370e76fb2db98c236a67fe545dd8cba5f1b96eac24c238a47da796
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_ABANDONED_PACKAGE_PRODUCER.md,added,,3ccbbe7583ec96e1147b01bc7e13985e73360dbcbb0b569ca2246adab839e12b
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_ACCEPTANCE_REPORT.md,added,,717bad16256965c756376e82a6c4bf98eac4abda9638558c4262c7321bd69623
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_ACCURACY_AND_COVERAGE_REPORT.md,added,,a2038810c18a90131f6ec78391921f7d2e67d1f0ae642c8483c043a14a412a37
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_API_AND_UI_VERIFICATION.md,added,,e260eff1eeefa811934c19ef60f4933a354baa6beedfe29a3f62fce9114394be
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_BASELINE_AUDIT.md,added,,81cf7e363523cb0a2f0ad87264fcf3033d3b81e33b984970126c733ea18266ea
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_CHANGED_FILES.csv,added,,self-reference excluded
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_EVIDENCE/archives-after.csv,added,,25c48c2c5435c14d50f8ac4f9fc45e246b123ecfd15a70f49490e365a0e9da13
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_EVIDENCE/archives-before.csv,added,,25c48c2c5435c14d50f8ac4f9fc45e246b123ecfd15a70f49490e365a0e9da13
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_EVIDENCE/base-reproduction.log,added,,885b4cbb62cec94a5c63b25c1d3de9cdc64910e65e719e2ac6d72e906de6b886
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_EVIDENCE/baseline-inventory.json,added,,f1875833617a4a8b30391a3ba18562d4cff9d16a128bd8507417ea76873b34cb
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_EVIDENCE/before-combined.log,added,,b3928d538aadc6f83a872fbd40b888bf6387f6af6a8f991bcda0a0e75ff7a1a6
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_EVIDENCE/browser-disabled.log,added,,1ef1a6e69153eafd8855e739552889ed799b7ec9614d559c11da1ab0fdde65fb
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_EVIDENCE/browser-disabled.png,added,,61996656b5a5974aeafc029946b36fe4b310c882bd4dc9d54a7b798427ae3bed
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_EVIDENCE/browser-enabled-signals.png,added,,6b9a158d565a4e279c5b5761dfb36d8adcd66a0ec4fee81a0cc827113c55f6cf
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_EVIDENCE/browser-enabled.log,added,,efe848f2000baffe2bbaed525e22a5ede48e9f675ec8f2ff64375a091a4af47e
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_EVIDENCE/browser-enabled.png,added,,fb63757a1a6650d47f4695185d6122551be5a36d2eec79befaa21754c601dfa4
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_EVIDENCE/browser-exits.log,added,,60042f82e2ce41008fcd96677d8d74a506646097c702bb02582bb4a2dbed2996
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_EVIDENCE/combined.log,added,,024af9c148f1abf30c7dccb03659095e48cc8255b65fbc648ed0668bcb587d63
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_EVIDENCE/corpus-summary.json,added,,5b5f7d88c1482bf7dae6c7a0d90ede3687fea5bc024de827879d2f712014d2d2
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_EVIDENCE/disposable-stack-identity.log,added,,14e8438592f4066ca8aa0c07b06aaf5cac9903e219ab91e024f8051ec0be2363
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_EVIDENCE/eslint-scoped.log,added,,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_EVIDENCE/focused.exit,added,,13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_EVIDENCE/focused.log,added,,c74a153685736e53745d3a2b40108cb56ef246cc2a59b734241ce06a291f7f95
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_EVIDENCE/frontend-build-default.log,added,,83014832010294409ab797b54a2a4ed8472c14c3fff942cbcab3c0f80ef47e5b
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_EVIDENCE/frontend-build-enabled.log,added,,38f8fce2c1d44b7c44996cad08710d9a31860c11da8ce7fb63bb61bb3a5b8b38
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_EVIDENCE/frontend-builds.exit,added,,42e582fc33ede083e047b7256e1454092697074d94c72a3bb14cf1ae09fe2283
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_EVIDENCE/frontend-lint.log,added,,b62a6b1a2100a1e364f50e4240e5ac703418fc0bc4da44ca74d8883c49d76a03
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_EVIDENCE/frontend-types.log,added,,e5046545a3a9fcc0cf6950c9402c78a2b227f07a6a658d2a0c1fbc5f4a194da0
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_EVIDENCE/maven-differential.exit,added,,13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_EVIDENCE/maven-differential.log,added,,28b511686d3664d7258d560b718c1c2c1b8ce7276fd47dbc7b377f52ecdfc007
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_EVIDENCE/migrations-forward.log,added,,5a24b92bdc61a78d057386bbc05832318a195816a9f0afcd8c350623ecfbdb4a
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_EVIDENCE/phase2-recovery-replay.exit,added,,13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_EVIDENCE/phase2-recovery-replay.log,added,,405a8b18cf30ace6b4162ae91ad27f647789398db93efacd747b3908e561c2cb
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_EVIDENCE/phase5-corpus-hashes.log,added,,b3c13a62675271d6db2c0ea0b9ec26b5e6b30d65c56c7d4f3da323896b146e6b
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_EVIDENCE/post-reproduction.log,added,,11f4f6291d0f56b51c8602395a75329b95dcb8a849c874c03f5bf6f01e1e4483
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_EVIDENCE/prettier-docs.log,added,,f20510a9da4717c51c4cffee6d0dd88d6c9a723d0a83711d01216f5b48961283
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_EVIDENCE/prettier-ui.log,added,,f20510a9da4717c51c4cffee6d0dd88d6c9a723d0a83711d01216f5b48961283
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_EVIDENCE/proposed-changes.txt,added,,1e1dafd9afe9e274fc07d7913d6a53c1945fc02fbd0e3ecace30e5e2bd8c6994
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_EVIDENCE/quality.exit,added,,b486864c26342fd44806f6448cffd01be317021e38181eda44b5c0bda2d69e23
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_EVIDENCE/reconciliation.json,added,,a29cba6541df7d4fb3d61fe5058b718af4e0bd1f2b24fe12753e1654f86b5a26
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_EVIDENCE/recovery-fixture-stopped.log,added,,dcd835804d4ed3263a5155ee1bdf98455a72deb2db5b74d82148dd294a461b5d
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_EVIDENCE/ruff-format.log,added,,3fa62c94b1301255f0c64c429c668a4fabc4cb9d3848edb2790b607266d16092
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_EVIDENCE/ruff.log,added,,a4443afdcfb6d7363adb285762515ccf7cf50473b1a05c20c1a50f6bed4d26b0
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_EVIDENCE/services-after.log,added,,149725a667b026b1fd875d43ecd103bea37258e393e29a81324ab42dca89e6dd
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_EVIDENCE/services-before.log,added,,1d10913699b932fb5e40948ab67055f6cb9e97a5d4dd6fa6909a5b44f922b32c
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_EVIDENCE/t01.exit,added,,13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_EVIDENCE/t01.log,added,,a4af6875f1010e53d9c54f93738e5fd1e3187cb3f8ab292bb93081726aa9eb41
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_EVIDENCE/ui-quality.exit,added,,c82446f6f3d95ce3a00549595c8ef611d432b85780f0aa033274ea36cab3c6f8
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_EVIDENCE_CLASSIFICATION_RULES.md,added,,c438690b12978e3aa17bf56bf2a22dedeeba290f9632a9d277e14afcde0619b7
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_EXTERNAL_BLOCKERS.md,added,,57226fa165ca43766e79bc36cbbe3f7651ef57dcb353c3aa40cfec73b7380b2d
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_FEED_INTEGRITY_AND_SECURITY.md,added,,12e106bbc09cbffd9f34c79a96b9669fb3067f69aa4e5358c9aea309749f019a
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_FINDINGS_RESOLUTION_MATRIX.md,added,,10df0ee96dc46cbd5afedfbc3585ffbcb236c8ff2e83b4dbcc6e5a142ee3bb38
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_LICENCE_POLICY_VERIFICATION.md,added,,01121e90ddade81ec1e9239b6b812517894f313644a03f44017a8e0233b6a7fe
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_MALICIOUS_PACKAGE_VERIFICATION.md,added,,f5de9f6a4606e4d1c3c8796ff43cf58117753ecf95ed25560e99edfe4f38c849
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_OFFLINE_OPERATION_EVIDENCE.md,added,,384cb97a8f26893f9e496bca82da90c24e94b78203a3089816c1ad49d5e919d0
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_OWNERSHIP_AND_AUTHORIZATION.md,added,,3cae99eaebfa0a2c3c25ab74e2a55a2e0b17cac2b7e2cc0e51f4b4840f05a176
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_REGRESSION_RESULTS.md,added,,bce0b8be610ac4e8085a3b09afb2a8dac48883c8a81fde5eb2e277d27cedd637
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_ROLLBACK_GUIDE.md,added,,ae3d4df1374767d17342a152c1e88efa6f964d7c33dad4f89b13d383badb3c5b
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_SECURITY_REGRESSION_REPORT.md,added,,b19da25f1f01f41f1d9aa582ffba2d125528b1a4afac3dcb33bcdabc605df57b
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_SIGNAL_ARCHITECTURE.md,added,,0347bd3d8cefc42f4f3605ae7026a34178c27113212fec6fc3af993711ff6960
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_SIGNAL_LIFECYCLE_AND_FRESHNESS.md,added,,ca93b1c7afa85b84a3a318192c28cba6777926d49531951dae931b5b84a8a403
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_SIGNAL_SUPPORT_MATRIX.md,added,,8cd687c96659f19f23dc6b1de382f972669debf673fc5d29c87734825c8a3f79
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_SLOPSQUAT_PRODUCER.md,added,,0758bbf1a7f1dcbcf2fbf5216d87bda6c92316485ec67e90fbae1e0ee3fde761
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_SOURCE_AND_FEED_REGISTER.csv,added,,4cf9d098b097cf714d0f15d06c6d29df8af0d41d8008717100d255697e498b9e
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_SOURCE_APPROVAL_GUIDE.md,added,,d8a83da1f62ae3de59a2421818810d8077431922f92d6c6a60a8bd9ed7325e76
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_TENANT_ISOLATION_REPORT.md,added,,5385586f3d929ef0432fde30399883085c023dfe3f88888bde1d080ce8196ba3
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_TYPOSQUAT_PRODUCER.md,added,,aa52fb928dba48f5644b09ee53f54976ec12f1222adb5f1b07d1c62d2683c3a8
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/PHASE_6_VERIFICATION_CORPUS.csv,added,,a70225a04b2e315ce73a2296a4b20b2b7a3478a23bd3b4a382ee2ae95c0965ae
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/README.md,modified,8315962a1c68d126ebb05b4f5c2264c8350decc3531616e1baa1283ae907e9de,99aace172f7e687b6f6ac14d45cef154dfcbb3113678368f7a4ff5b0f2309068
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/SignalEvidence.tsx,added,,2a71cb0f884adcd5d04e2b9c0038bac78405359beb1703ce4ea66fcfb7e20272
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/fixtures/synthetic-corpus.json,added,,acbf6ba9dd5b18f73b9d1897b55364c3ebd59ba19994cdd5c0bccd4608fd59c5
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/test_phase6_producers.py,added,,a6bbc6880def80e68efa0a8c34c48b1270dd8546882392e06ee52881de79c9ae
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/test_phase6_signal_api.py,added,,7a63709d05988085d8d9cabeec94163701e536e647e3c0e5ba16669862c2c35b
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/verification/build_synthetic_corpus.py,added,,00034dc73e4ae381815d0c3236ecd0238145c88f97bd7a9334162b4d1a2553d6
+secureflow/P2-Context-and-Supply-Chain/Phase-6 (Supply Chain Intelligence)/verification/replay_signals.py,added,,0c6d2b9f569d067a595a863fcb76596fe18441a36a3cf466f51c313b5cd59032

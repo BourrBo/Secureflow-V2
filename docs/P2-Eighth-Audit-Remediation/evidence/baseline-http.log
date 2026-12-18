@@ -1,0 +1,129 @@
+FFF                                                                      [100%]
+================================== FAILURES ===================================
+___________ test_canonical_legacy_case_through_authenticated_route ____________
+
+local_supabase_accounts = [('4fb232a2-0e4b-434e-a996-ecde7c672fe6', {'Authorization': 'Bearer [redacted]'})]
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x0000020DBAA82EA0>
+
+    def test_canonical_legacy_case_through_authenticated_route(local_supabase_accounts, monkeypatch):
+        from main import app
+        from services import db_service
+        subject = "pkg:nuget/legacy.widget@1.2.0"
+        approved(monkeypatch, Path(os.environ["EIGHTH_LEGACY_SNAPSHOT"]))
+        with TestClient(app) as client:
+            path, auth, denied, scan = scope(local_supabase_accounts, client, bom(component("legacy.widget",subject,"1.2.0")))
+            foreign = client.get(f"{path}/depsentry", headers=denied)
+            assert foreign.status_code==404
+            response = client.get(f"{path}/depsentry", headers=auth)
+            assert response.status_code==200
+            seen=response.json()
+            with db_service.get_db() as conn, conn.cursor() as cur:
+                cur.execute("SELECT count(*) AS count FROM findings WHERE scan_id=%s",(scan,))
+                assert cur.fetchone()["count"]==0
+            print({key:seen[key] for key in ("match_state","coverage_state","matches","packages_missing_from_snapshot")})
+>           assert {hit["advisory_id"] for hit in seen["matches"]}=={"LEGACY-EXACT","LEGACY-RANGE"}
+E           AssertionError: assert set() == {'LEGACY-EXAC...LEGACY-RANGE'}
+E             
+E             Extra items in the right set:
+E             'LEGACY-RANGE'
+E             'LEGACY-EXACT'
+E             Use -v to get more diff
+
+..\..\..\..\SecureFlow-V2-P2-Eighth-Independent-Audit\evidence\test_eighth_http.py:42: AssertionError
+---------------------------- Captured stdout call -----------------------------
+{'match_state': 'incomplete', 'coverage_state': 'partial', 'matches': [], 'packages_missing_from_snapshot': 1}
+_________ test_equivalent_release_through_authenticated_signal_route __________
+
+local_supabase_accounts = [('0f57389b-8c42-4236-9546-2ed2f0f75ecb', {'Authorization': 'Bearer [redacted]'})]
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x0000020DBB240E90>
+tmp_path = WindowsPath('C:/secureflow-main/.secureflow-v8-verification/baseline-http-tmp/test_equivalent_release_throug0')
+
+    def test_equivalent_release_through_authenticated_signal_route(local_supabase_accounts,monkeypatch,tmp_path):
+        from main import app
+        target="pkg:nuget/eighth-widget@1.2.3"
+        sibling="pkg:nuget/sibling-widget@2.0.0"
+        now=datetime.now(UTC)-timedelta(minutes=5)
+        pin=sign_feed(monkeypatch,tmp_path/"osv.json","P2_OSV_MALICIOUS_SNAPSHOT","osv_malicious",
+                 [mal(selector("eighth-widget",["1.2.3.0"]),selector("sibling-widget",["2.0.0"]),when=now)])
+        monkeypatch.setenv("P2_SIGNALS_ENABLED","true")
+        with TestClient(app) as client:
+            path, auth, denied, _=scope(local_supabase_accounts,client,bom(
+                component("eighth-widget",target,"1.2.3"),component("sibling-widget",sibling,"2.0.0")))
+            assert client.get(f"{path}/signals",headers=denied).status_code==404
+            response=client.get(f"{path}/signals",headers=auth)
+            assert response.status_code==200
+            outcome=response.json()
+            assert all(row["snapshot_sha256"]==pin and row["classification"]=="authoritative" for row in outcome["signals"])
+            print({"coverage":outcome["coverage_state"],"MAL_coverage":outcome["osv_malicious_coverage"]["state"],
+                   "products":[row["product"] for row in outcome["signals"]]})
+>           assert {row["product"] for row in outcome["signals"]}=={target,sibling}
+E           AssertionError: assert {'pkg:nuget/s...widget@2.0.0'} == {'pkg:nuget/e...widget@2.0.0'}
+E             
+E             Extra items in the right set:
+E             'pkg:nuget/eighth-widget@1.2.3'
+E             Use -v to get more diff
+
+..\..\..\..\SecureFlow-V2-P2-Eighth-Independent-Audit\evidence\test_eighth_http.py:63: AssertionError
+---------------------------- Captured stdout call -----------------------------
+{'coverage': 'evaluated', 'MAL_coverage': 'evaluated', 'products': ['pkg:nuget/sibling-widget@2.0.0']}
+________ test_host_denied_policy_keeps_mal_and_reports_degraded_scope _________
+
+local_supabase_accounts = [('4a691966-bddf-48eb-a117-43c6f9d112ff', {'Authorization': 'Bearer [redacted]'})]
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x0000020DBB77F890>
+tmp_path = WindowsPath('C:/secureflow-main/.secureflow-v8-verification/baseline-http-tmp/test_host_denied_policy_keeps_0')
+
+    def test_host_denied_policy_keeps_mal_and_reports_degraded_scope(local_supabase_accounts,monkeypatch,tmp_path):
+        from main import app
+        subject="pkg:npm/eighth-policy@1.0.0"
+        stamp=datetime.now(UTC)-timedelta(minutes=5)
+        sign_feed(monkeypatch,tmp_path/"osv.json","P2_OSV_MALICIOUS_SNAPSHOT","osv_malicious",
+                  [mal(selector("eighth-policy",["1.0.0"],ecosystem="npm"),when=stamp)])
+        sign_feed(monkeypatch,tmp_path/"spdx.json","P2_LICENSE_POLICY","license_policy",[
+            {"source_url":"https://unapproved.example.invalid/policy", "observed_at":stamp.isoformat(),
+             "denied_ids":["MIT"], "version":"1.0"}])
+        monkeypatch.setenv("P2_SIGNALS_ENABLED","true")
+        monkeypatch.setenv("P2_SIGNALS_TRUSTED_HOSTS",'{"license_policy":["approved.example.invalid"]}')
+        with TestClient(app) as client:
+            path,auth,denied,_=scope(local_supabase_accounts,client,bom(
+                component("eighth-policy",subject,"1.0.0",licenses=[{"license":{"id":"MIT"}}])))
+            assert client.get(f"{path}/signals",headers=denied).status_code==404
+            response=client.get(f"{path}/signals",headers=auth)
+            assert response.status_code==200
+            data=response.json()
+            assert [(signal["product"],signal["kind"]) for signal in data["signals"]]==[(subject,"malicious_package")]
+            print({"coverage":data["coverage_state"],"licence_scope":data["source_coverage"]["approved_spdx_policy"]})
+>           assert data["source_coverage"]["approved_spdx_policy"] in {"unavailable","partial"}
+E           AssertionError: assert 'evaluated' in {'partial', 'unavailable'}
+
+..\..\..\..\SecureFlow-V2-P2-Eighth-Independent-Audit\evidence\test_eighth_http.py:86: AssertionError
+---------------------------- Captured stdout call -----------------------------
+{'coverage': 'evaluated', 'licence_scope': 'evaluated'}
+============================== warnings summary ===============================
+..\..\..\..\.secureflow-v6-verification\venv\Lib\site-packages\fastapi\testclient.py:1
+  C:\secureflow-main\.secureflow-v6-verification\venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+SecureFlow-V2-P2-Eighth-Independent-Audit/evidence/test_eighth_http.py::test_canonical_legacy_case_through_authenticated_route
+  C:\secureflow-main\.secureflow-v8-verification\baseline\SecureFlow-V2-Integrated\backend\integrations\app.py:145: DeprecationWarning: 
+          on_event is deprecated, use lifespan event handlers instead.
+  
+          Read more about it in the
+          [FastAPI docs for Lifespan Events](https://fastapi.tiangolo.com/advanced/events/).
+          
+    @app.on_event("startup")
+
+SecureFlow-V2-P2-Eighth-Independent-Audit/evidence/test_eighth_http.py::test_canonical_legacy_case_through_authenticated_route
+  C:\secureflow-main\.secureflow-v6-verification\venv\Lib\site-packages\fastapi\applications.py:4681: DeprecationWarning: 
+          on_event is deprecated, use lifespan event handlers instead.
+  
+          Read more about it in the
+          [FastAPI docs for Lifespan Events](https://fastapi.tiangolo.com/advanced/events/).
+          
+    return self.router.on_event(event_type)  # ty: ignore[deprecated]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ===========================
+FAILED ..\..\..\..\SecureFlow-V2-P2-Eighth-Independent-Audit\evidence\test_eighth_http.py::test_canonical_legacy_case_through_authenticated_route
+FAILED ..\..\..\..\SecureFlow-V2-P2-Eighth-Independent-Audit\evidence\test_eighth_http.py::test_equivalent_release_through_authenticated_signal_route
+FAILED ..\..\..\..\SecureFlow-V2-P2-Eighth-Independent-Audit\evidence\test_eighth_http.py::test_host_denied_policy_keeps_mal_and_reports_degraded_scope
+3 failed, 3 warnings in 7.20s

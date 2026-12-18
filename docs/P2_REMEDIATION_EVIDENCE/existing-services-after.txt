@@ -1,0 +1,4 @@
+http://127.0.0.1:5173/login unavailable
+http://127.0.0.1:8000/health unavailable
+http://127.0.0.1:54321/auth/v1/health 200
+http://127.0.0.1:54421/auth/v1/health 200

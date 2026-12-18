@@ -1,0 +1,185 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "application",
+      "name": "synthetic-depsentry-matrix",
+      "bom-ref": "root"
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "name": "log4j-core",
+      "version": "2.14.1",
+      "purl": "pkg:maven/org.apache.logging.log4j/log4j-core@2.14.1",
+      "bom-ref": "pkg-0-0"
+    },
+    {
+      "type": "library",
+      "name": "log4j-core",
+      "version": "2.25.3",
+      "purl": "pkg:maven/org.apache.logging.log4j/log4j-core@2.25.3",
+      "bom-ref": "pkg-0-1"
+    },
+    {
+      "type": "library",
+      "name": "log4j-api",
+      "version": "2.14.1",
+      "purl": "pkg:maven/org.apache.logging.log4j/log4j-api@2.14.1",
+      "bom-ref": "pkg-1-0"
+    },
+    {
+      "type": "library",
+      "name": "log4j-api",
+      "version": "2.25.3",
+      "purl": "pkg:maven/org.apache.logging.log4j/log4j-api@2.25.3",
+      "bom-ref": "pkg-1-1"
+    },
+    {
+      "type": "library",
+      "name": "commons-text",
+      "version": "1.9",
+      "purl": "pkg:maven/org.apache.commons/commons-text@1.9",
+      "bom-ref": "pkg-2-0"
+    },
+    {
+      "type": "library",
+      "name": "commons-text",
+      "version": "1.12.0",
+      "purl": "pkg:maven/org.apache.commons/commons-text@1.12.0",
+      "bom-ref": "pkg-2-1"
+    },
+    {
+      "type": "library",
+      "name": "Newtonsoft.Json",
+      "version": "12.0.1",
+      "purl": "pkg:nuget/Newtonsoft.Json@12.0.1",
+      "bom-ref": "pkg-3-0"
+    },
+    {
+      "type": "library",
+      "name": "Newtonsoft.Json",
+      "version": "13.0.3",
+      "purl": "pkg:nuget/Newtonsoft.Json@13.0.3",
+      "bom-ref": "pkg-3-1"
+    },
+    {
+      "type": "library",
+      "name": "System.Text.Json",
+      "version": "8.0.0",
+      "purl": "pkg:nuget/System.Text.Json@8.0.0",
+      "bom-ref": "pkg-4-0"
+    },
+    {
+      "type": "library",
+      "name": "System.Text.Json",
+      "version": "8.0.6",
+      "purl": "pkg:nuget/System.Text.Json@8.0.6",
+      "bom-ref": "pkg-4-1"
+    },
+    {
+      "type": "library",
+      "name": "rack",
+      "version": "2.0.8",
+      "purl": "pkg:gem/rack@2.0.8",
+      "bom-ref": "pkg-5-0"
+    },
+    {
+      "type": "library",
+      "name": "rack",
+      "version": "3.2.6",
+      "purl": "pkg:gem/rack@3.2.6",
+      "bom-ref": "pkg-5-1"
+    },
+    {
+      "type": "library",
+      "name": "rexml",
+      "version": "3.2.5",
+      "purl": "pkg:gem/rexml@3.2.5",
+      "bom-ref": "pkg-6-0"
+    },
+    {
+      "type": "library",
+      "name": "rexml",
+      "version": "3.4.4",
+      "purl": "pkg:gem/rexml@3.4.4",
+      "bom-ref": "pkg-6-1"
+    },
+    {
+      "type": "library",
+      "name": "symfony/http-foundation",
+      "version": "4.4.0",
+      "purl": "pkg:composer/symfony/http-foundation@4.4.0",
+      "bom-ref": "pkg-7-0"
+    },
+    {
+      "type": "library",
+      "name": "symfony/http-foundation",
+      "version": "7.4.0",
+      "purl": "pkg:composer/symfony/http-foundation@7.4.0",
+      "bom-ref": "pkg-7-1"
+    },
+    {
+      "type": "library",
+      "name": "symfony/http-kernel",
+      "version": "4.4.0",
+      "purl": "pkg:composer/symfony/http-kernel@4.4.0",
+      "bom-ref": "pkg-8-0"
+    },
+    {
+      "type": "library",
+      "name": "symfony/http-kernel",
+      "version": "7.4.0",
+      "purl": "pkg:composer/symfony/http-kernel@7.4.0",
+      "bom-ref": "pkg-8-1"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "root",
+      "dependsOn": [
+        "pkg-0-0",
+        "pkg-0-1",
+        "pkg-2-0",
+        "pkg-2-1",
+        "pkg-3-0",
+        "pkg-3-1",
+        "pkg-4-0",
+        "pkg-4-1",
+        "pkg-5-0",
+        "pkg-5-1",
+        "pkg-6-0",
+        "pkg-6-1",
+        "pkg-8-0",
+        "pkg-8-1"
+      ]
+    },
+    {
+      "ref": "pkg-0-0",
+      "dependsOn": [
+        "pkg-1-0"
+      ]
+    },
+    {
+      "ref": "pkg-8-0",
+      "dependsOn": [
+        "pkg-7-0"
+      ]
+    },
+    {
+      "ref": "pkg-0-1",
+      "dependsOn": [
+        "pkg-1-1"
+      ]
+    },
+    {
+      "ref": "pkg-8-1",
+      "dependsOn": [
+        "pkg-7-1"
+      ]
+    }
+  ]
+}

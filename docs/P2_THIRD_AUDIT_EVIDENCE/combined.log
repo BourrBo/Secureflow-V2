@@ -1,0 +1,493 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.7, pytest-9.1.1, pluggy-1.7.0 -- C:\Users\sujal\AppData\Local\Temp\SecureFlow-V2-P2-Second-Independent-Audit-20261203-28bba9f9\venv\Scripts\python.exe
+rootdir: C:\Users\sujal\AppData\Local\Temp\sf-p2-v4-bae379e2\candidate\SecureFlow-V2-Integrated\backend
+configfile: pyproject.toml
+plugins: anyio-4.16.0, platformdirs-4.14.9
+collecting ... collected 381 items
+
+tests/test_attack_strength.py::test_default_attack_strength_is_medium PASSED [  0%]
+tests/test_attack_strength.py::test_explicit_attack_strength_roundtrips PASSED [  0%]
+tests/test_attack_strength.py::test_invalid_attack_strength_rejected PASSED [  0%]
+tests/test_attack_strength.py::test_low_strength_honored PASSED          [  1%]
+tests/test_attack_strength.py::test_medium_strength_honored PASSED       [  1%]
+tests/test_attack_strength.py::test_omitted_strength_defaults_to_medium_never_insane PASSED [  1%]
+tests/test_attack_strength.py::test_invalid_strength_falls_back_to_medium PASSED [  1%]
+tests/test_attack_strength.py::test_insane_still_available_when_explicitly_chosen PASSED [  2%]
+tests/test_attack_strength.py::test_high_strength_honored_on_standard_profile PASSED [  2%]
+tests/test_auto_false_positive.py::test_aws_docs_sample_access_key_is_dismissed_and_stored_masked PASSED [  2%]
+tests/test_auto_false_positive.py::test_aws_docs_sample_secret_key_is_dismissed PASSED [  2%]
+tests/test_auto_false_positive.py::test_provider_static_credentials_with_docs_key_is_dismissed PASSED [  3%]
+tests/test_auto_false_positive.py::test_a_real_looking_key_is_never_dismissed PASSED [  3%]
+tests/test_auto_false_positive.py::test_keyvault_secret_config_rules_are_not_credential_findings PASSED [  3%]
+tests/test_auto_false_positive.py::test_misconfiguration_rule_whose_block_contains_docs_keys_is_not_dismissed PASSED [  3%]
+tests/test_auto_false_positive.py::test_password_policy_rule_with_a_variable_is_not_dismissed PASSED [  4%]
+tests/test_auto_false_positive.py::test_commented_out_real_secret_is_still_reported PASSED [  4%]
+tests/test_auto_false_positive.py::test_hardcoded_literal_password_is_reported PASSED [  4%]
+tests/test_auto_false_positive.py::test_credential_read_from_a_variable_or_env_is_dismissed[password = var.password] PASSED [  4%]
+tests/test_auto_false_positive.py::test_credential_read_from_a_variable_or_env_is_dismissed[password = "${var.password}"] PASSED [  5%]
+tests/test_auto_false_positive.py::test_credential_read_from_a_variable_or_env_is_dismissed[password = os.environ['DB_PASSWORD']] PASSED [  5%]
+tests/test_auto_false_positive.py::test_credential_read_from_a_variable_or_env_is_dismissed[password = process.env.DB_PASSWORD] PASSED [  5%]
+tests/test_auto_false_positive.py::test_placeholder_literal_is_dismissed[changeme] PASSED [  6%]
+tests/test_auto_false_positive.py::test_placeholder_literal_is_dismissed[your_api_key_here] PASSED [  6%]
+tests/test_auto_false_positive.py::test_placeholder_literal_is_dismissed[<your-token>] PASSED [  6%]
+tests/test_auto_false_positive.py::test_placeholder_literal_is_dismissed[xxxxxxxxxxxx] PASSED [  6%]
+tests/test_auto_false_positive.py::test_quoted_var_dot_string_is_a_literal_not_a_reference PASSED [  7%]
+tests/test_auto_false_positive.py::test_match_inside_a_comment_is_dismissed_but_real_code_is_not PASSED [  7%]
+tests/test_auto_false_positive.py::test_multiline_finding_with_comment_lines_is_not_dismissed PASSED [  7%]
+tests/test_auto_false_positive.py::test_unknown_file_type_is_never_treated_as_a_comment PASSED [  7%]
+tests/test_auto_false_positive.py::test_kill_switch_and_per_rule_disable PASSED [  8%]
+tests/test_auto_false_positive.py::test_secrets_scanner_finding_with_docs_key_is_dismissed_and_masked PASSED [  8%]
+tests/test_auto_false_positive.py::test_trivy_vex_not_affected_is_dismissed PASSED [  8%]
+tests/test_auto_false_positive.py::test_classify_with_no_snippet_says_nothing PASSED [  8%]
+tests/test_auto_false_positive.py::test_new_false_positive_is_stored_dismissed_with_reason_and_dropped_from_the_response PASSED [  9%]
+tests/test_auto_false_positive.py::test_untouched_open_canonical_is_dismissed_on_rescan_so_existing_lists_clean_up PASSED [  9%]
+tests/test_auto_false_positive.py::test_a_finding_a_human_has_touched_is_never_changed_by_the_detector PASSED [  9%]
+tests/test_auto_false_positive.py::test_findings_list_hides_false_positives_by_default PASSED [  9%]
+tests/test_auto_false_positive.py::test_false_positive_filter_and_explicit_flag_show_them PASSED [ 10%]
+tests/test_auto_false_positive.py::test_counts_in_projects_scans_and_trend_exclude_false_positives PASSED [ 10%]
+tests/test_binary_limits.py::TestUploadLimits::test_env_int_parsing PASSED [ 10%]
+tests/test_binary_limits.py::TestUploadLimits::test_default_limits_are_1_5gb_apk_and_512mb_exe PASSED [ 11%]
+tests/test_binary_limits.py::TestUploadLimits::test_declared_size_over_limit_rejected_before_any_write PASSED [ 11%]
+tests/test_binary_limits.py::TestUploadLimits::test_declared_size_at_limit_is_accepted PASSED [ 11%]
+tests/test_binary_limits.py::TestUploadLimits::test_streaming_limit_message_is_accurate PASSED [ 11%]
+tests/test_binary_limits.py::TestUploadLimits::test_not_enough_free_disk_rejected_with_storage_error PASSED [ 12%]
+tests/test_binary_limits.py::TestUploadLimits::test_free_disk_reserve_applies_even_when_size_unknown PASSED [ 12%]
+tests/test_binary_limits.py::TestUploadLimits::test_enospc_while_writing_becomes_storage_error_and_cleans_up PASSED [ 12%]
+tests/test_binary_limits.py::TestUploadLimits::test_other_oserrors_are_not_masked PASSED [ 12%]
+tests/test_binary_limits.py::TestIsolationLimits::test_defaults PASSED   [ 13%]
+tests/test_binary_limits.py::TestIsolationLimits::test_memory_cap_scales_with_file_size PASSED [ 13%]
+tests/test_binary_limits.py::TestIsolationLimits::test_child_gets_the_scaled_cap FAILED [ 13%]
+tests/test_binary_limits.py::TestIsolationLimits::test_memory_error_in_child_gives_actionable_message PASSED [ 13%]
+tests/test_binary_limits.py::TestIsolationLimits::test_real_child_is_actually_memory_capped SKIPPED [ 14%]
+tests/test_binary_limits.py::TestRouteErrors::test_oversize_upload_is_400_with_accurate_message PASSED [ 14%]
+tests/test_binary_limits.py::TestRouteErrors::test_no_disk_space_is_507_not_400 PASSED [ 14%]
+tests/test_binary_limits.py::TestOrphanSweep::test_sweep_removes_old_binary_upload_dirs_but_not_fresh_or_unrelated PASSED [ 14%]
+tests/test_binary_limits.py::TestEntropySampling::test_high_entropy_still_detected_with_sampling PASSED [ 15%]
+tests/test_binary_limits.py::TestEntropySampling::test_sample_is_bounded_and_low_entropy_head_not_flagged PASSED [ 15%]
+tests/test_binary_limits.py::TestEntropySampling::test_get_data_never_asked_for_more_than_the_sample PASSED [ 15%]
+tests/test_binary_limits.py::test_large_apk_end_to_end SKIPPED (set
+SF_LARGE_TESTS=1 (writes ~1.5 GB))                                       [ 16%]
+tests/test_binary_scanners.py::TestPeAnalyzer::test_hardened_binary_has_no_mitigation_findings PASSED [ 16%]
+tests/test_binary_scanners.py::TestPeAnalyzer::test_missing_mitigations_and_unsigned_are_flagged PASSED [ 16%]
+tests/test_binary_scanners.py::TestPeAnalyzer::test_signature_directory_presence_clears_unsigned PASSED [ 16%]
+tests/test_binary_scanners.py::TestPeAnalyzer::test_packer_section_name_detected PASSED [ 17%]
+tests/test_binary_scanners.py::TestPeAnalyzer::test_high_entropy_section_detected PASSED [ 17%]
+tests/test_binary_scanners.py::TestPeAnalyzer::test_low_entropy_section_not_flagged PASSED [ 17%]
+tests/test_binary_scanners.py::TestPeAnalyzer::test_writable_executable_section_detected PASSED [ 17%]
+tests/test_binary_scanners.py::TestPeAnalyzer::test_entry_point_outside_sections PASSED [ 18%]
+tests/test_binary_scanners.py::TestPeAnalyzer::test_process_injection_imports PASSED [ 18%]
+tests/test_binary_scanners.py::TestPeAnalyzer::test_single_benign_api_does_not_trigger_capability PASSED [ 18%]
+tests/test_binary_scanners.py::TestPeAnalyzer::test_unsafe_functions_grouped_by_severity PASSED [ 18%]
+tests/test_binary_scanners.py::TestPeAnalyzer::test_hardcoded_secret_in_strings PASSED [ 19%]
+tests/test_binary_scanners.py::TestPeAnalyzer::test_long_identifier_is_not_reported_as_aws_secret PASSED [ 19%]
+tests/test_binary_scanners.py::TestPeAnalyzer::test_cleartext_url_and_ip_endpoint PASSED [ 19%]
+tests/test_binary_scanners.py::TestPeAnalyzer::test_encoded_powershell_detected PASSED [ 19%]
+tests/test_binary_scanners.py::TestPeAnalyzer::test_not_a_pe_is_rejected PASSED [ 20%]
+tests/test_binary_scanners.py::TestPeAnalyzer::test_meta_has_sha256 PASSED [ 20%]
+tests/test_binary_scanners.py::TestApkAnalyzer::test_fixture_manifest_and_signing_findings PASSED [ 20%]
+tests/test_binary_scanners.py::TestApkAnalyzer::test_dex_class_names_do_not_produce_secret_findings PASSED [ 20%]
+tests/test_binary_scanners.py::TestApkAnalyzer::test_secret_in_assets_is_found PASSED [ 21%]
+tests/test_binary_scanners.py::TestApkAnalyzer::test_non_apk_zip_rejected PASSED [ 21%]
+tests/test_binary_scanners.py::TestApkAnalyzer::test_not_a_zip_rejected PASSED [ 21%]
+tests/test_binary_scanners.py::TestApkManifestLogic::test_exported_components_and_launcher_exclusion PASSED [ 22%]
+tests/test_binary_scanners.py::TestApkManifestLogic::test_intent_filter_implies_export_when_attr_missing PASSED [ 22%]
+tests/test_binary_scanners.py::TestApkManifestLogic::test_debuggable_backup_cleartext_testonly PASSED [ 22%]
+tests/test_binary_scanners.py::TestApkManifestLogic::test_dangerous_permissions_severity PASSED [ 22%]
+tests/test_binary_scanners.py::TestApkManifestLogic::test_modern_clean_manifest_has_no_findings PASSED [ 23%]
+tests/test_binary_scanners.py::TestParserAndDedup::test_normalized_findings_validate_against_finding_model PASSED [ 23%]
+tests/test_binary_scanners.py::TestParserAndDedup::test_exact_duplicates_collapsed_but_distinct_components_kept PASSED [ 23%]
+tests/test_binary_scanners.py::TestParserAndDedup::test_dedup_fingerprint_distinguishes_components PASSED [ 23%]
+tests/test_binary_scanners.py::TestParserAndDedup::test_unknown_iso_id_falls_back_to_scanner_default PASSED [ 24%]
+tests/test_binary_scanners.py::TestUploadIntake::test_valid_apk_and_exe_saved_with_server_chosen_name FAILED [ 24%]
+tests/test_binary_scanners.py::TestUploadIntake::test_rejections[a.zip-PK\x03\x04-apk] PASSED [ 24%]
+tests/test_binary_scanners.py::TestUploadIntake::test_rejections[a.apk-MZ\x00\x00-apk] PASSED [ 24%]
+tests/test_binary_scanners.py::TestUploadIntake::test_rejections[a.exe-\x7fELF-exe] PASSED [ 25%]
+tests/test_binary_scanners.py::TestUploadIntake::test_rejections[a.txt-MZ-exe] PASSED [ 25%]
+tests/test_binary_scanners.py::TestUploadIntake::test_rejections[a.apk--apk] PASSED [ 25%]
+tests/test_binary_scanners.py::TestUploadIntake::test_size_limit_enforced_while_streaming PASSED [ 25%]
+tests/test_binary_scanners.py::TestUploadIntake::test_cleanup_refuses_paths_outside_tmp_root PASSED [ 26%]
+tests/test_binary_scanners.py::TestIsolatedRunner::test_runs_in_subprocess_and_returns_findings PASSED [ 26%]
+tests/test_binary_scanners.py::TestIsolatedRunner::test_invalid_file_raises_binary_scan_error PASSED [ 26%]
+tests/test_binary_scanners.py::TestIsolatedRunner::test_timeout_kills_child PASSED [ 27%]
+tests/test_binary_scanners.py::TestIsolatedRunner::test_crashing_analyzer_is_contained PASSED [ 27%]
+tests/test_binary_scanners.py::TestRoutes::test_exe_scan_returns_findings_and_persists PASSED [ 27%]
+tests/test_binary_scanners.py::TestRoutes::test_apk_scan_returns_findings PASSED [ 27%]
+tests/test_binary_scanners.py::TestRoutes::test_wrong_file_type_is_400_and_scan_marked_failed PASSED [ 28%]
+tests/test_binary_scanners.py::TestRoutes::test_corrupt_pe_is_400_not_500 PASSED [ 28%]
+tests/test_binary_scanners.py::TestRoutes::test_temp_dirs_cleaned_up_after_requests PASSED [ 28%]
+tests/test_binary_v2_integration.py::TestModules::test_apk_and_exe_are_licensable_modules PASSED [ 28%]
+tests/test_binary_v2_integration.py::TestModules::test_scan_type_registered PASSED [ 29%]
+tests/test_binary_v2_integration.py::TestLicenceGate::test_no_licence_in_enforce_mode_blocks_both PASSED [ 29%]
+tests/test_binary_v2_integration.py::TestLicenceGate::test_sast_only_licence_does_not_unlock_binary_modules PASSED [ 29%]
+tests/test_binary_v2_integration.py::TestLicenceGate::test_apk_licence_unlocks_apk_only PASSED [ 29%]
+tests/test_binary_v2_integration.py::TestLicenceGate::test_exe_licence_unlocks_exe_only PASSED [ 30%]
+tests/test_binary_v2_integration.py::TestLicenceGate::test_wildcard_licence_unlocks_both PASSED [ 30%]
+tests/test_binary_v2_integration.py::TestLicenceGate::test_licence_off_mode_allows_everything PASSED [ 30%]
+tests/test_binary_v2_integration.py::TestLicenceGate::test_unauthenticated_is_401_not_403 PASSED [ 30%]
+tests/test_binary_v2_integration.py::TestFindingsShape::test_findings_carry_references_and_validate PASSED [ 31%]
+tests/test_binary_v2_integration.py::TestFindingsShape::test_license_can_be_issued_for_all_modules PASSED [ 31%]
+tests/test_bitbucket_integration.py::test_authorize_settings_returns_client_id_and_redirect PASSED [ 31%]
+tests/test_bitbucket_integration.py::test_exchange_code_success PASSED   [ 32%]
+tests/test_bitbucket_integration.py::test_exchange_code_rejected PASSED  [ 32%]
+tests/test_bitbucket_integration.py::test_authenticated_user PASSED      [ 32%]
+tests/test_bitbucket_integration.py::test_list_repositories_uses_user_workspaces_and_nested_slug PASSED [ 32%]
+tests/test_bitbucket_integration.py::test_get_repository_selection PASSED [ 33%]
+tests/test_bitbucket_integration.py::test_get_repository_rejects_malformed_full_name PASSED [ 33%]
+tests/test_bitbucket_integration.py::test_bitbucket_get_logs_upstream_failure_but_hides_body_from_caller PASSED [ 33%]
+tests/test_bitbucket_integration.py::test_bitbucket_get_401_maps_to_reconnect_style_error PASSED [ 33%]
+tests/test_code_context.py::test_relative_path_is_resolved_against_scan_root_not_process_cwd PASSED [ 34%]
+tests/test_code_context.py::test_checkov_style_leading_slash_path PASSED [ 34%]
+tests/test_code_context.py::test_windows_backslash_path PASSED           [ 34%]
+tests/test_code_context.py::test_path_traversal_is_refused PASSED        [ 34%]
+tests/test_code_context.py::test_symlink_escaping_scan_root_is_refused FAILED [ 35%]
+tests/test_code_context.py::test_missing_file_or_bad_line_returns_empty PASSED [ 35%]
+tests/test_code_context.py::test_huge_lines_and_tall_blocks_are_capped PASSED [ 35%]
+tests/test_code_context.py::test_secret_lines_are_redacted PASSED        [ 35%]
+tests/test_code_context.py::test_redact_flag_applies_to_snippet PASSED   [ 36%]
+tests/test_code_context.py::test_aws_access_key_id_is_masked_even_though_it_is_only_20_chars PASSED [ 36%]
+tests/test_code_context.py::test_other_well_known_credential_shapes_are_masked PASSED [ 36%]
+tests/test_code_context.py::test_secret_finding_detection_for_any_scanner PASSED [ 37%]
+tests/test_dependency_locator.py::test_package_lock_picks_the_entry_with_the_matching_version PASSED [ 37%]
+tests/test_dependency_locator.py::test_package_lock_scoped_package PASSED [ 37%]
+tests/test_dependency_locator.py::test_bun_lock PASSED                   [ 37%]
+tests/test_dependency_locator.py::test_requirements_txt_normalises_names_and_ignores_comments PASSED [ 38%]
+tests/test_dependency_locator.py::test_yarn_lock PASSED                  [ 38%]
+tests/test_dependency_locator.py::test_not_found_returns_zero_not_a_guess PASSED [ 38%]
+tests/test_dependency_locator.py::test_trivy_findings_carry_line_snippet_versions_and_a_specific_fix PASSED [ 38%]
+tests/test_dependency_locator.py::test_trivy_without_base_dir_behaves_as_before PASSED [ 39%]
+tests/test_dependency_locator.py::test_upgrade_recommendation_variants PASSED [ 39%]
+tests/test_dependency_locator.py::test_cvss_falls_back_when_severity_source_has_no_v3 PASSED [ 39%]
+tests/test_dependency_locator.py::test_advisory_references_dedupes_and_limits PASSED [ 39%]
+tests/test_false_positive_and_gate.py::test_false_positive_is_a_valid_status_and_counts_as_resolved PASSED [ 40%]
+tests/test_false_positive_and_gate.py::test_update_finding_rejects_unknown_status_but_accepts_false_positive PASSED [ 40%]
+tests/test_false_positive_and_gate.py::test_compliance_sql_treats_false_positive_as_closed PASSED [ 40%]
+tests/test_false_positive_and_gate.py::test_gate_does_not_count_closed_findings PASSED [ 40%]
+tests/test_false_positive_and_gate.py::test_list_findings_builds_exclude_clause PASSED [ 41%]
+tests/test_false_positive_and_gate.py::test_rescan_response_carries_false_positive_status_owner_notes PASSED [ 41%]
+tests/test_false_positive_and_gate.py::test_brand_new_finding_is_untouched_and_open PASSED [ 41%]
+tests/test_false_positive_and_gate.py::test_response_model_serialises_the_inherited_status PASSED [ 41%]
+tests/test_iso27001.py::test_known_cwe_resolves_specific_control PASSED  [ 42%]
+tests/test_iso27001.py::test_unknown_cwe_falls_back_to_scanner_default PASSED [ 42%]
+tests/test_iso27001.py::test_no_cwe_uses_scanner_default PASSED          [ 42%]
+tests/test_iso27001.py::test_cwe_takes_priority_over_scanner PASSED      [ 43%]
+tests/test_iso27001.py::test_nothing_known_falls_back_to_absolute_default PASSED [ 43%]
+tests/test_iso27001.py::test_unrecognized_scanner_falls_back_to_absolute_default PASSED [ 43%]
+tests/test_iso27001.py::test_every_known_scanner_resolves_without_error[semgrep] PASSED [ 43%]
+tests/test_iso27001.py::test_every_known_scanner_resolves_without_error[trivy] PASSED [ 44%]
+tests/test_iso27001.py::test_every_known_scanner_resolves_without_error[checkov] PASSED [ 44%]
+tests/test_iso27001.py::test_every_known_scanner_resolves_without_error[secrets] PASSED [ 44%]
+tests/test_iso27001.py::test_every_known_scanner_resolves_without_error[container] PASSED [ 44%]
+tests/test_license.py::test_valid_license_allows_only_listed_modules PASSED [ 45%]
+tests/test_license.py::test_wildcard_license PASSED                      [ 45%]
+tests/test_license.py::test_tampering_with_modules_breaks_signature PASSED [ 45%]
+tests/test_license.py::test_tampering_with_expiry_breaks_signature PASSED [ 45%]
+tests/test_license.py::test_license_signed_by_someone_else_is_rejected PASSED [ 46%]
+tests/test_license.py::test_expired_license_is_rejected_with_clear_message PASSED [ 46%]
+tests/test_license.py::test_garbage_document_does_not_crash PASSED       [ 46%]
+tests/test_license.py::test_off_mode_enables_everything_like_before PASSED [ 46%]
+tests/test_license.py::test_enforce_without_license_file_blocks_everything PASSED [ 47%]
+tests/test_license.py::test_enforce_sast_only_license PASSED             [ 47%]
+tests/test_license.py::test_renewed_license_is_picked_up_without_restart PASSED [ 47%]
+tests/test_license.py::test_unauthenticated_request_is_still_401_not_403 PASSED [ 48%]
+tests/test_license.py::test_protected_build_ignores_env_override_and_env_pubkey PASSED [ 48%]
+tests/test_parsers_snippets.py::test_semgrep_finding_gets_real_code_from_scan_root PASSED [ 48%]
+tests/test_parsers_snippets.py::test_semgrep_without_base_dir_degrades_to_empty_snippet_not_crash PASSED [ 48%]
+tests/test_parsers_snippets.py::test_semgrep_autofix_becomes_recommendation PASSED [ 49%]
+tests/test_parsers_snippets.py::test_min_confidence_filter PASSED        [ 49%]
+tests/test_parsers_snippets.py::test_checkov_finding_has_line_range_snippet_and_guideline PASSED [ 49%]
+tests/test_parsers_snippets.py::test_secret_finding_snippet_never_contains_the_secret PASSED [ 49%]
+tests/test_parsers_snippets.py::test_semgrep_secret_rule_snippet_is_masked_but_normal_rule_is_not PASSED [ 50%]
+tests/test_report_pdf.py::test_line_number_is_shown_with_the_path PASSED [ 50%]
+tests/test_report_pdf.py::test_vulnerable_code_is_shown_and_xml_special_chars_survive PASSED [ 50%]
+tests/test_report_pdf.py::test_cwe_000_placeholder_never_printed PASSED  [ 50%]
+tests/test_report_pdf.py::test_false_positive_findings_are_left_out PASSED [ 51%]
+tests/test_report_pdf.py::test_generic_filler_recommendation_is_gone PASSED [ 51%]
+tests/test_report_pdf.py::test_long_target_wraps_inside_page_instead_of_overflowing PASSED [ 51%]
+tests/test_report_pdf.py::test_watermark_is_drawn_after_content_and_is_translucent PASSED [ 51%]
+tests/test_report_pdf.py::test_cover_page_has_no_watermark PASSED        [ 52%]
+tests/test_report_pdf.py::test_watermark_does_not_hide_table_text PASSED [ 52%]
+tests/test_report_pdf.py::test_sca_report_shows_versions_declaration_line_and_specific_fix PASSED [ 52%]
+tests/test_report_pdf.py::test_sast_finding_has_no_version_rows PASSED   [ 53%]
+tests/test_sbom_service.py::test_sbom_includes_trivy_inventory_and_declares_incomplete_scope PASSED [ 53%]
+tests/test_sbom_service.py::test_vex_statement_updates_affected_package_and_records_review PASSED [ 53%]
+tests/test_sbom_service.py::test_sbom_records_lockfile_hash_and_scan_id_without_absolute_paths PASSED [ 53%]
+tests/test_sbom_service.py::test_vex_scope_keeps_unreviewed_components_affected PASSED [ 54%]
+tests/test_scan_filters.py::test_default_excludes_cover_vendored_and_minified PASSED [ 54%]
+tests/test_scan_filters.py::test_exclude_tests_is_opt_in PASSED          [ 54%]
+tests/test_scan_filters.py::test_custom_exclude_list PASSED              [ 54%]
+tests/test_scan_filters.py::test_confidence_threshold PASSED             [ 55%]
+tests/test_scan_filters.py::test_trivy_flag PASSED                       [ 55%]
+tests/test_scan_filters.py::test_placeholder_detection PASSED            [ 55%]
+tests/test_scan_filters.py::test_secret_scanner_skips_placeholders_but_keeps_real_secret PASSED [ 55%]
+tests/test_semgrep_parser.py::test_reads_lines_with_context_padding PASSED [ 56%]
+tests/test_semgrep_parser.py::test_highlight_flag_marks_only_the_finding_range PASSED [ 56%]
+tests/test_semgrep_parser.py::test_context_is_clamped_at_file_boundaries PASSED [ 56%]
+tests/test_semgrep_parser.py::test_missing_file_returns_empty_list_instead_of_raising PASSED [ 56%]
+tests/test_semgrep_parser.py::test_code_content_matches_source_lines PASSED [ 57%]
+tests/test_severity.py::test_already_canonical_passes_through PASSED     [ 57%]
+tests/test_severity.py::test_canonical_is_case_insensitive PASSED        [ 57%]
+tests/test_severity.py::test_semgrep_vocabulary_is_mapped PASSED         [ 58%]
+tests/test_severity.py::test_semgrep_unrecognized_value_defaults_medium PASSED [ 58%]
+tests/test_severity.py::test_checkov_info_and_trivy_unknown_map_to_low PASSED [ 58%]
+tests/test_severity.py::test_empty_or_missing_value_defaults_medium PASSED [ 58%]
+tests/test_severity.py::test_completely_unrecognized_value_defaults_medium PASSED [ 59%]
+tests/test_severity.py::test_whitespace_is_trimmed PASSED                [ 59%]
+tests/test_zap_utils.py::test_reachable_client_returns_none PASSED       [ 59%]
+tests/test_zap_utils.py::test_unreachable_client_returns_error_message PASSED [ 59%]
+tests/test_zap_utils.py::test_unexpected_error_type_is_still_reported_not_raised PASSED [ 60%]
+Phase-0 (Ground Truth and Safety Net)/test_characterization.py::test_scanner_pins_match_canary_review <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-0 (Ground Truth and Safety Net)\test_characterization.py PASSED [ 60%]
+Phase-0 (Ground Truth and Safety Net)/test_characterization.py::test_trivy_checks_architecture_and_archive_before_unpacking <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-0 (Ground Truth and Safety Net)\test_characterization.py PASSED [ 60%]
+Phase-0 (Ground Truth and Safety Net)/test_characterization.py::test_trivy_normalization_preserves_existing_finding_fields <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-0 (Ground Truth and Safety Net)\test_characterization.py PASSED [ 60%]
+Phase-0 (Ground Truth and Safety Net)/test_characterization.py::test_container_normalization_keeps_image_and_uses_existing_defaults <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-0 (Ground Truth and Safety Net)\test_characterization.py PASSED [ 61%]
+Phase-0 (Ground Truth and Safety Net)/test_characterization.py::test_semgrep_canary_matches_finding_contract <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-0 (Ground Truth and Safety Net)\test_characterization.py PASSED [ 61%]
+Phase-0 (Ground Truth and Safety Net)/test_characterization.py::test_checkov_canary_accepts_both_report_shapes[False] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-0 (Ground Truth and Safety Net)\test_characterization.py PASSED [ 61%]
+Phase-0 (Ground Truth and Safety Net)/test_characterization.py::test_checkov_canary_accepts_both_report_shapes[True] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-0 (Ground Truth and Safety Net)\test_characterization.py PASSED [ 61%]
+Phase-0 (Ground Truth and Safety Net)/test_characterization.py::test_dedup_identity_is_unchanged_across_rescans <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-0 (Ground Truth and Safety Net)\test_characterization.py PASSED [ 62%]
+Phase-0 (Ground Truth and Safety Net)/test_characterization.py::test_insert_findings_keeps_ids_and_canonical_triage[False] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-0 (Ground Truth and Safety Net)\test_characterization.py PASSED [ 62%]
+Phase-0 (Ground Truth and Safety Net)/test_characterization.py::test_insert_findings_keeps_ids_and_canonical_triage[True] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-0 (Ground Truth and Safety Net)\test_characterization.py PASSED [ 62%]
+Phase-0 (Ground Truth and Safety Net)/test_contracts.py::test_fixture_round_trips_through_versioned_models <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-0 (Ground Truth and Safety Net)\test_contracts.py PASSED [ 62%]
+Phase-0 (Ground Truth and Safety Net)/test_contracts.py::test_mock_source_requires_matching_tenant_and_project <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-0 (Ground Truth and Safety Net)\test_contracts.py PASSED [ 63%]
+Phase-0 (Ground Truth and Safety Net)/test_contracts.py::test_fixture_rejects_records_from_other_scopes[edges] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-0 (Ground Truth and Safety Net)\test_contracts.py PASSED [ 63%]
+Phase-0 (Ground Truth and Safety Net)/test_contracts.py::test_fixture_rejects_records_from_other_scopes[reachability] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-0 (Ground Truth and Safety Net)\test_contracts.py PASSED [ 63%]
+Phase-0 (Ground Truth and Safety Net)/test_contracts.py::test_fixture_rejects_records_from_other_scopes[endpoints] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-0 (Ground Truth and Safety Net)\test_contracts.py PASSED [ 64%]
+Phase-0 (Ground Truth and Safety Net)/test_contracts.py::test_fixture_rejects_unknown_version <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-0 (Ground Truth and Safety Net)\test_contracts.py PASSED [ 64%]
+Phase-0 (Ground Truth and Safety Net)/test_contracts.py::test_failed_or_unsupported_analysis_cannot_claim_safety[updates0-invalid for the scanner] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-0 (Ground Truth and Safety Net)\test_contracts.py PASSED [ 64%]
+Phase-0 (Ground Truth and Safety Net)/test_contracts.py::test_failed_or_unsupported_analysis_cannot_claim_safety[updates1-invalid for the scanner] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-0 (Ground Truth and Safety Net)\test_contracts.py PASSED [ 64%]
+Phase-0 (Ground Truth and Safety Net)/test_contracts.py::test_failed_or_unsupported_analysis_cannot_claim_safety[updates2-requires an evidence reference] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-0 (Ground Truth and Safety Net)\test_contracts.py PASSED [ 65%]
+Phase-0 (Ground Truth and Safety Net)/test_contracts.py::test_failed_or_unsupported_analysis_cannot_claim_safety[updates3-requires a limitation] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-0 (Ground Truth and Safety Net)\test_contracts.py PASSED [ 65%]
+Phase-0 (Ground Truth and Safety Net)/test_local_supabase.py::test_local_supabase_existing_projects_and_scan_lifecycle <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-0 (Ground Truth and Safety Net)\test_local_supabase.py PASSED [ 65%]
+Phase-1 (Supply Chain Evidence Foundation)/test_finding_links.py::test_scanner_finding_links_require_exact_unambiguous_inventory_evidence <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-1 (Supply Chain Evidence Foundation)\test_finding_links.py PASSED [ 65%]
+Phase-1 (Supply Chain Evidence Foundation)/test_local_trivy.py::test_local_supabase_trivy_pin_and_sbom_reproducibility <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-1 (Supply Chain Evidence Foundation)\test_local_trivy.py PASSED [ 66%]
+Phase-1 (Supply Chain Evidence Foundation)/test_local_zip_sbom.py::test_local_supabase_zip_scan_records_incomplete_empty_inventory <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-1 (Supply Chain Evidence Foundation)\test_local_zip_sbom.py PASSED [ 66%]
+Phase-1 (Supply Chain Evidence Foundation)/test_openvex_import.py::test_openvex_requires_exact_products_and_rejects_duplicate_decisions <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-1 (Supply Chain Evidence Foundation)\test_openvex_import.py PASSED [ 66%]
+Phase-1 (Supply Chain Evidence Foundation)/test_openvex_import.py::test_local_openvex_source_history_retry_scope_and_rollback <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-1 (Supply Chain Evidence Foundation)\test_openvex_import.py PASSED [ 66%]
+Phase-1 (Supply Chain Evidence Foundation)/test_supply_chain_evidence.py::test_registry_adapter_resolves_only_the_selected_repository <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-1 (Supply Chain Evidence Foundation)\test_supply_chain_evidence.py PASSED [ 67%]
+Phase-1 (Supply Chain Evidence Foundation)/test_supply_chain_evidence.py::test_sbom_preserves_document_and_direct_transitive_relationships <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-1 (Supply Chain Evidence Foundation)\test_supply_chain_evidence.py PASSED [ 67%]
+Phase-1 (Supply Chain Evidence Foundation)/test_supply_chain_evidence.py::test_missing_cyclonedx_fields_reject_import <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-1 (Supply Chain Evidence Foundation)\test_supply_chain_evidence.py PASSED [ 67%]
+Phase-1 (Supply Chain Evidence Foundation)/test_supply_chain_evidence.py::test_vex_formats_preserve_reviewer_statement[affected] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-1 (Supply Chain Evidence Foundation)\test_supply_chain_evidence.py PASSED [ 67%]
+Phase-1 (Supply Chain Evidence Foundation)/test_supply_chain_evidence.py::test_vex_formats_preserve_reviewer_statement[not_affected] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-1 (Supply Chain Evidence Foundation)\test_supply_chain_evidence.py PASSED [ 68%]
+Phase-1 (Supply Chain Evidence Foundation)/test_supply_chain_evidence.py::test_vex_formats_preserve_reviewer_statement[fixed] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-1 (Supply Chain Evidence Foundation)\test_supply_chain_evidence.py PASSED [ 68%]
+Phase-1 (Supply Chain Evidence Foundation)/test_supply_chain_evidence.py::test_vex_formats_preserve_reviewer_statement[under_investigation] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-1 (Supply Chain Evidence Foundation)\test_supply_chain_evidence.py PASSED [ 68%]
+Phase-1 (Supply Chain Evidence Foundation)/test_supply_chain_evidence.py::test_digest_resolution_requires_a_unique_match <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-1 (Supply Chain Evidence Foundation)\test_supply_chain_evidence.py PASSED [ 69%]
+Phase-1 (Supply Chain Evidence Foundation)/test_supply_chain_evidence.py::test_local_supabase_sbom_vex_history_and_rls <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-1 (Supply Chain Evidence Foundation)\test_supply_chain_evidence.py PASSED [ 69%]
+Phase-2 (Asset Identity and Graph Storage)/test_graph_storage.py::test_identity_is_scoped_and_does_not_use_short_names <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-2 (Asset Identity and Graph Storage)\test_graph_storage.py PASSED [ 69%]
+Phase-2 (Asset Identity and Graph Storage)/test_graph_storage.py::test_graph_reconciles_missing_references_keeps_stable_asset_ids_and_bounds <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-2 (Asset Identity and Graph Storage)\test_graph_storage.py PASSED [ 69%]
+Phase-2 (Asset Identity and Graph Storage)/test_graph_storage.py::test_local_supabase_graph_rebuild_scope_and_deterministic_paths <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-2 (Asset Identity and Graph Storage)\test_graph_storage.py PASSED [ 70%]
+Phase-2 (Asset Identity and Graph Storage)/test_repository_projection.py::test_verified_scanner_repository_metadata_projects_canonical_commit <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-2 (Asset Identity and Graph Storage)\test_repository_projection.py PASSED [ 70%]
+Phase-2 (Asset Identity and Graph Storage)/test_repository_projection.py::test_missing_inventory_is_partial_when_requested <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-2 (Asset Identity and Graph Storage)\test_repository_projection.py PASSED [ 70%]
+Phase-3 (Attack Paths API and Graph UI)/test_dependency_paths.py::test_declared_edge_cannot_promote_path_and_depth_is_bounded <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-3 (Attack Paths API and Graph UI)\test_dependency_paths.py PASSED [ 70%]
+Phase-3 (Attack Paths API and Graph UI)/test_dependency_paths.py::test_paths_order_by_mock_p1_score_then_kev_before_the_page_limit <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-3 (Attack Paths API and Graph UI)\test_dependency_paths.py PASSED [ 71%]
+Phase-3 (Attack Paths API and Graph UI)/test_dependency_paths.py::test_parsed_dependency_chain_is_not_hidden_by_declared_shortcut <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-3 (Attack Paths API and Graph UI)\test_dependency_paths.py PASSED [ 71%]
+Phase-3 (Attack Paths API and Graph UI)/test_verified_path_receipts.py::test_reviewed_path_cannot_promote_an_unmatched_or_unsupported_relation <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-3 (Attack Paths API and Graph UI)\test_verified_path_receipts.py PASSED [ 71%]
+Phase-4 (Reachability Adapters)/test_finding_context.py::test_passive_context_for_each_live_scanner[semgrep-UNKNOWN] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_finding_context.py PASSED [ 71%]
+Phase-4 (Reachability Adapters)/test_finding_context.py::test_passive_context_for_each_live_scanner[trivy-PRESENT] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_finding_context.py PASSED [ 72%]
+Phase-4 (Reachability Adapters)/test_finding_context.py::test_passive_context_for_each_live_scanner[checkov-UNKNOWN] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_finding_context.py PASSED [ 72%]
+Phase-4 (Reachability Adapters)/test_finding_context.py::test_passive_context_for_each_live_scanner[secrets-PRESENT] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_finding_context.py PASSED [ 72%]
+Phase-4 (Reachability Adapters)/test_finding_context.py::test_passive_context_for_each_live_scanner[dast-NEEDS_REVIEW] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_finding_context.py PASSED [ 72%]
+Phase-4 (Reachability Adapters)/test_finding_context.py::test_passive_context_for_each_live_scanner[container-IMAGE_COMPONENT_PRESENT] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_finding_context.py PASSED [ 73%]
+Phase-4 (Reachability Adapters)/test_finding_context.py::test_malformed_go_artifact_stays_inconclusive[report0] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_finding_context.py PASSED [ 73%]
+Phase-4 (Reachability Adapters)/test_finding_context.py::test_malformed_go_artifact_stays_inconclusive[report1] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_finding_context.py PASSED [ 73%]
+Phase-4 (Reachability Adapters)/test_finding_context.py::test_placeholder_versions_do_not_infer_package_presence <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_finding_context.py PASSED [ 74%]
+Phase-4 (Reachability Adapters)/test_finding_context.py::test_pinned_go_artifact_contract[True-True-True-2.7.1-REACHABLE] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_finding_context.py PASSED [ 74%]
+Phase-4 (Reachability Adapters)/test_finding_context.py::test_pinned_go_artifact_contract[False-True-True-2.7.1-NOT_REACHED_BY_ANALYSIS] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_finding_context.py PASSED [ 74%]
+Phase-4 (Reachability Adapters)/test_finding_context.py::test_pinned_go_artifact_contract[False-True-False-2.7.1-UNKNOWN] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_finding_context.py PASSED [ 74%]
+Phase-4 (Reachability Adapters)/test_finding_context.py::test_pinned_go_artifact_contract[False-False-True-2.7.1-UNKNOWN] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_finding_context.py PASSED [ 75%]
+Phase-4 (Reachability Adapters)/test_finding_context.py::test_pinned_go_artifact_contract[False-True-True-0.0.1-UNKNOWN] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_finding_context.py PASSED [ 75%]
+Phase-4 (Reachability Adapters)/test_finding_context.py::test_pinned_go_artifact_contract[None-True-True-2.7.1-UNKNOWN] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_finding_context.py PASSED [ 75%]
+Phase-4 (Reachability Adapters)/test_finding_context.py::test_a05_sealed_go_observation_requires_exact_scope_and_subject <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_finding_context.py PASSED [ 75%]
+Phase-4 (Reachability Adapters)/test_finding_context.py::test_sealed_native_observation_binds_finding_fingerprint <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_finding_context.py PASSED [ 76%]
+Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[sast-NOT_SUPPORTED] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_reachability.py PASSED [ 76%]
+Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[sast-NO_PATH_IN_SUPPORTED_ANALYSIS] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_reachability.py PASSED [ 76%]
+Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[sast-SOURCE_TO_SINK] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_reachability.py PASSED [ 76%]
+Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[sast-UNKNOWN] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_reachability.py PASSED [ 77%]
+Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[sca-NOT_REACHED_BY_ANALYSIS] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_reachability.py PASSED [ 77%]
+Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[sca-NOT_SUPPORTED] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_reachability.py PASSED [ 77%]
+Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[sca-PRESENT] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_reachability.py PASSED [ 77%]
+Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[sca-REACHABLE] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_reachability.py PASSED [ 78%]
+Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[sca-REFERENCED] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_reachability.py PASSED [ 78%]
+Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[sca-UNKNOWN] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_reachability.py PASSED [ 78%]
+Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[iac-CONNECTED_BY_CONFIG] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_reachability.py PASSED [ 79%]
+Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[iac-DECLARED_PUBLIC] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_reachability.py PASSED [ 79%]
+Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[iac-PRIVATE_BY_CONFIG] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_reachability.py PASSED [ 79%]
+Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[iac-UNKNOWN] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_reachability.py PASSED [ 79%]
+Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[secrets-CUSTOMER_VALIDATED] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_reachability.py PASSED [ 80%]
+Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[secrets-MASKED] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_reachability.py PASSED [ 80%]
+Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[secrets-PRESENT] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_reachability.py PASSED [ 80%]
+Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[secrets-UNKNOWN] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_reachability.py PASSED [ 80%]
+Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[dast-NEEDS_REVIEW] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_reachability.py PASSED [ 81%]
+Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[dast-NOT_REPRODUCED_IN_TEST] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_reachability.py PASSED [ 81%]
+Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[dast-REPRODUCED] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_reachability.py PASSED [ 81%]
+Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[dast-UNKNOWN] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_reachability.py PASSED [ 81%]
+Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[container-DEPLOYED_AS] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_reachability.py PASSED [ 82%]
+Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[container-IMAGE_COMPONENT_PRESENT] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_reachability.py PASSED [ 82%]
+Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[container-RUNTIME_EVIDENCE_AVAILABLE] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_reachability.py PASSED [ 82%]
+Phase-4 (Reachability Adapters)/test_reachability.py::test_status_preserves_only_completed_referenced_evidence[container-UNKNOWN] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_reachability.py PASSED [ 82%]
+Phase-4 (Reachability Adapters)/test_reachability.py::test_osv_adapter_preserves_unknown_and_unsupported <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_reachability.py PASSED [ 83%]
+Phase-4 (Reachability Adapters)/test_receipts.py::test_adapter_receipt_produces_only_completed_scoped_evidence[sast-SOURCE_TO_SINK-scanner_flow] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_receipts.py PASSED [ 83%]
+Phase-4 (Reachability Adapters)/test_receipts.py::test_adapter_receipt_produces_only_completed_scoped_evidence[sast-NO_PATH_IN_SUPPORTED_ANALYSIS-scanner_flow] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_receipts.py PASSED [ 83%]
+Phase-4 (Reachability Adapters)/test_receipts.py::test_adapter_receipt_produces_only_completed_scoped_evidence[sca-REFERENCED-scanner_reference] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_receipts.py PASSED [ 83%]
+Phase-4 (Reachability Adapters)/test_receipts.py::test_adapter_receipt_produces_only_completed_scoped_evidence[sca-REACHABLE-call_analysis] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_receipts.py PASSED [ 84%]
+Phase-4 (Reachability Adapters)/test_receipts.py::test_adapter_receipt_produces_only_completed_scoped_evidence[sca-NOT_REACHED_BY_ANALYSIS-call_analysis] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_receipts.py PASSED [ 84%]
+Phase-4 (Reachability Adapters)/test_receipts.py::test_adapter_receipt_produces_only_completed_scoped_evidence[iac-DECLARED_PUBLIC-evaluated_configuration] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_receipts.py PASSED [ 84%]
+Phase-4 (Reachability Adapters)/test_receipts.py::test_adapter_receipt_produces_only_completed_scoped_evidence[iac-CONNECTED_BY_CONFIG-evaluated_configuration] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_receipts.py PASSED [ 85%]
+Phase-4 (Reachability Adapters)/test_receipts.py::test_adapter_receipt_produces_only_completed_scoped_evidence[iac-PRIVATE_BY_CONFIG-evaluated_configuration] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_receipts.py PASSED [ 85%]
+Phase-4 (Reachability Adapters)/test_receipts.py::test_adapter_receipt_produces_only_completed_scoped_evidence[secrets-MASKED-redaction_record] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_receipts.py PASSED [ 85%]
+Phase-4 (Reachability Adapters)/test_receipts.py::test_adapter_receipt_produces_only_completed_scoped_evidence[secrets-CUSTOMER_VALIDATED-customer_review] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_receipts.py PASSED [ 85%]
+Phase-4 (Reachability Adapters)/test_receipts.py::test_adapter_receipt_produces_only_completed_scoped_evidence[dast-REPRODUCED-authorized_review] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_receipts.py PASSED [ 86%]
+Phase-4 (Reachability Adapters)/test_receipts.py::test_adapter_receipt_produces_only_completed_scoped_evidence[dast-NOT_REPRODUCED_IN_TEST-authorized_review] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_receipts.py PASSED [ 86%]
+Phase-4 (Reachability Adapters)/test_receipts.py::test_adapter_receipt_produces_only_completed_scoped_evidence[container-DEPLOYED_AS-deployment_record] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_receipts.py PASSED [ 86%]
+Phase-4 (Reachability Adapters)/test_receipts.py::test_adapter_receipt_produces_only_completed_scoped_evidence[container-RUNTIME_EVIDENCE_AVAILABLE-runtime_record] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_receipts.py PASSED [ 86%]
+Phase-4 (Reachability Adapters)/test_receipts.py::test_negative_receipt_requires_full_scope <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-4 (Reachability Adapters)\test_receipts.py PASSED [ 87%]
+Phase-5 (Depsentry SCA Engine)/test_depsentry.py::test_invalid_advisory_does_not_publish_a_snapshot <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-5 (Depsentry SCA Engine)\test_depsentry.py PASSED [ 87%]
+Phase-5 (Depsentry SCA Engine)/test_depsentry.py::test_all_four_ecosystems_compare_exact_versions_and_keep_trivy_default <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-5 (Depsentry SCA Engine)\test_depsentry.py PASSED [ 87%]
+Phase-5 (Depsentry SCA Engine)/test_maven_reference.py::test_maven_precedence_matches_apache_reference <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-5 (Depsentry SCA Engine)\test_maven_reference.py PASSED [ 87%]
+Phase-5 (Depsentry SCA Engine)/test_maven_reference.py::test_third_audit_maven_release_is_affected <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-5 (Depsentry SCA Engine)\test_maven_reference.py PASSED [ 88%]
+Phase-5 (Depsentry SCA Engine)/test_maven_reference.py::test_maven_osv_boundaries[introduced-and-fixed] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-5 (Depsentry SCA Engine)\test_maven_reference.py PASSED [ 88%]
+Phase-5 (Depsentry SCA Engine)/test_maven_reference.py::test_maven_osv_boundaries[last-affected-inclusive] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-5 (Depsentry SCA Engine)\test_maven_reference.py PASSED [ 88%]
+Phase-5 (Depsentry SCA Engine)/test_maven_reference.py::test_maven_osv_boundaries[exclusive-alternative-limits] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-5 (Depsentry SCA Engine)\test_maven_reference.py PASSED [ 88%]
+Phase-5 (Depsentry SCA Engine)/test_maven_reference.py::test_maven_osv_boundaries[unbounded-limit] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-5 (Depsentry SCA Engine)\test_maven_reference.py PASSED [ 89%]
+Phase-5 (Depsentry SCA Engine)/test_maven_reference.py::test_maven_osv_boundaries[disjoint-unsorted-intervals] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-5 (Depsentry SCA Engine)\test_maven_reference.py PASSED [ 89%]
+Phase-5 (Depsentry SCA Engine)/test_maven_reference.py::test_maven_osv_boundaries[equivalent-single-release] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-5 (Depsentry SCA Engine)\test_maven_reference.py PASSED [ 89%]
+Phase-5 (Depsentry SCA Engine)/test_maven_reference.py::test_unsupported_and_incomplete_maven_evaluation <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-5 (Depsentry SCA Engine)\test_maven_reference.py PASSED [ 90%]
+Phase-5 (Depsentry SCA Engine)/test_maven_reference.py::test_legacy_maven_range_index_requires_rebuild_and_keeps_exact_matches <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-5 (Depsentry SCA Engine)\test_maven_reference.py PASSED [ 90%]
+Phase-5 (Depsentry SCA Engine)/test_native_reference.py::test_frozen_native_reference_matches_ecosystem_ordering_and_advisories <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-5 (Depsentry SCA Engine)\test_native_reference.py PASSED [ 90%]
+Phase-5 (Depsentry SCA Engine)/test_osv_ranges.py::test_offline_explicit_semver_and_ambiguous_ecosystem_ranges <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-5 (Depsentry SCA Engine)\test_osv_ranges.py PASSED [ 90%]
+Phase-5 (Depsentry SCA Engine)/test_osv_ranges.py::test_frozen_depsentry_corpus_replays_without_live_clients <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-5 (Depsentry SCA Engine)\test_osv_ranges.py PASSED [ 91%]
+Phase-5 (Depsentry SCA Engine)/test_osv_ranges.py::test_expanded_corpus_offline_replay_retains_asymmetry_and_versions <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-5 (Depsentry SCA Engine)\test_osv_ranges.py PASSED [ 91%]
+Phase-5 (Depsentry SCA Engine)/test_osv_ranges.py::test_comparison_rejects_malformed_manifest_before_network <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-5 (Depsentry SCA Engine)\test_osv_ranges.py PASSED [ 91%]
+Phase-6 (Supply Chain Intelligence)/test_supply_chain_signals.py::test_signal_labels_require_trusted_source_version_and_time <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-6 (Supply Chain Intelligence)\test_supply_chain_signals.py PASSED [ 91%]
+Phase-6 (Supply Chain Intelligence)/test_supply_chain_signals.py::test_license_policy_requires_explicit_spdx_identity <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-6 (Supply Chain Intelligence)\test_supply_chain_signals.py PASSED [ 92%]
+Phase-6 (Supply Chain Intelligence)/test_supply_chain_signals.py::test_expression_flags_only_when_all_declared_choices_violate_policy[MIT OR GPL-3.0-only-False] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-6 (Supply Chain Intelligence)\test_supply_chain_signals.py PASSED [ 92%]
+Phase-6 (Supply Chain Intelligence)/test_supply_chain_signals.py::test_expression_flags_only_when_all_declared_choices_violate_policy[MIT AND GPL-3.0-only-True] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-6 (Supply Chain Intelligence)\test_supply_chain_signals.py PASSED [ 92%]
+Phase-6 (Supply Chain Intelligence)/test_supply_chain_signals.py::test_expression_flags_only_when_all_declared_choices_violate_policy[GPL-3.0-only OR AGPL-3.0-only-True] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-6 (Supply Chain Intelligence)\test_supply_chain_signals.py PASSED [ 92%]
+Phase-6 (Supply Chain Intelligence)/test_supply_chain_signals.py::test_expression_flags_only_when_all_declared_choices_violate_policy[GPL-3.0-only WITH Classpath-exception-2.0-False] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-6 (Supply Chain Intelligence)\test_supply_chain_signals.py PASSED [ 93%]
+Phase-6 (Supply Chain Intelligence)/test_supply_chain_signals.py::test_expression_flags_only_when_all_declared_choices_violate_policy[Unknown-ID AND GPL-3.0-only-False] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-6 (Supply Chain Intelligence)\test_supply_chain_signals.py PASSED [ 93%]
+Phase-6 (Supply Chain Intelligence)/test_supply_chain_signals.py::test_expression_flags_only_when_all_declared_choices_violate_policy[(MIT AND GPL-3.0-only) OR (MIT AND AGPL-3.0-only)-True] <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-6 (Supply Chain Intelligence)\test_supply_chain_signals.py PASSED [ 93%]
+Phase-6 (Supply Chain Intelligence)/test_supply_chain_signals.py::test_malicious_signal_respects_supported_ranges_and_withdrawals <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-6 (Supply Chain Intelligence)\test_supply_chain_signals.py PASSED [ 93%]
+Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_publisher_grant_expiry_revocation_rotation_and_withdrawal <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-7 (Hardening and Handoff)\test_audit_remediation.py PASSED [ 94%]
+Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a01_deletion_removes_physical_evidence <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-7 (Hardening and Handoff)\test_audit_remediation.py PASSED [ 94%]
+Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a01_disposable_auth_account_removal_cascades_to_evidence <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-7 (Hardening and Handoff)\test_audit_remediation.py PASSED [ 94%]
+Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a01_explicit_hold_is_atomic_and_not_user_writable <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-7 (Hardening and Handoff)\test_audit_remediation.py PASSED [ 95%]
+Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a02_project_ownership_is_not_publisher_authority <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-7 (Hardening and Handoff)\test_audit_remediation.py PASSED [ 95%]
+Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a03_customer_only_topology_stays_declared <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-7 (Hardening and Handoff)\test_audit_remediation.py PASSED [ 95%]
+Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a05_configured_path_review_reaches_scoped_http_route <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-7 (Hardening and Handoff)\test_audit_remediation.py PASSED [ 95%]
+Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a04_missing_inventory_for_one_target_is_partial <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-7 (Hardening and Handoff)\test_audit_remediation.py PASSED [ 96%]
+Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a04_persistence_rolls_back_with_invalid_capture_state <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-7 (Hardening and Handoff)\test_audit_remediation.py PASSED [ 96%]
+Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a06_withdrawn_snapshot_record_is_not_active <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-7 (Hardening and Handoff)\test_audit_remediation.py PASSED [ 96%]
+Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a06_refresh_keeps_original_snapshot_and_selects_active_revision <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-7 (Hardening and Handoff)\test_audit_remediation.py PASSED [ 96%]
+Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a12_history_has_scoped_stable_pages <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-7 (Hardening and Handoff)\test_audit_remediation.py PASSED [ 97%]
+Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a07_parallel_rebuild_does_not_wait_for_the_same_project <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-7 (Hardening and Handoff)\test_audit_remediation.py PASSED [ 97%]
+Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a08_curated_snapshot_must_be_fresh_and_digest_pinned <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-7 (Hardening and Handoff)\test_audit_remediation.py PASSED [ 97%]
+Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a09_native_project_scoped_asset_is_projected_and_persisted <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-7 (Hardening and Handoff)\test_audit_remediation.py PASSED [ 97%]
+Phase-7 (Hardening and Handoff)/test_audit_remediation.py::test_a09_application_root_preserves_declared_dependency <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-7 (Hardening and Handoff)\test_audit_remediation.py PASSED [ 98%]
+Phase-7 (Hardening and Handoff)/test_local_handoff.py::test_local_supabase_bounded_graph_and_supply_chain_isolation <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-7 (Hardening and Handoff)\test_local_handoff.py PASSED [ 98%]
+Phase-7 (Hardening and Handoff)/test_migrated_closure.py::test_migrated_app_vex_reachability_and_rls <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-7 (Hardening and Handoff)\test_migrated_closure.py PASSED [ 98%]
+Phase-7 (Hardening and Handoff)/test_route_acceptance.py::test_local_supabase_scopes_every_p2_route <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-7 (Hardening and Handoff)\test_route_acceptance.py PASSED [ 98%]
+Phase-7 (Hardening and Handoff)/test_target_risk.py::test_target_risk_is_reused_under_owned_scan_scope <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-7 (Hardening and Handoff)\test_target_risk.py PASSED [ 99%]
+Phase-7 (Hardening and Handoff)/test_v2_evidence_boundaries.py::test_postgrest_native_evidence_is_read_only_for_authenticated_clients <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-7 (Hardening and Handoff)\test_v2_evidence_boundaries.py PASSED [ 99%]
+Phase-7 (Hardening and Handoff)/test_v2_evidence_boundaries.py::test_native_sbom_is_scoped_and_matches_p2_input <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-7 (Hardening and Handoff)\test_v2_evidence_boundaries.py PASSED [ 99%]
+Phase-7 (Hardening and Handoff)/test_v2_evidence_boundaries.py::test_organization_roles_do_not_grant_p2_project_access <- ..\secureflow\P2-Context-and-Supply-Chain\Phase-7 (Hardening and Handoff)\test_v2_evidence_boundaries.py PASSED [100%]
+
+================================== FAILURES ===================================
+_____________ TestIsolationLimits.test_child_gets_the_scaled_cap ______________
+
+self = <tests.test_binary_limits.TestIsolationLimits object at 0x000002B314209E00>
+tmp_path = WindowsPath('C:/Users/sujal/AppData/Local/Temp/sf-p2-v4-bae379e2/combined-tests/test_child_gets_the_scaled_cap0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000002B316FC4A50>
+
+    def test_child_gets_the_scaled_cap(self, tmp_path, monkeypatch):
+        import scanners.binary_isolated as iso
+    
+        monkeypatch.setattr(iso, "_MEMORY_LIMIT_MB", 100)
+        monkeypatch.setattr(iso, "_MEMORY_OVERHEAD_MB", 50)
+        f = tmp_path / "a.apk"
+        with open(f, "wb") as fh:
+            fh.truncate(400 * MB)
+        seen = {}
+    
+        def fake_run(cmd, **kw):
+            seen["limit"] = kw["preexec_fn"].args[0]
+            raise iso.subprocess.TimeoutExpired(cmd, 1)
+    
+        monkeypatch.setattr(iso.subprocess, "run", fake_run)
+        with pytest.raises(iso.BinaryScanError, match="BINARY_SCAN_TIMEOUT_SECONDS"):
+>           iso.run_isolated("apk", str(f))
+
+tests\test_binary_limits.py:180: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+scanners\binary_isolated.py:91: in run_isolated
+    proc = subprocess.run(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+cmd = ['C:\\Users\\sujal\\AppData\\Local\\Temp\\SecureFlow-V2-P2-Second-Independent-Audit-20261203-28bba9f9\\venv\\Scripts\\...tests\\test_child_gets_the_scaled_cap0\\a.apk', 'C:\\Users\\sujal\\AppData\\Local\\Temp\\sf_bin_2upycg5_\\result.json']
+kw = {'cwd': 'C:\\Users\\sujal\\AppData\\Local\\Temp\\sf-p2-v4-bae379e2\\candidate\\SecureFlow-V2-Integrated\\backend', 'capture_output': True, 'timeout': 900}
+
+    def fake_run(cmd, **kw):
+>       seen["limit"] = kw["preexec_fn"].args[0]
+                        ^^^^^^^^^^^^^^^^
+E       KeyError: 'preexec_fn'
+
+tests\test_binary_limits.py:175: KeyError
+____ TestUploadIntake.test_valid_apk_and_exe_saved_with_server_chosen_name ____
+
+self = <tests.test_binary_scanners.TestUploadIntake object at 0x000002B3154056D0>
+
+    def test_valid_apk_and_exe_saved_with_server_chosen_name(self):
+        from services.binary_upload_service import cleanup_binary_upload, save_binary_upload
+        p, d = save_binary_upload(_Up("../../evil name.apk", b"PK\x03\x04rest"), "apk")
+        try:
+            assert os.path.basename(p) == "sample.apk" and os.path.isfile(p)
+>           assert not os.access(p, os.X_OK)
+E           AssertionError: assert not True
+E            +  where True = <built-in function access>('C:\\Users\\sujal\\AppData\\Local\\Temp\\sf-p2-v4-bae379e2\\candidate\\SecureFlow-V2-Integrated\\backend\\tmp_scans\\apk_zifqcb49\\sample.apk', 1)
+E            +    where <built-in function access> = os.access
+E            +    and   1 = os.X_OK
+
+tests\test_binary_scanners.py:294: AssertionError
+_________________ test_symlink_escaping_scan_root_is_refused __________________
+
+tmp_path = WindowsPath('C:/Users/sujal/AppData/Local/Temp/sf-p2-v4-bae379e2/combined-tests/test_symlink_escaping_scan_roo0')
+
+    def test_symlink_escaping_scan_root_is_refused(tmp_path):
+        base = _repo(tmp_path)
+        outside = tmp_path.parent / "outside2.txt"
+        outside.write_text("TOP SECRET", encoding="utf-8")
+>       os.symlink(outside, os.path.join(base, "link.txt"))
+E       OSError: [WinError 1314] A required privilege is not held by the client: 'C:\\Users\\sujal\\AppData\\Local\\Temp\\sf-p2-v4-bae379e2\\combined-tests\\outside2.txt' -> 'C:\\Users\\sujal\\AppData\\Local\\Temp\\sf-p2-v4-bae379e2\\combined-tests\\test_symlink_escaping_scan_roo0\\link.txt'
+
+tests\test_code_context.py:46: OSError
+============================== warnings summary ===============================
+..\..\..\..\SecureFlow-V2-P2-Second-Independent-Audit-20261203-28bba9f9\venv\Lib\site-packages\fastapi\testclient.py:1
+  C:\Users\sujal\AppData\Local\Temp\SecureFlow-V2-P2-Second-Independent-Audit-20261203-28bba9f9\venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+Phase-0 (Ground Truth and Safety Net)/test_local_supabase.py::test_local_supabase_existing_projects_and_scan_lifecycle
+  C:\Users\sujal\AppData\Local\Temp\sf-p2-v4-bae379e2\candidate\SecureFlow-V2-Integrated\backend\integrations\app.py:145: DeprecationWarning: 
+          on_event is deprecated, use lifespan event handlers instead.
+  
+          Read more about it in the
+          [FastAPI docs for Lifespan Events](https://fastapi.tiangolo.com/advanced/events/).
+          
+    @app.on_event("startup")
+
+Phase-0 (Ground Truth and Safety Net)/test_local_supabase.py::test_local_supabase_existing_projects_and_scan_lifecycle
+  C:\Users\sujal\AppData\Local\Temp\SecureFlow-V2-P2-Second-Independent-Audit-20261203-28bba9f9\venv\Lib\site-packages\fastapi\applications.py:4681: DeprecationWarning: 
+          on_event is deprecated, use lifespan event handlers instead.
+  
+          Read more about it in the
+          [FastAPI docs for Lifespan Events](https://fastapi.tiangolo.com/advanced/events/).
+          
+    return self.router.on_event(event_type)  # ty: ignore[deprecated]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+- generated xml file: C:\secureflow-main\SecureFlow-V2-Integrated\docs\P2_THIRD_AUDIT_EVIDENCE\combined.junit.xml -
+=========================== short test summary info ===========================
+SKIPPED [1] tests\test_binary_limits.py:204: RLIMIT_AS is POSIX only
+SKIPPED [1] tests\test_binary_limits.py:333: set SF_LARGE_TESTS=1 (writes ~1.5 GB)
+FAILED tests/test_binary_limits.py::TestIsolationLimits::test_child_gets_the_scaled_cap - KeyError: 'preexec_fn'
+FAILED tests/test_binary_scanners.py::TestUploadIntake::test_valid_apk_and_exe_saved_with_server_chosen_name - AssertionError: assert not True
+ +  where True = <built-in function access>('C:\\Users\\sujal\\AppData\\Local\\Temp\\sf-p2-v4-bae379e2\\candidate\\SecureFlow-V2-Integrated\\backend\\tmp_scans\\apk_zifqcb49\\sample.apk', 1)
+ +    where <built-in function access> = os.access
+ +    and   1 = os.X_OK
+FAILED tests/test_code_context.py::test_symlink_escaping_scan_root_is_refused - OSError: [WinError 1314] A required privilege is not held by the client: 'C:\\Users\\sujal\\AppData\\Local\\Temp\\sf-p2-v4-bae379e2\\combined-tests\\outside2.txt' -> 'C:\\Users\\sujal\\AppData\\Local\\Temp\\sf-p2-v4-bae379e2\\combined-tests\\test_symlink_escaping_scan_roo0\\link.txt'
+====== 3 failed, 376 passed, 2 skipped, 3 warnings in 128.19s (0:02:08) =======
